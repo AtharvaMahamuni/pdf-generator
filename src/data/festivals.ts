@@ -10,7 +10,7 @@ export const FESTIVALS: FestivalMeta[] = [
     },
     summary:
       'Recite Ganpati Atharvashirsha (11x or 21x Avartan) and Sankatnashan Ganesh Stotra before evening moonrise, then pair with Sukhkarta Dukhharta on AartiPDF.in.',
-    recommendedSlugs: ['ganpati-atharvashirsha', 'sankatnashan-ganesh-stotra'],
+    recommendedSlugs: ['ganpati-atharvashirsha-pdf', 'sankatnashan-ganesh-stotra-pdf'],
   },
   {
     slug: 'mahashivratri',
@@ -21,7 +21,7 @@ export const FESTIVALS: FestivalMeta[] = [
     },
     summary:
       'Evening and Brahma Muhurta Japa sequence centered on Mahamrityunjaya Mantra (108x) and Gayatri Mantra.',
-    recommendedSlugs: ['mahamrityunjaya-mantra', 'gayatri-mantra'],
+    recommendedSlugs: ['mahamrityunjaya-mantra-pdf', 'gayatri-mantra-pdf'],
   },
   {
     slug: 'diwali-lakshmi-puja',
@@ -31,8 +31,8 @@ export const FESTIVALS: FestivalMeta[] = [
       en: 'Diwali & Friday Lakshmi Puja',
     },
     summary:
-      'Begin with Ganpati Atharvashirsha followed by the 16 Riks of Rigvedic Shri Suktam for auspicious household recitation.',
-    recommendedSlugs: ['ganpati-atharvashirsha', 'shri-suktam'],
+      'Begin with Ganpati Atharvashirsha followed by the 16 Riks of Rigvedic Sri Suktam for auspicious household recitation.',
+    recommendedSlugs: ['ganpati-atharvashirsha-pdf', 'sri-suktam-pdf'],
   },
 ];
 

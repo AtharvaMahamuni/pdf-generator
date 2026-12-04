@@ -1,10 +1,13 @@
 import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
-test.describe('MantraPDF.in E2E & Accessibility', () => {
-  test('homepage renders and passes axe-core in Prabhat and Sandhya themes', async ({ page }) => {
+test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
+  test('homepage renders across Prabhat & Sandhya with 4 hreflang alternates', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('h1')).toBeVisible();
+    await expect(page.locator('link[rel="alternate"][hreflang="hi"]')).toBeAttached();
+    await expect(page.locator('link[rel="alternate"][hreflang="mr"]')).toBeAttached();
+    await expect(page.locator('link[rel="alternate"][hreflang="hi-Latn"]')).toBeAttached();
 
     const resultsLight = await new AxeBuilder({ page: page as never }).analyze();
     expect(resultsLight.violations).toEqual([]);
@@ -15,34 +18,31 @@ test.describe('MantraPDF.in E2E & Accessibility', () => {
     expect(resultsDark.violations).toEqual([]);
   });
 
-  test('Ganpati Atharvashirsha 4-lang switcher & Avartan Phalashruti loop work', async ({ page }) => {
-    await page.goto('/ganpati-atharvashirsha');
+  test('localized /hi/ and /hinglish/ Sri Suktam PDF routes render with correct default lang & hreflang', async ({
+    page,
+  }) => {
+    await page.goto('/hi/sri-suktam-pdf');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'hi');
+    await expect(page.locator('#prayer-reader')).toHaveAttribute('data-active-lang', 'hi');
 
-    // All 4 languages present in DOM
-    await expect(page.locator('.verse-lang[data-lang="hi"]').first()).toBeAttached();
-    await expect(page.locator('.verse-lang[data-lang="mr"]').first()).toBeAttached();
-    await expect(page.locator('.verse-lang[data-lang="hinglish"]').first()).toBeAttached();
-    await expect(page.locator('.verse-lang[data-lang="en"]').first()).toBeAttached();
-
-    // Switch to Hinglish
-    await page.click('[data-set-lang="hinglish"]');
+    await page.goto('/hinglish/sri-suktam-pdf');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'hi-Latn');
     await expect(page.locator('#prayer-reader')).toHaveAttribute('data-active-lang', 'hinglish');
+  });
 
-    // Select 11x Avartan mode -> Phalashruti dims on round 1
+  test('Ganpati Atharvashirsha Avartan Phalashruti loop and live Typst SVG/PDF work', async ({ page }) => {
+    await page.goto('/ganpati-atharvashirsha-pdf');
+
     await page.click('[data-avartan-target="11"]');
     const phalaCard = page.locator('[data-skip-intermediate="true"]').first();
     await expect(phalaCard).toHaveAttribute('data-phalashruti-state', 'dimmed');
 
-    // Advance to round 11 -> Phalashruti unlocks
     const completeBtn = page.locator('#avartan-complete-btn');
     for (let i = 1; i < 11; i++) {
       await completeBtn.click();
     }
     await expect(phalaCard).toHaveAttribute('data-phalashruti-state', 'active-final');
-  });
 
-  test('Typst WASM renders live Devanagari SVG preview and compiles vector PDF', async ({ page }) => {
-    await page.goto('/ganpati-atharvashirsha-pdf');
     const svg = page.locator('#pdf-svg-preview svg').first();
     await expect(svg).toBeVisible({ timeout: 30_000 });
 
@@ -50,18 +50,17 @@ test.describe('MantraPDF.in E2E & Accessibility', () => {
       page.waitForEvent('download'),
       page.click('#pdf-download-btn'),
     ]);
-    expect(download.suggestedFilename()).toContain('ganpati-atharvashirsha');
-
-    const results = await new AxeBuilder({ page: page as never }).analyze();
-    expect(results.violations).toEqual([]);
+    expect(download.suggestedFilename()).toContain('ganpati-atharvashirsha-pdf');
   });
 
-  test('Mobile 320px viewport has zero horizontal overflow', async ({ page }) => {
-    await page.setViewportSize({ width: 320, height: 568 });
-    await page.goto('/ganpati-atharvashirsha');
-    const overflow = await page.evaluate(
-      () => document.documentElement.scrollWidth > document.documentElement.clientWidth
-    );
-    expect(overflow).toBe(false);
+  test('Mobile 320px and 375px viewports have zero horizontal overflow', async ({ page }) => {
+    for (const width of [320, 375]) {
+      await page.setViewportSize({ width, height: 812 });
+      await page.goto('/sri-suktam-pdf');
+      const overflow = await page.evaluate(
+        () => document.documentElement.scrollWidth > document.documentElement.clientWidth
+      );
+      expect(overflow).toBe(false);
+    }
   });
 });

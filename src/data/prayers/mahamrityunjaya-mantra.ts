@@ -3,9 +3,8 @@ import type { DevotionalDocument } from '../../types/devotional';
 export const mahamrityunjayaMantra: DevotionalDocument = {
   id: 'mantra-mahamrityunjaya',
   domain: 'mantrapdf',
-  slug: 'mahamrityunjaya-mantra',
-  pdfSlug: 'mahamrityunjaya-mantra-pdf',
-  aliases: ['tryambakam yajamahe', 'rudra mantra', 'shiva maha mantra'],
+  slug: 'mahamrityunjaya-mantra-pdf',
+  aliases: ['mahamrityunjaya mantra pdf', 'tryambakam yajamahe', 'shiva mantra'],
   category: 'mantra',
   originLanguage: 'sa',
   deitySlugs: ['shiva'],
@@ -14,12 +13,20 @@ export const mahamrityunjayaMantra: DevotionalDocument = {
   titles: {
     hi: 'महामृत्युंजय मंत्र',
     mr: 'महामृत्युंजय मंत्र',
-    hinglish: 'Mahamrityunjaya Mantra',
-    en: 'Mahamrityunjaya Mantra — Rigveda 7.59.12',
+    hinglish: 'Mahamrityunjaya Mantra (Om Tryambakam)',
+    en: 'Mahamrityunjaya Mantra PDF — Rigveda 7.59.12',
+  },
+  seoTitles: {
+    en: 'Mahamrityunjaya Mantra PDF — Lyrics, Meaning & 108x Japa | MantraPDF',
+    hi: 'महामृत्युंजय मंत्र PDF (हिंदी अर्थ व १०८ जप काउंटर) | MantraPDF',
+    mr: 'महामृत्युंजय मंत्र मराठी PDF (अर्थ व जप काउंटर) | MantraPDF',
+    hinglish: 'Mahamrityunjaya Mantra PDF in Hinglish & Hindi (108x Japa) | MantraPDF',
   },
   seoDescriptions: {
-    main: 'Read Mahamrityunjaya Mantra (Om Tryambakam Yajamahe) in Hindi, Marathi, Hinglish, and English with Samasa breakdown, Bhavarth, and 108x Japa counter.',
-    pdf: 'Download crisp vector Mahamrityunjaya Mantra PDF with 108-Mala Japa tracker grid in Hindi, Marathi, Hinglish, or bilingual A4 format.',
+    en: 'Read and download Mahamrityunjaya Mantra PDF (Om Tryambakam Yajamahe) in Hindi, Marathi, Hinglish, and English with Samasa guide and 108x Japa counter.',
+    hi: 'महामृत्युंजय मंत्र (ॐ त्र्यम्बकं यजामहे) हिंदी अर्थ, उच्चारण व १०८ जप काउंटर सहित पढ़ें व वेक्टर PDF डाउनलोड करें।',
+    mr: 'महामृत्युंजय मंत्र मराठी अर्थ, शुद्ध देवनागरी पाठ व १०८ जप तक्त्यासह डाउनलोड करा.',
+    hinglish: 'Mahamrityunjaya Mantra (Om Tryambakam Yajamahe) lyrics aur PDF Hinglish aur Hindi meaning ke saath download karein.',
   },
   supportsAvartanCounter: true,
   defaultAvartanTargets: [1, 11, 21, 108],
@@ -51,19 +58,19 @@ export const mahamrityunjayaMantra: DevotionalDocument = {
       'Chanted during Monday Shiva puja, Pradosh, Mahashivratri, and prayers for healing, calm, and inner resilience.',
     avartanRuleNote:
       'Use 11x, 21x, or 108x Japa mode for calm paced repetitions; pause briefly at the mid-line pause after "pushtivardhanam".',
-    traditionalSequenceNextSlug: 'gayatri-mantra',
+    traditionalSequenceNextSlug: 'gayatri-mantra-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
-        slug: 'lavthavti-vikrala',
-        label: 'Pair with Lavthavti Vikrala (Shiv Aarti) on AartiPDF.in',
-        url: 'https://aartipdf.in/lavthavti-vikrala',
+        slug: 'lavthavti-vikrala-shiv-aarti-pdf',
+        label: 'Pair with Lavthavti Vikrala (Marathi Shiv Aarti)',
+        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/lavthavti-vikrala-shiv-aarti-pdf/',
       },
       {
         domain: 'aartipdf',
-        slug: 'om-jai-shiv-omkara',
-        label: 'Pair with Om Jai Shiv Omkara on AartiPDF.in',
-        url: 'https://aartipdf.in/om-jai-shiv-omkara',
+        slug: 'shiv-ji-ki-aarti-pdf',
+        label: 'Pair with Shiv Ji Ki Aarti (Om Jai Shiv Omkara)',
+        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/shiv-ji-ki-aarti-pdf/',
       },
     ],
     scienceAndMindfulnessNote:

@@ -3,15 +3,13 @@ import { PRAYERS } from '../../src/data/prayers';
 import { computePhalashrutiState } from '../../src/lib/avartan-counter';
 import { buildTypstSource, docToPdfRenderDoc } from '../../src/lib/typst-pdf';
 
-describe('MantraPDF content & schema integrity', () => {
-  it('all documents have non-empty 4-language verses and unique slugs', () => {
+describe('MantraPDF content & SEO slug integrity', () => {
+  it('all documents use -pdf SEO slugs and have non-empty 4-language verses', () => {
     const slugs = new Set<string>();
-    const pdfSlugs = new Set<string>();
     for (const doc of PRAYERS) {
+      expect(doc.slug.endsWith('-pdf')).toBe(true);
       expect(slugs.has(doc.slug)).toBe(false);
-      expect(pdfSlugs.has(doc.pdfSlug)).toBe(false);
       slugs.add(doc.slug);
-      pdfSlugs.add(doc.pdfSlug);
       expect(doc.segments.length).toBeGreaterThan(0);
       for (const seg of doc.segments) {
         expect(seg.hi.trim().length).toBeGreaterThan(0);

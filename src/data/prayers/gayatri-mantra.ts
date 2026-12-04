@@ -3,9 +3,8 @@ import type { DevotionalDocument } from '../../types/devotional';
 export const gayatriMantra: DevotionalDocument = {
   id: 'mantra-gayatri',
   domain: 'mantrapdf',
-  slug: 'gayatri-mantra',
-  pdfSlug: 'gayatri-mantra-pdf',
-  aliases: ['savitri mantra', 'om bhur bhuvah svah'],
+  slug: 'gayatri-mantra-pdf',
+  aliases: ['gayatri mantra pdf', 'savitri mantra', 'om bhur bhuvah svah'],
   category: 'mantra',
   originLanguage: 'sa',
   deitySlugs: ['devi'],
@@ -14,12 +13,20 @@ export const gayatriMantra: DevotionalDocument = {
   titles: {
     hi: 'गायत्री मंत्र',
     mr: 'गायत्री मंत्र',
-    hinglish: 'Gayatri Mantra (Savitur)',
-    en: 'Gayatri Mantra — Rigveda 3.62.10',
+    hinglish: 'Gayatri Mantra (Om Bhur Bhuvah Svah)',
+    en: 'Gayatri Mantra PDF — Rigveda 3.62.10',
+  },
+  seoTitles: {
+    en: 'Gayatri Mantra PDF — Sanskrit, Meaning & 108x Japa Grid | MantraPDF',
+    hi: 'गायत्री मंत्र PDF (हिंदी अर्थ व १०८ जप माला चार्ट) | MantraPDF',
+    mr: 'गायत्री मंत्र मराठी PDF (अर्थ व १०८ जप तक्ता) | MantraPDF',
+    hinglish: 'Gayatri Mantra PDF in Hindi & Hinglish (Meaning + 108 Japa) | MantraPDF',
   },
   seoDescriptions: {
-    main: 'Chant Gayatri Mantra in Hindi, Marathi, Hinglish, and English with syllable-by-syllable Samasa pronunciation, Bhavarth, and 11x/21x/108x Japa counter.',
-    pdf: 'Download vector Gayatri Mantra PDF with 108-Mala Japa tick-box grid in Hindi, Marathi, Hinglish, or bilingual A4 layout.',
+    en: 'Chant and download Gayatri Mantra PDF in Hindi, Marathi, Hinglish, and English with syllable Samasa guide and 108x Japa counter.',
+    hi: 'गायत्री मंत्र हिंदी व संस्कृत अर्थ, उच्चारण गाइड और १०८ जप काउंटर के साथ पढ़ें एवं वेक्टर PDF डाउनलोड करें।',
+    mr: 'गायत्री मंत्र मराठी अर्थ, अचूक उच्चार आणि १०८ जप माला तक्त्यासह वाचा व PDF डाउनलोड करा.',
+    hinglish: 'Gayatri Mantra lyrics aur PDF Hinglish, Hindi aur Marathi meaning ke saath 108x Japa counter par jaap karein.',
   },
   supportsAvartanCounter: true,
   defaultAvartanTargets: [1, 11, 21, 108],
@@ -51,19 +58,19 @@ export const gayatriMantra: DevotionalDocument = {
       'Recited at sunrise (Pratah Sandhya), noon, or sunset in sets of 11, 21, or 108 repetitions using a Mala or mental count.',
     avartanRuleNote:
       'Ideal for 108x Japa mode. Tap "+1" per round or keep the A4 108-Mala tracker grid alongside your seat.',
-    traditionalSequenceNextSlug: 'mahamrityunjaya-mantra',
+    traditionalSequenceNextSlug: 'mahamrityunjaya-mantra-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
-        slug: 'sukhkarta-dukhharta',
-        label: 'Pair with Morning Aarti on AartiPDF.in',
-        url: 'https://aartipdf.in/sukhkarta-dukhharta',
+        slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
+        label: 'Pair with Morning Ganpati Aarti',
+        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/sukhkarta-dukhharta-ganpati-aarti-pdf/',
       },
       {
         domain: 'bhajanpdf',
-        slug: 'haripath',
-        label: 'Read Sant Haripath on BhajanPDF.in',
-        url: 'https://bhajanpdf.in/haripath',
+        slug: 'haripath-abhang-pdf',
+        label: 'Read Sant Haripath',
+        url: 'https://atharvamahamuni.github.io/pdf-print-studio/haripath-abhang-pdf/',
       },
     ],
     scienceAndMindfulnessNote:

@@ -6,7 +6,7 @@ import type { CrossSiteKitRef } from '../types/devotional';
  */
 export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
   {
-    slug: 'sukhkarta-dukhharta',
+    slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
     domain: 'aartipdf',
     titleEn: 'Sukhkarta Dukhharta (Ganpati Aarti)',
     titleHi: 'सुखकर्ता दुःखहर्ता (गणपति आरती)',
@@ -22,31 +22,13 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
           'Sukhkarta dukhharta varta vighnachi,\nNurvi purvi prem krupa jayachi.\nSarvangi sundar uti shendurachi,\nKanthi jhalke maal muktaphalanchi.\n\nJai dev jai dev jai Mangalmurti,\nDarshan-matre manakamana purti.',
         en: 'Giver of joy and remover of sorrow and obstacles; whose grace overflows with love. Adorned with vermilion paste and a garland of pearls; Hail to the auspicious Lord whose mere darshan fulfills heartfelt prayers.',
       },
-      {
-        id: 'sd-2',
-        label: 'Stanza 2',
-        hi: 'रत्नखचित फरा तुज गौरीकुमरा ।\nचंदनाची उटी कुंकुमकेशरा ॥\nहिरेजडित मुकुट शोभतो बरा ।\nरुणझुणती नूपुरे चरणी घागरिया ॥ २ ॥',
-        mr: 'रत्नखचित फरा तुज गौरीकुमरा ।\nचंदनाची उटी कुंकुमकेशरा ॥\nहिरेजडित मुकुट शोभतो बरा ।\nरुणझुणती नूपुरे चरणी घागरिया ॥ २ ॥',
-        hinglish:
-          'Ratnakhachit phara tuj Gaurikumara,\nChandanachi uti kumkum-keshara.\nHirejadit mukut shobhato bara,\nRunajhunati nupure charani ghagariya.',
-        en: 'Son of Gauri, adorned with a jeweled crown, sandalwood-saffron paste, and softly chiming anklets on Your feet.',
-      },
-      {
-        id: 'sd-3',
-        label: 'Stanza 3',
-        hi: 'लंबोदर पीतांबर फणिवरबंधना ।\nसरळ सोंड वक्रतुंड त्रिनयना ॥\nदास रामाचा वाट पाहे सदना ।\nसंकटी पावावे निर्वाणी रक्षावे सुरवरवंदना ॥ ३ ॥',
-        mr: 'लंबोदर पीतांबर फणिवरबंधना ।\nसरळ सोंड वक्रतुंड त्रिनयना ॥\nदास रामाचा वाट पाहे सदना ।\nसंकटी पावावे निर्वाणी रक्षावे सुरवरवंदना ॥ ३ ॥',
-        hinglish:
-          'Lambodar pitambar phanivar-bandhana,\nSaral sond vakratunda trinayana.\nDas Ramacha vaat pahe sadana,\nSankati pavave nirvani rakshave survar-vandana.',
-        en: 'O Lambodara clad in yellow silk with the serpent sash, straight trunk and three eyes — Samartha Ramdas awaits You at home; protect us in times of crisis.',
-      },
     ],
   },
   {
-    slug: 'jai-ganesh-deva',
+    slug: 'ganesh-ji-ki-aarti-pdf',
     domain: 'aartipdf',
-    titleEn: 'Jai Ganesh Deva (Ganpati Aarti)',
-    titleHi: 'जय गणेश देवा (गणपति आरती)',
+    titleEn: 'Ganesh Ji Ki Aarti (Jai Ganesh Deva)',
+    titleHi: 'गणेश जी की आरती (जय गणेश देवा)',
     titleMr: 'जय गणेश देवा (गणपती आरती)',
     originLanguage: 'hi',
     segments: [
@@ -62,7 +44,7 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
     ],
   },
   {
-    slug: 'mantra-pushpanjali',
+    slug: 'mantra-pushpanjali-pdf',
     domain: 'aartipdf',
     titleEn: 'Mantra Pushpanjali',
     titleHi: 'मन्त्रपुष्पाञ्जलि',
@@ -81,7 +63,7 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
     ],
   },
   {
-    slug: 'haripath',
+    slug: 'haripath-abhang-pdf',
     domain: 'bhajanpdf',
     titleEn: 'Haripath (Abhang 1 — Sant Dnyaneshwar)',
     titleHi: 'हरिपाठ (अभंग १ — संत ज्ञानेश्वर)',

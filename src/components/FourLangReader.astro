@@ -1,13 +1,19 @@
 ---
-import type { DevotionalDocument, GlossaryTerm, LanguageCode } from '../types/devotional';
-import { withBase } from '../lib/url';
+import type { DevotionalDocument, GlossaryTerm, LanguageCode, SiteLocale } from '../types/devotional';
+import { LOCALE_READER_DEFAULT, MANTRA_UI } from '../data/locales';
+import SacredDecor from './SacredDecor.astro';
 
 interface Props {
   doc: DevotionalDocument;
+  locale?: SiteLocale;
 }
 
-const { doc } = Astro.props;
-const defaultLang = (doc.originLanguage === 'mr' ? 'mr' : 'hi') as LanguageCode;
+const { doc, locale = 'en' } = Astro.props;
+const ui = MANTRA_UI[locale];
+const defaultLang: LanguageCode =
+  locale === 'en'
+    ? (doc.originLanguage === 'mr' ? 'mr' : 'hi')
+    : LOCALE_READER_DEFAULT[locale];
 
 function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
   if (!glossary || glossary.length === 0) return [{ text, glossaryItem: null as GlossaryTerm | null }];
@@ -37,23 +43,24 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
   data-active-lang={defaultLang}
   data-default-lang={defaultLang}
 >
-  <header style="margin-bottom: 18px;">
+  <header class="sacred-hero" style="margin-bottom: 18px;">
+    <SacredDecor variant="mandala" />
     <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px;">
       <span class="mono-badge" style="text-transform: uppercase;">{doc.category}</span>
       <span class="mono-badge">{doc.recitationMinutes} min read</span>
       {doc.composer && <span style="font-size: 0.875rem; color: var(--color-muted);">{doc.composer}</span>}
     </div>
 
-    <h1 class="deva-title" data-title-lang="hi" lang="hi" hidden={defaultLang !== 'hi'} style="margin: 0 0 6px; font-size: clamp(1.65rem, 3.2vw, 2.25rem);">
+    <h1 class="deva-title" data-title-lang="hi" lang="hi" hidden={defaultLang !== 'hi'} style="margin: 0 0 6px; font-size: clamp(1.65rem, 3.4vw, 2.35rem);">
       {doc.titles.hi}
     </h1>
-    <h1 class="deva-title" data-title-lang="mr" lang="mr" hidden={defaultLang !== 'mr'} style="margin: 0 0 6px; font-size: clamp(1.65rem, 3.2vw, 2.25rem);">
+    <h1 class="deva-title" data-title-lang="mr" lang="mr" hidden={defaultLang !== 'mr'} style="margin: 0 0 6px; font-size: clamp(1.65rem, 3.4vw, 2.35rem);">
       {doc.titles.mr}
     </h1>
-    <h1 data-title-lang="hinglish" hidden={defaultLang !== 'hinglish'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.5rem, 3vw, 2.1rem);">
+    <h1 data-title-lang="hinglish" hidden={defaultLang !== 'hinglish'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.5rem, 3vw, 2.15rem);">
       {doc.titles.hinglish}
     </h1>
-    <h1 data-title-lang="en" hidden={defaultLang !== 'en'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.5rem, 3vw, 2.1rem);">
+    <h1 data-title-lang="en" hidden={defaultLang !== 'en'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.5rem, 3vw, 2.15rem);">
       {doc.titles.en}
     </h1>
     <p style="margin: 0; font-size: 0.9375rem; color: var(--color-body);">{doc.titles.en}</p>
@@ -61,7 +68,7 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
 
   <!-- 4-Language Switcher & Study Controls -->
   <div class="no-print" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 16px;">
-    <div class="segmented-tabs" role="group" aria-label="Language switcher">
+    <div class="segmented-tabs" role="group" aria-label="Verse script switcher">
       <button type="button" class="seg-btn" data-set-lang="hi" aria-pressed={defaultLang === 'hi'}>हिंदी</button>
       <button type="button" class="seg-btn" data-set-lang="mr" aria-pressed={defaultLang === 'mr'}>मराठी</button>
       <button type="button" class="seg-btn" data-set-lang="hinglish" aria-pressed={defaultLang === 'hinglish'}>Hinglish</button>
@@ -70,13 +77,13 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
 
     <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
       <button type="button" id="toggle-meaning" class="btn-secondary btn-compact" aria-pressed="false">
-        + Meaning
+        {ui.meaningToggle}
       </button>
       <button type="button" id="toggle-samasa" class="btn-secondary btn-compact" aria-pressed="false">
-        Samasa Guide
+        {ui.samasaToggle}
       </button>
-      <a href={withBase(`/${doc.pdfSlug}`)} class="btn-primary btn-compact">
-        Vector PDF
+      <a href="#pdf-download-section" class="btn-primary btn-compact">
+        {ui.downloadPdfCta} ↓
       </a>
     </div>
   </div>
@@ -113,7 +120,7 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
                 data-avartan-target={target}
                 aria-pressed={target === 1 ? 'true' : 'false'}
               >
-                {target === 1 ? '1x' : target === 108 ? '108x Japa' : `${target}x Avartan`}
+                {target === 1 ? '1x' : target === 108 ? '108x' : `${target}x`}
               </button>
             ))}
           </div>
@@ -134,13 +141,14 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
   <!-- Segments (All 4 languages in initial SSR HTML) -->
   <div>
     {
-      doc.segments.map((seg) => {
+      doc.segments.map((seg, idx) => {
         const isPhala = Boolean(seg.skipInIntermediateAvartans);
         const hiParts = splitWithGlossary(seg.hi, seg.glossary);
         const mrParts = splitWithGlossary(seg.mr, seg.glossary);
         return (
           <article
             class="segment-card"
+            style={`animation-delay: ${Math.min(idx * 45, 240)}ms;`}
             data-section-type={seg.sectionType || 'verse'}
             data-skip-intermediate={isPhala ? 'true' : 'false'}
             data-phalashruti-state="normal"
@@ -151,7 +159,7 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
               </span>
               {doc.supportsAvartanCounter && seg.sectionType && (
                 <span class="mono-badge">
-                  {isPhala ? 'Phalashruti · Final Avartan Only' : 'Main Text · Repeat Every Avartan'}
+                  {isPhala ? 'Phalashruti · Final Round Only' : 'Repeat Every Avartan'}
                 </span>
               )}
             </div>
@@ -195,7 +203,7 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
                 </p>
               </div>
 
-              <div class="verse-lang latin-verse" data-lang="hinglish" lang="en">
+              <div class="verse-lang latin-verse" data-lang="hinglish" lang="hi-Latn">
                 <p class="verse-text-pre">{seg.hinglish}</p>
               </div>
 

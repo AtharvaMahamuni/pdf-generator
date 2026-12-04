@@ -1,25 +1,32 @@
 import type { DevotionalDocument } from '../../types/devotional';
 
-export const shriSuktam: DevotionalDocument = {
+export const sriSuktamPdf: DevotionalDocument = {
   id: 'mantra-shri-suktam',
   domain: 'mantrapdf',
-  slug: 'shri-suktam',
-  pdfSlug: 'shri-suktam-pdf',
-  aliases: ['sri suktam', 'lakshmi suktam', 'hiranyavarnam harinim'],
+  slug: 'sri-suktam-pdf',
+  aliases: ['sri suktam pdf', 'shri suktam pdf', 'lakshmi suktam', 'hiranyavarnam harinim'],
   category: 'sukta',
   originLanguage: 'sa',
   deitySlugs: ['devi'],
   festivalSlugs: ['diwali-lakshmi-puja'],
   dayOfWeek: ['friday', 'thursday'],
   titles: {
-    hi: 'श्री सूक्तम्',
-    mr: 'श्री सूक्त',
-    hinglish: 'Shri Suktam (Rigveda Khila)',
-    en: 'Sri Suktam — Sacred Hymn to Mahalakshmi',
+    hi: 'श्री सूक्तम (ऋग्वेद)',
+    mr: 'श्री सूक्त (संपूर्ण १६ ऋचा)',
+    hinglish: 'Sri Suktam (Shri Suktam)',
+    en: 'Sri Suktam PDF — 16 Rigvedic Riks',
+  },
+  seoTitles: {
+    en: 'Sri Suktam PDF — Complete 16 Verses, Meaning & Free Print | MantraPDF',
+    hi: 'श्री सूक्तम PDF — संपूर्ण १६ श्लोक, हिंदी अर्थ व पाठ | MantraPDF',
+    mr: 'श्री सूक्त मराठी PDF — संपूर्ण १६ ऋचा व अर्थ | MantraPDF',
+    hinglish: 'Sri Suktam PDF in Hindi, Hinglish & Sanskrit (16 Verses) | MantraPDF',
   },
   seoDescriptions: {
-    main: 'Read complete 16-verse Shri Suktam in Hindi, Marathi, Hinglish, and English with Phalashruti Avartan markers and clear pronunciation.',
-    pdf: 'Download vector Shri Suktam PDF for Friday puja and Diwali Lakshmi Pujan in Devanagari, Hinglish, or dual-language A4 format.',
+    en: 'Read and download complete 16-verse Sri Suktam PDF in Sanskrit, Hindi, Marathi, and Hinglish with Phalashruti Avartan counter and bilingual A4 print.',
+    hi: 'शुक्रवार व दिवाली लक्ष्मी पूजन के लिए संपूर्ण श्री सूक्तम PDF हिंदी अर्थ और स्पष्ट उच्चारण के साथ पढ़ें व डाउनलोड करें।',
+    mr: 'लक्ष्मीपूजन व मार्गशीर्ष गुरुवारसाठी संपूर्ण १६ ऋचांचे श्री सूक्त मराठी बाळबोध PDF अर्थ व आवर्तन काउंटरसह डाउनलोड करा.',
+    hinglish: 'Sri Suktam PDF (16 verses) Hindi, Marathi aur Hinglish arth ke saath padhein aur free A4 PDF download karein.',
   },
   supportsAvartanCounter: true,
   defaultAvartanTargets: [1, 11, 21],
@@ -93,19 +100,19 @@ export const shriSuktam: DevotionalDocument = {
       'Recited on Fridays, Margashirsha Guruvar, Sharad Purnima, and Diwali Lakshmi Pujan.',
     avartanRuleNote:
       'In multi-avartan recitation (11x / 21x), recite Riks 1–15 per round and include Rik 16 (Phalashruti) on the final round.',
-    traditionalSequenceNextSlug: 'ganpati-atharvashirsha',
+    traditionalSequenceNextSlug: 'ganpati-atharvashirsha-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
-        slug: 'durge-durghat-bhari',
-        label: 'Pair with Devi Aarti on AartiPDF.in',
-        url: 'https://aartipdf.in/durge-durghat-bhari',
+        slug: 'durga-mata-ki-aarti-pdf',
+        label: 'Pair with Durga Mata / Devi Aarti',
+        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/durga-mata-ki-aarti-pdf/',
       },
       {
         domain: 'bhajanpdf',
-        slug: 'margashirsha-guruvar-katha',
-        label: 'Read Margashirsha Guruvar Katha on BhajanPDF.in',
-        url: 'https://bhajanpdf.in/margashirsha-guruvar-katha',
+        slug: 'haripath-abhang-pdf',
+        label: 'Read Sant Haripath',
+        url: 'https://atharvamahamuni.github.io/pdf-print-studio/haripath-abhang-pdf/',
       },
     ],
     scienceAndMindfulnessNote:
