@@ -1,0 +1,33 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PdfCustomizer from '../components/PdfCustomizer.astro';
+import { PRAYERS } from '../data/prayers';
+import { SITE_CONFIG } from '../data/site';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: `${SITE_CONFIG.brandName} Booklet Builder`,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Any',
+  url: `${SITE_CONFIG.canonicalOrigin}/booklet-builder`,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
+};
+---
+
+<BaseLayout
+  title={`Custom Mantra & Puja PDF Booklet Builder | ${SITE_CONFIG.brandName}`}
+  description="Combine Ganpati Atharvashirsha, Gayatri Mantra, Shri Suktam, and linked Puja Kit prayers into a single vector A4 PDF booklet."
+  canonicalPath="/booklet-builder"
+  jsonLd={jsonLd}
+  activeNav="builder"
+>
+  <PdfCustomizer
+    title="Puja & Mantra PDF Booklet Builder"
+    subtitle="Select one or more prayers, pick Single or Dual-Language layout, add a family header, and download a crisp vector A4 booklet."
+    initialDocs={[PRAYERS[0]]}
+    allDomainDocs={PRAYERS}
+    isBookletBuilder={true}
+    defaultAvartanGrid={true}
+  />
+</BaseLayout>

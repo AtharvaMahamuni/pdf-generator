@@ -1,0 +1,115 @@
+import type { DevotionalDocument } from '../../types/devotional';
+
+export const shriSuktam: DevotionalDocument = {
+  id: 'mantra-shri-suktam',
+  domain: 'mantrapdf',
+  slug: 'shri-suktam',
+  pdfSlug: 'shri-suktam-pdf',
+  aliases: ['sri suktam', 'lakshmi suktam', 'hiranyavarnam harinim'],
+  category: 'sukta',
+  originLanguage: 'sa',
+  deitySlugs: ['devi'],
+  festivalSlugs: ['diwali-lakshmi-puja'],
+  dayOfWeek: ['friday', 'thursday'],
+  titles: {
+    hi: 'श्री सूक्तम्',
+    mr: 'श्री सूक्त',
+    hinglish: 'Shri Suktam (Rigveda Khila)',
+    en: 'Sri Suktam — Sacred Hymn to Mahalakshmi',
+  },
+  seoDescriptions: {
+    main: 'Read complete 16-verse Shri Suktam in Hindi, Marathi, Hinglish, and English with Phalashruti Avartan markers and clear pronunciation.',
+    pdf: 'Download vector Shri Suktam PDF for Friday puja and Diwali Lakshmi Pujan in Devanagari, Hinglish, or dual-language A4 format.',
+  },
+  supportsAvartanCounter: true,
+  defaultAvartanTargets: [1, 11, 21],
+  composer: 'Rigveda Khila Sukta',
+  recitationMinutes: 5,
+  segments: [
+    {
+      id: 'ss-1-4',
+      label: 'Riks 1–4 · Invocation of Hiranyavarna Shri',
+      sectionType: 'main_text',
+      hi: 'हरिः ॐ ॥\nहिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम् ।\nचन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ १ ॥\nतां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।\nयस्यां हिरण्यं विन्देयं गामश्वं पुरुषानहम् ॥ २ ॥\nअश्वपूर्वां रथमध्यां हस्तिनादप्रबोधिनीम् ।\nश्रियं देवीमुपह्वये श्रीर्मा देवी जुषताम् ॥ ३ ॥\nकां सोऽस्मितां हिरण्यप्राकारामार्द्रां ज्वलन्तीं तृप्तां तर्पयन्तीम् ।\nपद्मे स्थितां पद्मवर्णां तामिहोपह्वये श्रियम् ॥ ४ ॥',
+      mr: 'हरिः ॐ ॥\nहिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम् ।\nचन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ १ ॥\nतां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।\nयस्यां हिरण्यं विन्देयं गामश्वं पुरुषानहम् ॥ २ ॥\nअश्वपूर्वां रथमध्यां हस्तिनादप्रबोधिनीम् ।\nश्रियं देवीमुपह्वये श्रीर्मा देवी जुषताम् ॥ ३ ॥\nकां सोऽस्मितां हिरण्यप्राकारामार्द्रां ज्वलन्तीं तृप्तां तर्पयन्तीम् ।\nपद्मे स्थितां पद्मवर्णां तामिहोपह्वये श्रियम् ॥ ४ ॥',
+      hinglish:
+        'Harih Om.\nHiranyavarnam harinim suvarna-rajata-srajam,\nChandram hiranmayim Lakshmim Jatavedo ma avaha. (1)\nTam ma avaha Jatavedo Lakshmim-anapagaminim,\nYasyam hiranyam vindeyam gam-ashvam purushan-aham. (2)\nAshva-purvam ratha-madhyam hastinada-prabodhinim,\nShriyam devim-upahvaye Shrirma devi jushatam. (3)\nKam so-smitam hiranya-prakaram-ardram jvalantim triptam tarpayantim,\nPadme sthitam padma-varnam tam-ihopahvaye Shriyam. (4)',
+      en: 'O Agni (Jatavedas), invoke for me Goddess Lakshmi—golden-hued, adorned with garlands of gold and silver, serene as the moon. Unfading and compassionate, seated on the lotus, radiant and ever-content while nourishing all beings—I invite Devi Shri here.',
+      samasaBreakdown: 'सुवर्ण + रजत + स्रजाम् · हस्ति + नाद + प्रबोधिनीम् · पद्म + वर्णाम्',
+      bhavarth_hi:
+        'अग्निदेव से स्वर्ण-आभा, करुणा से आर्द्र, कमलवासिनी एवं नित्य प्रसन्न रहने वाली स्थिर श्री (महालक्ष्मी) के आवाहन की प्रार्थना।',
+      bhavarth_mr:
+        'अग्निदेवास सुवर्णकांती, करुणायुक्त व कमलवासिनी अशा स्थिर महालक्ष्मीचे घरात व जीवनात आवाहन करण्याची वैदिक प्रार्थना.',
+      glossary: [
+        { term: 'जातवेदो', meaning: 'O All-Knowing Sacred Fire (Agni)', transliteration: 'Jatavedo' },
+        { term: 'अनपगामिनीम्', meaning: 'Steadfast, never departing', transliteration: 'Anapagaminim' },
+      ],
+    },
+    {
+      id: 'ss-5-8',
+      label: 'Riks 5–8 · Dispelling Alakshmi & Scarcity',
+      sectionType: 'main_text',
+      hi: 'चन्द्रां प्रभासां यशसा ज्वलन्तीं श्रियं लोके देवजुष्टामुदाराम् ।\nतां पद्मिनीमीं शरणमहं प्रपद्येऽलक्ष्मीर्मे नश्यतां त्वां वृणे ॥ ५ ॥\nआदित्यवर्णे तपसोऽधिजातो वनस्पतिस्तव वृक्षोऽथ बिल्वः ।\nतस्य फलानि तपसानुदन्तु मायान्तरायाश्च बाह्या अलक्ष्मीः ॥ ६ ॥\nउपैतु मां देवसखः कीर्तिश्च मणिना सह ।\nप्रादुर्भूतोऽस्मि राष्ट्रेऽस्मिन् कीर्तिमृद्धिं ददातु मे ॥ ७ ॥\nक्षुत्पिपासामलां ज्येष्ठामलक्ष्मीं नाशयाम्यहम् ।\nअभूतिमसमृद्धिं च सर्वां निर्णुद मे गृहात् ॥ ८ ॥',
+      mr: 'चन्द्रां प्रभासां यशसा ज्वलन्तीं श्रियं लोके देवजुष्टामुदाराम् ।\nतां पद्मिनीमीं शरणमहं प्रपद्येऽलक्ष्मीर्मे नश्यतां त्वां वृणे ॥ ५ ॥\nआदित्यवर्णे तपसोऽधिजातो वनस्पतिस्तव वृक्षोऽथ बिल्वः ।\nतस्य फलानि तपसानुदन्तु मायान्तरायाश्च बाह्या अलक्ष्मीः ॥ ६ ॥\nउपैतु मां देवसखः कीर्तिश्च मणिना सह ।\nप्रादुर्भूतोऽस्मि राष्ट्रेऽस्मिन् कीर्तिमृद्धिं ददातु मे ॥ ७ ॥\nक्षुत्पिपासामलां ज्येष्ठामलक्ष्मीं नाशयाम्यहम् ।\nअभूतिमसमृद्धिं च सर्वां निर्णुद मे गृहात् ॥ ८ ॥',
+      hinglish:
+        'Chandram prabhasam yashasa jvalantim Shriyam loke deva-jushtam-udaram,\nTam padminim-im sharanam-aham prapadye-alakshmirmey nashyatam tvam vrine. (5)\nAditya-varne tapaso-adhijato vanaspatis-tava vriksho-atha bilvah,\nTasya phalani tapasanudantu mayantarayash-cha bahya alakshmih. (6)\nUpaitu mam deva-sakhah kirtish-cha manina saha,\nPradurbhuto-asmi rashtre-asmin kirtim-riddhim dadatu me. (7)\nKshut-pipasa-malam jyeshtham-alakshmim nashayamy-aham,\nAbhutim-asamriddhim cha sarvam nirnuda me grihat. (8)',
+      en: 'I take refuge in lotus-abiding Shri so negativity and inertia dissolve. Born of penance, the sacred Bilva tree carries Your blessing—may its grace dispel both inner delusion and outer scarcity, bringing noble fame, abundance, and freedom from hunger and decay.',
+      samasaBreakdown: 'आदित्य + वर्णे · क्षुत् + पिपासा + मलाम् · अभूतिम् + असमृद्धिम्',
+    },
+    {
+      id: 'ss-9-12',
+      label: 'Riks 9–12 · Gandhadvara & Living Abundance',
+      sectionType: 'main_text',
+      hi: 'गन्धद्वारां दुराधर्षां नित्यपुष्टां करीषिणीम् ।\nईश्वरीं सर्वभूतानां तामिहोपह्वये श्रियम् ॥ ९ ॥\nमनसः काममाकूतिं वाचः सत्यमशीमहि ।\nपशूनां रूपमन्नस्य मयि श्रीः श्रयतां यशः ॥ १० ॥\nकर्दमेन प्रजाभूता मयि सम्भव कर्दम ।\nश्रियं वासय मे कुले मातरं पद्ममालिनीम् ॥ ११ ॥\nआपः सृजन्तु स्निग्धानि चिक्लीत वस मे गृहे ।\nनि च देवीं मातरं श्रियं वासय मे कुले ॥ १२ ॥',
+      mr: 'गन्धद्वारां दुराधर्षां नित्यपुष्टां करीषिणीम् ।\nईश्वरीं सर्वभूतानां तामिहोपह्वये श्रियम् ॥ ९ ॥\nमनसः काममाकूतिं वाचः सत्यमशीमहि ।\nपशूनां रूपमन्नस्य मयि श्रीः श्रयतां यशः ॥ १० ॥\nकर्दमेन प्रजाभूता मयि सम्भव कर्दम ।\nश्रियं वासय मे कुले मातरं पद्ममालिनीम् ॥ ११ ॥\nआपः सृजन्तु स्निग्धानि चिक्लीत वस मे गृहे ।\nनि च देवीं मातरं श्रियं वासय मे कुले ॥ १२ ॥',
+      hinglish:
+        'Gandhadvaram duradharsham nitya-pushtam karishinim,\nIshvarim sarva-bhutanam tam-ihopahvaye Shriyam. (9)\nManasah kamam-akutim vachah satyam-ashimahi,\nPashunam rupam-annasya mayi Shrih shrayatam yashah. (10)\nKardamena praja-bhuta mayi sambhava Kardama,\nShriyam vasaya me kule mataram padma-malinim. (11)\nApah srijantu snigdhani Chiklita vasa me grihe,\nNi cha devim mataram Shriyam vasaya me kule. (12)',
+      en: 'Perceptible through earth-fragrance, ever-nourishing, Sovereign of all beings — may pure intentions of mind, truthfulness of speech, wholesome nourishment, and Mother Lakshmi wearing lotus garlands dwell harmoniously in our home.',
+    },
+    {
+      id: 'ss-13-15',
+      label: 'Riks 13–15 · Concluding Invocation',
+      sectionType: 'main_text',
+      hi: 'आर्द्रां पुष्करिणीं पुष्टिं पिङ्गलां पद्ममालिनीम् ।\nचन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ १३ ॥\nआर्द्रां यः करिणीं यष्टिं सुवर्णां हेममालिनीम् ।\nसूर्यां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ १४ ॥\nतां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।\nयस्यां हिरण्यं प्रभूतं गावो दास्योऽश्वान् विन्देयं पुरुषानहम् ॥ १५ ॥',
+      mr: 'आर्द्रां पुष्करिणीं पुष्टिं पिङ्गलां पद्ममालिनीम् ।\nचन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ १३ ॥\nआर्द्रां यः करिणीं यष्टिं सुवर्णां हेममालिनीम् ।\nसूर्यां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥ १४ ॥\nतां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।\nयस्यां हिरण्यं प्रभूतं गावो दास्योऽश्वान् विन्देयं पुरुषानहम् ॥ १५ ॥',
+      hinglish:
+        'Ardram pushkarinim pushtim pingalam padma-malinim,\nChandram hiranmayim Lakshmim Jatavedo ma avaha. (13)\nArdram yah karinim yashtim suvarnam hema-malinim,\nSuryam hiranmayim Lakshmim Jatavedo ma avaha. (14)\nTam ma avaha Jatavedo Lakshmim-anapagaminim,\nYasyam hiranyam prabhutam gavo dasyo-ashvan vindeyam purushan-aham. (15)',
+      en: 'Compassionate, radiant like both moon and sun, crowned with golden lotus garlands — O Agni, bring that enduring Grace into our lives.',
+    },
+    {
+      id: 'ss-16-phalashruti',
+      label: 'Rik 16 · Phalashruti (Final Avartan)',
+      sectionType: 'phalashruti',
+      skipInIntermediateAvartans: true,
+      hi: 'यः शुचिः प्रयतो भूत्वा जुहुयादाज्यमन्वहम् ।\nसूक्तं पञ्चदशर्चं च श्रीकामः सततं जपेत् ॥ १६ ॥\n॥ इति श्रीसूक्तं समाप्तम् ॥',
+      mr: 'यः शुचिः प्रयतो भूत्वा जुहुयादाज्यमन्वहम् ।\nसूक्तं पञ्चदशर्चं च श्रीकामः सततं जपेत् ॥ १६ ॥\n॥ इति श्रीसूक्तं समाप्तम् ॥',
+      hinglish:
+        'Yah shuchih prayato bhutva juhuyad-ajyam-anvaham,\nSuktam panchadasharcham cha shrikamah satatam japet. (16)',
+      en: 'Whoever remains pure and focused, offering ghee daily with devotion and reciting this fifteen-verse hymn steadily, attains auspicious abundance and well-being.',
+    },
+  ],
+  ritualContext: {
+    whenToRecite:
+      'Recited on Fridays, Margashirsha Guruvar, Sharad Purnima, and Diwali Lakshmi Pujan.',
+    avartanRuleNote:
+      'In multi-avartan recitation (11x / 21x), recite Riks 1–15 per round and include Rik 16 (Phalashruti) on the final round.',
+    traditionalSequenceNextSlug: 'ganpati-atharvashirsha',
+    pujaKitPairings: [
+      {
+        domain: 'aartipdf',
+        slug: 'durge-durghat-bhari',
+        label: 'Pair with Devi Aarti on AartiPDF.in',
+        url: 'https://aartipdf.in/durge-durghat-bhari',
+      },
+      {
+        domain: 'bhajanpdf',
+        slug: 'margashirsha-guruvar-katha',
+        label: 'Read Margashirsha Guruvar Katha on BhajanPDF.in',
+        url: 'https://bhajanpdf.in/margashirsha-guruvar-katha',
+      },
+    ],
+    scienceAndMindfulnessNote:
+      'Paired with gratitude intention, slow Rigvedic cadence encourages emotional steadiness and mindful household ritual.',
+    sourceNote: 'Rigveda Khila Sukta (15 core Riks + 16th Phalashruti Rik).',
+  },
+};
