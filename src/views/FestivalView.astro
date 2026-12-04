@@ -18,47 +18,41 @@ const docs = festival.recommendedSlugs
 const displayName = locale === 'mr' ? festival.name.mr : locale === 'hi' ? festival.name.hi : festival.name.en;
 const descByLocale: Record<SiteLocale, string> = {
   en: `${festival.name.en}: ${festival.summary}`,
-  hi: `${festival.name.hi} पूजा मंत्र क्रम व हिंदी अर्थ सहित वेक्टर A4 PDF डाउनलोड करें।`,
-  mr: `${festival.name.mr} पठण क्रम व मराठी बाळबोध PDF आवर्तन काउंटरसह डाउनलोड करा.`,
-  hinglish: `${festival.name.en} (${festival.name.hi}) puja mantra sequence aur PDF Hinglish & Hindi mein download karein.`,
+  hi: `${festival.name.hi} पूजा मंत्र क्रम व वेक्टर A4 PDF पुस्तिका हिंदी और मराठी में डाउनलोड करें।`,
+  mr: `${festival.name.mr} संपूर्ण पूजा मंत्र क्रम मराठी बाळबोध PDF पुस्तिका डाउनलोड करा.`,
+  hinglish: `${festival.name.en} (${festival.name.hi}) complete puja mantra sequence aur free PDF download karein.`,
 };
 ---
 
-<BaseLayout
-  title={`${displayName} Mantra Sequence & PDF (${locale.toUpperCase()}) | MantraPDF`}
-  description={descByLocale[locale]}
-  baseRoutePath={`/festival/${festival.slug}`}
-  locale={locale}
-  activeNav="festivals"
->
-  <header class="sacred-hero" style="margin-bottom: 20px;">
-    <div class="mono-badge" style="margin-bottom: 8px;">Vrat &amp; Festival Sequence</div>
-    <h1 style="margin: 0 0 6px; font-weight: 400; font-size: clamp(1.6rem, 3vw, 2.2rem);">
-      {displayName} ({festival.name.hi})
-    </h1>
-    <p style="margin: 0 0 14px; color: var(--color-body); max-width: 65ch;">{festival.summary}</p>
-    <a href={withBase(`${localizedPath(locale, '/booklet-builder')}?kit=${festival.recommendedSlugs.join(',')}`)} class="btn-primary">
-      {ui.bundlePdf}
-    </a>
-  </header>
+<BaseLayout title={`${displayName} PDF (${locale.toUpperCase()}) | MantraPDF`} description={descByLocale[locale]} baseRoutePath={`/festival/${festival.slug}`} locale={locale} activeNav="festivals">
+  <div class="reader-container">
+    <nav class="back-bar no-print" aria-label="Breadcrumb">
+      <a href={withBase(localizedPath(locale, '/'))} class="back-pill">← {ui.navMain}</a>
+    </nav>
 
-  <div class="grid-cards">
-    {
-      docs.map((p, idx) => (
-        <article class="card sacred-card" style="display: flex; flex-direction: column; justify-content: space-between; gap: 12px;">
-          <div>
-            <div class="mono-badge" style="margin-bottom: 8px;">Step {idx + 1}</div>
-            <h2 class="deva-title" lang="hi" style="margin: 0 0 4px; font-size: 1.25rem;">
-              <a href={withBase(localizedPath(locale, `/${p.slug}`))} style="text-decoration: none;">{p.titles.hi}</a>
-            </h2>
-            <p style="margin: 0; font-size: 0.875rem; color: var(--color-body);">{p.titles.en}</p>
-          </div>
-          <div style="display: flex; gap: 8px;">
-            <a href={withBase(localizedPath(locale, `/${p.slug}`))} class="btn-secondary btn-compact">{ui.readAndPdfCta}</a>
-            <a href={withBase(`${localizedPath(locale, `/${p.slug}`)}#pdf-download-section`)} class="btn-primary btn-compact">{ui.downloadPdfCta}</a>
-          </div>
-        </article>
-      ))
-    }
+    <header class="reader-hero-header" style="margin-bottom: 18px;">
+      <h1 style="margin: 0 0 8px; font-weight: 400; font-size: clamp(1.65rem, 3.5vw, 2.25rem);">
+        {displayName} ({festival.name.hi})
+      </h1>
+      <p style="margin: 0 auto 16px; color: var(--color-body); max-width: 58ch;">{festival.summary}</p>
+      <a href={withBase(`${localizedPath(locale, '/booklet-builder')}?kit=${festival.recommendedSlugs.join(',')}`)} class="btn-primary">
+        {ui.bundlePdf} ↓
+      </a>
+    </header>
+
+    <div class="pothi-list">
+      {
+        docs.map((p, idx) => (
+          <a href={withBase(localizedPath(locale, `/${p.slug}`))} class="pothi-row">
+            <div>
+              <div style="font-size: 0.75rem; color: var(--color-muted); font-weight: 600;">STEP {idx + 1}</div>
+              <div class="deva-title" lang="sa" style="font-size: 1.25rem;">{p.titles.hi}</div>
+              <div style="font-size: 0.875rem; color: var(--color-muted);">{p.titles.en}</div>
+            </div>
+            <span class="pothi-row-action">{ui.readAndPdfCta} →</span>
+          </a>
+        ))
+      }
+    </div>
   </div>
 </BaseLayout>

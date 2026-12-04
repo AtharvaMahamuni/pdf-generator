@@ -1,6 +1,7 @@
 ---
 import type { DevotionalDocument, GlossaryTerm, LanguageCode, SiteLocale } from '../types/devotional';
-import { LOCALE_READER_DEFAULT, MANTRA_UI } from '../data/locales';
+import { LOCALE_READER_DEFAULT, MANTRA_UI, localizedPath } from '../data/locales';
+import { withBase } from '../lib/url';
 import SacredDecor from './SacredDecor.astro';
 
 interface Props {
@@ -14,6 +15,8 @@ const defaultLang: LanguageCode =
   locale === 'en'
     ? (doc.originLanguage === 'mr' ? 'mr' : 'hi')
     : LOCALE_READER_DEFAULT[locale];
+
+const hasSamasa = doc.segments.some((s) => Boolean(s.samasaBreakdown));
 
 function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
   if (!glossary || glossary.length === 0) return [{ text, glossaryItem: null as GlossaryTerm | null }];
@@ -43,52 +46,56 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
   data-active-lang={defaultLang}
   data-default-lang={defaultLang}
 >
-  <header class="sacred-hero" style="margin-bottom: 18px;">
-    <SacredDecor variant="mandala" />
-    <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px;">
-      <span class="mono-badge" style="text-transform: uppercase;">{doc.category}</span>
-      <span class="mono-badge">{doc.recitationMinutes} min read</span>
-      {doc.composer && <span style="font-size: 0.875rem; color: var(--color-muted);">{doc.composer}</span>}
-    </div>
+  <nav class="back-bar no-print" aria-label="Breadcrumb">
+    <a href={withBase(localizedPath(locale, '/'))} class="back-pill">← {ui.navMain}</a>
+  </nav>
 
-    <h1 class="deva-title" data-title-lang="hi" lang="hi" hidden={defaultLang !== 'hi'} style="margin: 0 0 6px; font-size: clamp(1.65rem, 3.4vw, 2.35rem);">
+  <header class="reader-hero-header">
+    <SacredDecor variant="mandala" />
+    <h1 class="deva-title" data-title-lang="hi" lang="hi" hidden={defaultLang !== 'hi'} style="margin: 0 0 6px; font-size: clamp(1.8rem, 4vw, 2.55rem);">
       {doc.titles.hi}
     </h1>
-    <h1 class="deva-title" data-title-lang="mr" lang="mr" hidden={defaultLang !== 'mr'} style="margin: 0 0 6px; font-size: clamp(1.65rem, 3.4vw, 2.35rem);">
+    <h1 class="deva-title" data-title-lang="mr" lang="mr" hidden={defaultLang !== 'mr'} style="margin: 0 0 6px; font-size: clamp(1.8rem, 4vw, 2.55rem);">
       {doc.titles.mr}
     </h1>
-    <h1 data-title-lang="hinglish" hidden={defaultLang !== 'hinglish'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.5rem, 3vw, 2.15rem);">
+    <h1 data-title-lang="hinglish" hidden={defaultLang !== 'hinglish'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.65rem, 3.5vw, 2.3rem);">
       {doc.titles.hinglish}
     </h1>
-    <h1 data-title-lang="en" hidden={defaultLang !== 'en'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.5rem, 3vw, 2.15rem);">
+    <h1 data-title-lang="en" hidden={defaultLang !== 'en'} style="margin: 0 0 6px; font-weight: 400; letter-spacing: -0.02em; font-size: clamp(1.65rem, 3.5vw, 2.3rem);">
       {doc.titles.en}
     </h1>
-    <p style="margin: 0; font-size: 0.9375rem; color: var(--color-body);">{doc.titles.en}</p>
+    <p style="margin: 0; font-size: 0.9375rem; color: var(--color-muted);">
+      {doc.titles.en} · {doc.recitationMinutes} min read
+    </p>
   </header>
 
-  <!-- 4-Language Switcher & Study Controls -->
-  <div class="no-print" style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 16px;">
-    <div class="segmented-tabs" role="group" aria-label="Verse script switcher">
+  <!-- Clear 4-Language Switcher + Single Primary Action -->
+  <div class="no-print" style="display: flex; flex-direction: column; align-items: center; gap: 12px; margin-bottom: 22px;">
+    <div class="segmented-tabs" role="group" aria-label="Choose reading script">
       <button type="button" class="seg-btn" data-set-lang="hi" aria-pressed={defaultLang === 'hi'}>हिंदी</button>
       <button type="button" class="seg-btn" data-set-lang="mr" aria-pressed={defaultLang === 'mr'}>मराठी</button>
       <button type="button" class="seg-btn" data-set-lang="hinglish" aria-pressed={defaultLang === 'hinglish'}>Hinglish</button>
       <button type="button" class="seg-btn" data-set-lang="en" aria-pressed={defaultLang === 'en'}>English</button>
     </div>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+    <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center;">
       <button type="button" id="toggle-meaning" class="btn-secondary btn-compact" aria-pressed="false">
         {ui.meaningToggle}
       </button>
-      <button type="button" id="toggle-samasa" class="btn-secondary btn-compact" aria-pressed="false">
-        {ui.samasaToggle}
-      </button>
-      <a href="#pdf-download-section" class="btn-primary btn-compact">
+      {
+        hasSamasa && (
+          <button type="button" id="toggle-samasa" class="btn-secondary btn-compact" aria-pressed="false">
+            {ui.samasaToggle}
+          </button>
+        )
+      }
+      <a href="#pdf-download-section" class="btn-primary">
         {ui.downloadPdfCta} ↓
       </a>
     </div>
   </div>
 
-  <!-- Interactive Avartan Counter (MantraPDF Flagship Feature) -->
+  <!-- Interactive Avartan Counter (Shown calmly for Chant Prayers) -->
   {
     doc.supportsAvartanCounter && (
       <section
@@ -96,23 +103,23 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
         class="card avartan-controls no-print"
         data-slug={doc.slug}
         data-default-target="1"
-        aria-label="Avartan Repetition Counter"
-        style="margin-bottom: 18px; background: var(--color-canvas-soft);"
+        aria-label="Chant repetition counter"
+        style="margin-bottom: 20px; background: var(--color-canvas-soft);"
       >
         <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px;">
           <div>
-            <div style="font-weight: 600; font-size: 0.9375rem;">Avartan / Japa Counter</div>
-            <div id="phalashruti-round-banner" style="font-size: 0.8125rem; color: var(--color-body); margin-top: 2px;">
-              Single recitation — read full text including Phalashruti.
+            <div style="font-weight: 600; font-size: 0.9375rem;">Chant Counter (Avartan)</div>
+            <div id="phalashruti-round-banner" style="font-size: 0.875rem; color: var(--color-body); margin-top: 2px;">
+              Single reading — includes closing verses.
             </div>
           </div>
           <span id="avartan-progress-label" class="mono-badge" aria-live="polite">
-            1x Single Mode
+            1x Mode
           </span>
         </div>
 
         <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;">
-          <div class="segmented-tabs" role="group" aria-label="Select Avartan target">
+          <div class="segmented-tabs" role="group" aria-label="How many rounds">
             {(doc.defaultAvartanTargets || [1, 11, 21]).map((target) => (
               <button
                 type="button"
@@ -127,7 +134,7 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
 
           <div style="display: flex; gap: 8px; flex-wrap: wrap;">
             <button type="button" id="avartan-complete-btn" class="btn-primary" hidden>
-              Complete Avartan (1 → 2)
+              +1 Round Done
             </button>
             <button type="button" id="avartan-reset-btn" class="btn-secondary">
               Reset
@@ -138,28 +145,27 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
     )
   }
 
-  <!-- Segments (All 4 languages in initial SSR HTML) -->
-  <div>
+  <!-- Clean Single-Sheet Pothi Reading Canvas (All 4 languages rendered for SEO) -->
+  <div class="pothi-paper">
     {
-      doc.segments.map((seg, idx) => {
+      doc.segments.map((seg) => {
         const isPhala = Boolean(seg.skipInIntermediateAvartans);
         const hiParts = splitWithGlossary(seg.hi, seg.glossary);
         const mrParts = splitWithGlossary(seg.mr, seg.glossary);
         return (
           <article
             class="segment-card"
-            style={`animation-delay: ${Math.min(idx * 45, 240)}ms;`}
             data-section-type={seg.sectionType || 'verse'}
             data-skip-intermediate={isPhala ? 'true' : 'false'}
             data-phalashruti-state="normal"
           >
             <div class="segment-header">
-              <span style="font-size: 0.8125rem; font-weight: 600; color: var(--color-muted);">
+              <span style="font-size: 0.8125rem; font-weight: 500; color: var(--color-muted);">
                 {seg.label || 'Verse'}
               </span>
-              {doc.supportsAvartanCounter && seg.sectionType && (
-                <span class="mono-badge">
-                  {isPhala ? 'Phalashruti · Final Round Only' : 'Repeat Every Avartan'}
+              {doc.supportsAvartanCounter && isPhala && (
+                <span style="font-size: 0.75rem; color: var(--color-muted);">
+                  Final round only
                 </span>
               )}
             </div>
@@ -213,7 +219,7 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
 
               {seg.samasaBreakdown && (
                 <div class="samasa-box" hidden>
-                  <strong>Samasa / Word Split: </strong>
+                  <strong>Word Breakdown: </strong>
                   <span lang="sa">{seg.samasaBreakdown}</span>
                 </div>
               )}

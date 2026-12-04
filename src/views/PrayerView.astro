@@ -20,9 +20,7 @@ const { doc, locale } = Astro.props;
 const ui = MANTRA_UI[locale];
 const baseRoutePath = `/${doc.slug}`;
 const canonicalUrl = `${SITE_CONFIG.canonicalOrigin}${localizedPath(locale, baseRoutePath)}`;
-const pageTitle =
-  doc.seoTitles?.[locale] ||
-  `${doc.titles.hinglish} PDF (${doc.titles.hi}) | ${SITE_CONFIG.brandName}`;
+const pageTitle = doc.seoTitles?.[locale] || `${doc.titles.hinglish} | ${SITE_CONFIG.brandName}`;
 
 const jsonLd = [
   {
@@ -30,64 +28,35 @@ const jsonLd = [
     '@type': 'Article',
     headline: pageTitle,
     inLanguage: LOCALE_HTML_LANG[locale],
-    author: {
-      '@type': 'Person',
-      name: SITE_CONFIG.authorName,
-      alternateName: SITE_CONFIG.authorHandle,
-    },
+    author: { '@type': 'Person', name: SITE_CONFIG.authorName, alternateName: SITE_CONFIG.authorHandle },
     mainEntityOfPage: canonicalUrl,
   },
   {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
-    name: `${doc.titles.en} Generator`,
+    name: `${doc.titles.en} PDF Generator`,
     applicationCategory: 'UtilitiesApplication',
     operatingSystem: 'Any',
     url: canonicalUrl,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
   },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      {
-        '@type': 'ListItem',
-        position: 1,
-        name: SITE_CONFIG.brandName,
-        item: `${SITE_CONFIG.canonicalOrigin}${localizedPath(locale, '/')}`,
-      },
-      { '@type': 'ListItem', position: 2, name: doc.titles.en, item: canonicalUrl },
-    ],
-  },
 ];
 ---
 
-<BaseLayout
-  title={pageTitle}
-  description={doc.seoDescriptions[locale]}
-  baseRoutePath={baseRoutePath}
-  locale={locale}
-  jsonLd={jsonLd}
->
+<BaseLayout title={pageTitle} description={doc.seoDescriptions[locale]} baseRoutePath={baseRoutePath} locale={locale} jsonLd={jsonLd}>
   <FourLangReader doc={doc} locale={locale} />
-
-  <SacredDecor variant="divider" label="॥ PDF डाउनलोड ॥" />
-
-  <section id="pdf-download-section" style="margin-top: 8px;">
+  <SacredDecor variant="divider" label="॥ PDF ॥" />
+  <section id="pdf-download-section" style="max-width: 840px; margin: 8px auto 0;">
     <PdfCustomizer
       title={ui.customizePdfHeading}
       subtitle={ui.customizePdfSub}
       initialDocs={[doc]}
       allDomainDocs={PRAYERS}
-      defaultAvartanGrid={Boolean(doc.supportsAvartanCounter)}
+      defaultAvartanGrid={doc.supportsAvartanCounter}
       locale={locale}
-      lazy={false}
     />
   </section>
-
-  <div class="reader-container">
-    <CompletePujaKit doc={doc} />
-  </div>
+  <div class="reader-container"><CompletePujaKit doc={doc} locale={locale} /></div>
   <SeoRitualContext doc={doc} locale={locale} />
   <FloatingDock pdfTarget="#pdf-download-section" />
 </BaseLayout>
