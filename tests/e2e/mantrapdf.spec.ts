@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
@@ -51,6 +52,11 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
       page.click('#pdf-download-btn'),
     ]);
     expect(download.suggestedFilename()).toContain('ganpati-atharvashirsha-pdf');
+    const pdfPath = await download.path();
+    expect(pdfPath).toBeTruthy();
+    const pdfText = fs.readFileSync(pdfPath!).toString('latin1');
+    expect(pdfText).toContain('/URI');
+    expect(pdfText).toContain('ganpati-atharvashirsha-pdf');
   });
 
   test('Mobile 320px and 375px viewports have zero horizontal overflow', async ({ page }) => {

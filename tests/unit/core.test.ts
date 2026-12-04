@@ -46,5 +46,6 @@ describe('Typst PDF source generation', () => {
     expect(typ).toContain('Sharma Family Sankashti Puja');
     expect(typ).toContain('21-Avartan / Japa Recitation Tracker');
     expect(typ).toContain('Noto Serif Devanagari');
+    expect(typ).toContain('#link("https://atharvamahamuni.github.io/pdf-generator/")');
   });
 });
