@@ -11,6 +11,20 @@ export const FESTIVALS: FestivalMeta[] = [
     summary:
       'Recite Ganpati Atharvashirsha (11x or 21x Avartan) and Sankatnashan Ganesh Stotra before evening moonrise, then pair with Sukhkarta Dukhharta on AartiPDF.in.',
     recommendedSlugs: ['ganpati-atharvashirsha-pdf', 'sankatnashan-ganesh-stotra-pdf'],
+    guideNote:
+      'Traditional Sankashti Chaturthi worship follows four simple steps before Chandrodaya (moonrise): Ganpati Puja with durva grass, 11 or 21 Avartans of Ganpati Atharvashirsha (Phalashruti on the final round only), Sankatnashan Ganesh Stotra, and Aarti.',
+    qa: [
+      {
+        question: 'What is the proper Phalashruti rule for 21 Avartans on Sankashti Chaturthi?',
+        answer:
+          'Recite the Shanti Mantra and Verses 1 through 10 on rounds 1 to 20, ending at Shri Varadamurtaye Namah, and recite the full Phalashruti only once at the end of the 21st round.',
+      },
+      {
+        question: 'Can I download one combined Sankashti Chaturthi PDF booklet?',
+        answer:
+          'Yes. Click Bundle Puja PDF above to generate an A4 PDF containing Ganpati Atharvashirsha, Sankatnashan Ganesh Stotra, and a 21-Avartan tick grid.',
+      },
+    ],
   },
   {
     slug: 'mahashivratri',
@@ -22,6 +36,15 @@ export const FESTIVALS: FestivalMeta[] = [
     summary:
       'Evening and Brahma Muhurta Japa sequence centered on Mahamrityunjaya Mantra (108x) and Gayatri Mantra.',
     recommendedSlugs: ['mahamrityunjaya-mantra-pdf', 'gayatri-mantra-pdf'],
+    guideNote:
+      'Across Mondays, Pradosh Vrat, and Mahashivratri four-prahar worship, keep japa unhurried with clear pronunciation and print a 108-japa tally sheet when reciting with family.',
+    qa: [
+      {
+        question: 'How many Mahamrityunjaya repetitions are customary on Mahashivratri?',
+        answer:
+          'Many devotees perform one or more full 108-count Rudraksha mala cycles during Mahashivratri night or Pradosh dusk, followed by Shiv Aarti.',
+      },
+    ],
   },
   {
     slug: 'diwali-lakshmi-puja',
@@ -33,6 +56,15 @@ export const FESTIVALS: FestivalMeta[] = [
     summary:
       'Begin with Ganpati Atharvashirsha followed by the 16 Riks of Rigvedic Sri Suktam for auspicious household recitation.',
     recommendedSlugs: ['ganpati-atharvashirsha-pdf', 'sri-suktam-pdf'],
+    guideNote:
+      'Diwali Lakshmi Pujan traditionally begins by invoking Lord Ganesha (Ganpati Atharvashirsha) for clear beginnings before reciting the 16 Rigvedic verses of Sri Suktam with flowers and a lit ghee diya.',
+    qa: [
+      {
+        question: 'Why is Ganpati Atharvashirsha recited before Sri Suktam on Diwali?',
+        answer:
+          'Hindu ritual tradition invokes Lord Ganesha (Prathama Pujya) first at any puja before offering Sri Suktam to Maa Mahalakshmi.',
+      },
+    ],
   },
 ];
 

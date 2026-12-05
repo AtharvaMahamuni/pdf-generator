@@ -8,19 +8,34 @@ import { FESTIVALS } from '../data/festivals';
 import { SITE_CONFIG } from '../data/site';
 import { MANTRA_UI, localizedPath } from '../data/locales';
 import type { SiteLocale } from '../types/devotional';
-import { withBase } from '../lib/url';
+import { resolveCanonicalUrl, withBase } from '../lib/url';
 
 interface Props {
   locale: SiteLocale;
 }
 const { locale } = Astro.props;
 const ui = MANTRA_UI[locale];
+const homeUrl = resolveCanonicalUrl(Astro.site, SITE_CONFIG.canonicalOrigin, localizedPath(locale, '/'));
+const homeFaqs = [
+  {
+    q: 'Are all mantra PDFs on MantraPDF.in free without sign-up or ads?',
+    a: 'Yes. Every Vedic mantra, sukta, and stotra sheet is free to read and download as an A4 vector PDF directly in your browser without accounts, popups, or watermarks.',
+  },
+  {
+    q: 'How does the 11x and 21x Avartan counter handle Phalashruti?',
+    a: 'On Ganpati Atharvashirsha and Sri Suktam, selecting 11x or 21x mode pauses the closing Phalashruti section during intermediate rounds and highlights it only on your final round.',
+  },
+  {
+    q: 'Can elders read Hindi and Marathi Balbodh text in larger font sizes?',
+    a: 'Yes. Use the A- / A+ controls in the top bar for comfortable mobile or desktop reading, and adjust the PDF font size slider before generating a high-contrast printout.',
+  },
+];
 const jsonLd = [
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: SITE_CONFIG.brandName,
-    url: `${SITE_CONFIG.canonicalOrigin}${localizedPath(locale, '/')}`,
+    url: homeUrl,
     description: ui.homeSeoDesc,
   },
   {
@@ -124,5 +139,17 @@ const jsonLd = [
         BhajanPDF: Haripath &amp; Abhangs →
       </a>
     </div>
+  </section>
+
+  <section aria-labelledby="home-faq-heading" style="max-width: 720px; margin: 28px auto 0; padding-top: 22px; border-top: 1px solid var(--color-hairline-soft);">
+    <h2 id="home-faq-heading" style="margin: 0 0 10px; font-weight: 400; font-size: 1.25rem;">
+      Common Questions
+    </h2>
+    {homeFaqs.map((item) => (
+      <article style="border-bottom: 1px solid var(--color-hairline-soft); padding: 10px 0;">
+        <h3 style="margin: 0 0 4px; font-weight: 600; font-size: 0.96875rem; color: var(--color-ink);">{item.q}</h3>
+        <p style="margin: 0; font-size: 0.9rem; color: var(--color-body); line-height: 1.6;">{item.a}</p>
+      </article>
+    ))}
   </section>
 </BaseLayout>
