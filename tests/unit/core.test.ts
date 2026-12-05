@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { PRAYERS } from '../../src/data/prayers';
 import { computePhalashrutiState } from '../../src/lib/avartan-counter';
 import { buildTypstSource, docToPdfRenderDoc } from '../../src/lib/typst-pdf';
+import { getWatermarkSvg, resolveWatermarkTheme } from '../../src/lib/sacred-graphics';
 
 describe('MantraPDF content & SEO slug integrity', () => {
   it('all documents use -pdf SEO slugs and have non-empty 4-language verses', () => {
@@ -47,5 +48,20 @@ describe('Typst PDF source generation', () => {
     expect(typ).toContain('21-Avartan / Japa Recitation Tracker');
     expect(typ).toContain('Noto Serif Devanagari');
     expect(typ).toContain('#link("https://atharvamahamuni.github.io/pdf-generator/")');
+    expect(typ).toContain('/sacred-watermark.svg');
+
+    const noWm = buildTypstSource({
+      docs: [docToPdfRenderDoc(PRAYERS[0])],
+      primaryLang: 'hi',
+      layout: 'single',
+      theme: 'temple-manuscript',
+      includeWatermark: false,
+    });
+    expect(noWm).not.toContain('/sacred-watermark.svg');
+
+    expect(resolveWatermarkTheme([{ slug: 'sri-suktam-pdf' }])).toBe('sri-yantra');
+    expect(resolveWatermarkTheme([{ slug: 'ganpati-atharvashirsha-pdf' }])).toBe('ganesh-lotus');
+    expect(resolveWatermarkTheme([{ slug: 'haripath-abhang-pdf' }])).toBe('satsang-veena');
+    expect(getWatermarkSvg('sri-yantra')).toContain('<svg');
   });
 });
