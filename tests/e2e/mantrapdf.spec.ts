@@ -53,6 +53,8 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
     }
     await page.click('#pdf-zoom-inc');
     await expect(page.locator('#pdf-zoom-label')).toHaveText('120%');
+    await page.click('#pdf-font-inc');
+    await expect(page.locator('#pdf-font-label')).toHaveText('12.5pt');
     await page.click('#pdf-view-mode-btn');
     await expect(page.locator('#pdf-view-mode-btn')).toHaveAttribute('aria-pressed', 'true');
     const axeViewer = await new AxeBuilder({ page: page as never }).analyze();

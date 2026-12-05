@@ -59,9 +59,10 @@ describe('Typst PDF source generation', () => {
     });
     expect(noWm).not.toContain('/sacred-watermark.svg');
 
-    expect(resolveWatermarkTheme([{ slug: 'sri-suktam-pdf' }])).toBe('sri-yantra');
-    expect(resolveWatermarkTheme([{ slug: 'ganpati-atharvashirsha-pdf' }])).toBe('ganesh-lotus');
-    expect(resolveWatermarkTheme([{ slug: 'haripath-abhang-pdf' }])).toBe('satsang-veena');
-    expect(getWatermarkSvg('sri-yantra')).toContain('<svg');
+    expect(resolveWatermarkTheme([{ slug: 'sri-suktam-pdf' }])).toBe('devi-minimal');
+    expect(resolveWatermarkTheme([{ slug: 'ganpati-atharvashirsha-pdf' }])).toBe('ganesh-face');
+    expect(resolveWatermarkTheme([{ slug: 'mahamrityunjaya-mantra-pdf' }])).toBe('shiva-damaru');
+    expect(resolveWatermarkTheme([{ slug: 'haripath-abhang-pdf' }])).toBe('bhajan-minimal');
+    expect(getWatermarkSvg('ganesh-face')).toContain('<svg');
   });
 });
