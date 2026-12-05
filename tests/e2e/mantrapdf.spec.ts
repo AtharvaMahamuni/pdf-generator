@@ -46,6 +46,17 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
 
     const svg = page.locator('#pdf-svg-preview svg').first();
     await expect(svg).toBeVisible({ timeout: 30_000 });
+    await expect(page.locator('#pdf-page-indicator')).toContainText('Page 1 of');
+    if (await page.locator('#pdf-page-next').isEnabled()) {
+      await page.click('#pdf-page-next');
+      await expect(page.locator('#pdf-page-indicator')).toContainText('Page 2 of');
+    }
+    await page.click('#pdf-zoom-inc');
+    await expect(page.locator('#pdf-zoom-label')).toHaveText('120%');
+    await page.click('#pdf-view-mode-btn');
+    await expect(page.locator('#pdf-view-mode-btn')).toHaveAttribute('aria-pressed', 'true');
+    const axeViewer = await new AxeBuilder({ page: page as never }).analyze();
+    expect(axeViewer.violations).toEqual([]);
 
     const [download] = await Promise.all([
       page.waitForEvent('download'),
