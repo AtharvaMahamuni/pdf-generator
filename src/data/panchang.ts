@@ -67,7 +67,7 @@ export function resolveTodayPanchang(date = new Date()) {
   const vaar = VAAR_SUGGESTIONS[date.getDay()] ?? VAAR_SUGGESTIONS[5];
   return {
     heading: `${vaar.dayName} · ${vaar.deityFocus}`,
-    subtitle: `${vaar.title} — read across 4 scripts or bundle into an A4 PDF.`,
+    subtitle: `${vaar.title}: read across 4 scripts or bundle into an A4 PDF.`,
     slugs: vaar.slugs,
     festivalUrl: vaar.festivalSlug ? `/festival/${vaar.festivalSlug}` : '/booklet-builder',
   };

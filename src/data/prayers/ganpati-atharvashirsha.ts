@@ -17,9 +17,9 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
     en: 'Sri Ganapati Atharvashirsha PDF',
   },
   seoTitles: {
-    en: 'Ganpati Atharvashirsha PDF — Sanskrit, Meaning & 21x Avartan Counter | MantraPDF',
-    hi: 'गणपति अथर्वशीर्ष PDF (हिंदी अर्थ व २१ आवर्तन काउंटर सहित) | MantraPDF',
-    mr: 'गणपती अथर्वशीर्ष मराठी PDF (अर्थ व २१ आवर्तन काउंटर) | MantraPDF',
+    en: 'Ganpati Atharvashirsha PDF: Marathi, Hindi, Meaning & 21x Avartan | MantraPDF',
+    hi: 'गणपति अथर्वशीर्ष PDF: हिंदी अर्थ व २१ आवर्तन काउंटर सहित | MantraPDF',
+    mr: 'गणपती अथर्वशीर्ष मराठी PDF: संपूर्ण अर्थ व २१ आवर्तन काउंटर | MantraPDF',
     hinglish: 'Ganpati Atharvashirsha PDF in Hindi, Marathi & Hinglish | MantraPDF',
   },
   seoDescriptions: {
@@ -79,7 +79,7 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
       mr: 'अव त्वं माम् । अव वक्तारम् । अव श्रोतारम् । अव दातारम् । अव धातारम् ।\nअवानूचानमव शिष्यम् । अव पश्चात्तात् । अव पुरस्तात् ।\nअवोत्तरात्तात् । अव दक्षिणात्तात् । अव चोर्ध्वात्तात् । अधरात्तात् ।\nसर्वतो मां पाहि पाहि समन्तात् ॥ ३ ॥\nत्वं वाङ्मयस्त्वं चिन्मयः । त्वमानन्दमयस्त्वं ब्रह्ममयः ।\nत्वं सच्चिदानन्दोऽद्वितीयोऽसि । त्वं प्रत्यक्षं ब्रह्मासि ।\nत्वं ज्ञानमयो विज्ञानमयोऽसि ॥ ४ ॥',
       hinglish:
         'Ava tvam mam. Ava vaktaram. Ava shrotaram. Ava dataram. Ava dhataram.\nAvanuchanam-ava shishyam. Ava pashchattat. Ava purastat.\nAvottarattat. Ava dakshinattat. Ava chordhvattat. Adharattat.\nSarvato mam pahi pahi samantat. (3)\nTvam vangmayas-tvam chinmayah. Tvam-anandamayas-tvam brahmamayah.\nTvam satchidanando-advitiyo-asi. Tvam pratyaksham Brahma-asi.\nTvam jnanamayo vijnanamayo-asi. (4)',
-      en: 'Protect me, the speaker, the listener, the giver, the teacher, and the student. Protect from behind, before, north, south, above, and below — guard me from every side. You are speech, pure consciousness, bliss, and Brahman; You are non-dual Satchidananda, both sacred knowledge and realized wisdom.',
+      en: 'Protect me, the speaker, the listener, the giver, the teacher, and the student. Protect from behind, before, north, south, above, and below; guard me from every side. You are speech, pure consciousness, bliss, and Brahman; You are non-dual Satchidananda, both sacred knowledge and realized wisdom.',
       samasaBreakdown: 'अव + अनूचानम् + अव + शिष्यम् · सत् + चित् + आनन्दः + अद्वितीयः',
       bhavarth_hi:
         'सभी दिशाओं से रक्षा की प्रार्थना के साथ साधक गणपति को वाणी, चेतना, आनन्द और ज्ञान-विज्ञान का मूल स्रोत मानता है।',
@@ -116,7 +116,7 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
       mr: 'गणादिं पूर्वमुच्चार्य वर्णादींस्तदनन्तरम् ।\nअनुस्वारः परतरः । अर्धेन्दुलसितम् । तारेण ऋद्धम् ।\nएतत्तव मनुस्वरूपम् । गकारः पूर्वरूपम् । अकारो मध्यमरूपम् ।\nअनुस्वारश्चान्त्यरूपम् । बिन्दुरुत्तररूपम् । नादः संधानम् ।\nसंहिता सन्धिः । सैषा गणेशविद्या । गणक ऋषिः ।\nनिचृद्गायत्रीच्छन्दः । गणपतिर्देवता ।\nॐ गं गणपतये नमः ॥ ७ ॥',
       hinglish:
         'Ganadim purvam-uchcharya varnadims-tad-anantaram.\nAnusvarah paratarah. Ardhendu-lasitam. Tarena riddham.\nEtat-tava manu-svarupam. Gakarah purva-rupam. Akaro madhyama-rupam.\nAnusvarash-chantya-rupam. Bindur-uttara-rupam. Nadah sandhanam.\nSamhita sandhih. Saisha Ganesh-vidya. Ganaka rishih.\nNichrid-gayatri chhandah. Ganapatir-devata.\nOm Gam Ganapataye Namah. (7)',
-      en: 'Uttering "Ga" first, followed by "a" and the crescent-crowned nasal resonance "m", joined with the sacred Pranava Om — this forms Your Bija mantra "Om Gam Ganapataye Namah", whose seer is Ganaka, meter is Nichrid-Gayatri, and presiding deity is Ganapati.',
+      en: 'Uttering "Ga" first, followed by "a" and the crescent-crowned nasal resonance "m", joined with the sacred Pranava Om: this forms Your Bija mantra "Om Gam Ganapataye Namah", whose seer is Ganaka, meter is Nichrid-Gayatri, and presiding deity is Ganapati.',
       samasaBreakdown: 'गण + आदिम् · अर्ध + इन्दु + लसितम् · अनुस्वारः + च + अन्त्य + रूपम्',
       bhavarth_hi:
         'यहाँ "गं" बीज मन्त्र की ध्वनि-संरचना और "ॐ गं गणपतये नमः" इस मूल गणेश विद्या का वर्णन है।',
@@ -131,12 +131,12 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
       mr: 'एकदन्ताय विद्महे वक्रतुण्डाय धीमहि । तन्नो दन्ती प्रचोदयात् ॥ ८ ॥\nएकदन्तं चतुर्हस्तं पाशमङ्कुशधारिणम् ।\nरदं च वरदं हस्तैर्बिभ्राणं मूषकध्वजम् ।\nरक्तं लम्बोदरं शूर्पकर्णकं रक्तवाससम् ।\nरक्तगन्धानुलिप्ताङ्गं रक्तपुष्पैः सुपूजितम् ।\nभक्तानुकम्पिनं देवं जगत्कारणमच्युतम् ।\nआविर्भूतं च सृष्ट्यादौ प्रकृतेः पुरुषात्परम् ।\nएवं ध्यायति यो नित्यं स योगी योगिनां वरः ॥ ९ ॥\nनमो व्रातपतये नमो गणपतये नमः प्रमथपतये ।\nनमस्तेऽस्तु लम्बोदरायैकदन्ताय विघ्ननाशिने शिवसुताय श्रीवरदमूर्तये नमः ॥ १० ॥',
       hinglish:
         'Ekadantaya vidmahe vakratundaya dhimahi, tanno Danti prachodayat. (8)\nEkadantam chatur-hastam pasham-ankusha-dharinam.\nRadam cha varadam hastair-bibhranam mushaka-dhvajam.\nRaktam lambodaram shurpa-karnakam raktavasasam.\nRaktagandhanu-liptangam raktapushpaih supujitam.\nBhaktanukampinam devam jagat-karanam-achyutam.\nAvirbhutam cha srishtyadau prakriteh purushat-param.\nEvam dhyayati yo nityam sa yogi yoginam varah. (9)\nNamo Vratapataye namo Ganapataye namah Pramathapataye.\nNamaste-astu Lambodaraya-Ekadantaya Vighnanashine Shivasutaya Shri Varadamurtaye namah. (10)',
-      en: 'We contemplate Ekadanta and meditate on Vakratunda; may the Tusked One illumine our intellect. Four-armed, holding noose, goad, broken tusk, and boon gesture, Mouse-bannered, adorned in red sandalwood and red flowers, compassionate to devotees and prior to creation — whoever meditates thus is foremost among yogis. Salutations to the Lord of hosts, Destroyer of obstacles, Son of Shiva, Bestower of boons.',
+      en: 'We contemplate Ekadanta and meditate on Vakratunda; may the Tusked One illumine our intellect. Four-armed, holding noose, goad, broken tusk, and boon gesture, Mouse-bannered, adorned in red sandalwood and red flowers, compassionate to devotees and prior to creation: whoever meditates thus is foremost among yogis. Salutations to the Lord of hosts, Destroyer of obstacles, Son of Shiva, Bestower of boons.',
       samasaBreakdown: 'पाशम् + अङ्कुश + धारिणम् · लम्बोदराय + एकदन्ताय + विघ्ननाशिने',
       bhavarth_hi:
-        'गणेश गायत्री, चतुर्भुज सगुण ध्यान रूप और अन्त में विघ्नविनाशक श्री वरदमूर्ति को प्रणाम — बहु-आवर्तन पाठ में यहीं तक दोहराया जाता है।',
+        'गणेश गायत्री, चतुर्भुज सगुण ध्यान रूप और अन्त में विघ्नविनाशक श्री वरदमूर्ति को प्रणाम। बहु-आवर्तन पाठ में यहीं तक दोहराया जाता है।',
       bhavarth_mr:
-        'गणेश गायत्री, चतुर्भुज ध्यान आणि वरदमूर्तींना वंदन — ११ किंवा २१ आवर्तनांच्या पठणात पहिल्या नऊ/वीस आवर्तनांत येथपर्यंतच पठण केले जाते.',
+        'गणेश गायत्री, चतुर्भुज ध्यान आणि वरदमूर्तींना वंदन. ११ किंवा २१ आवर्तनांच्या पठणात पहिल्या नऊ/वीस आवर्तनांत येथपर्यंतच पठण केले जाते.',
     },
     {
       id: 'ga-phalashruti',
@@ -186,14 +186,24 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
   },
   qa: [
     {
-      question: 'Should I recite Phalashruti in every round of 21 Avartans?',
+      question: 'What is Ganpati Atharvashirsha and who wrote it?',
       answer:
-        'No. In traditional 11x or 21x Ganpati Atharvashirsha Avartans, you recite the Shanti Mantra and Verses 1–10 on rounds 1 through 20, and include the Phalashruti only on the final (21st) round.',
+        'Sri Ganapati Atharvashirsha (also called Ganapati Upanishad) is a short Atharvavedic Upanishad attributed to Rishi Ganaka as its seer in the Atharvana tradition. It unites philosophy, the Om Gam Ganapataye Namah Bija mantra, Ganesh Gayatri, and a closing Phalashruti in clear Sanskrit prose and verse.',
     },
     {
-      question: 'Can I download Ganpati Atharvashirsha PDF with an Avartan tracker?',
+      question: 'How to read Ganpati Atharvashirsha for 11 or 21 Avartans?',
       answer:
-        'Yes. Open the PDF Customizer to generate a vector A4 sheet in Hindi, Marathi, Hinglish, or Dual-Language with an optional 21-Avartan tick-box grid.',
+        'In traditional 11x or 21x Ganpati Atharvashirsha Avartans, recite the Shanti Mantra and Verses 1 to 10 on rounds 1 through 20, ending at Shri Varadamurtaye Namah. Include the Phalashruti (Etad-atharvashirsham yo-adhite...) only once on the final round.',
+    },
+    {
+      question: 'When and how many times should Ganpati Atharvashirsha be chanted?',
+      answer:
+        'Devotees commonly read it once during daily morning puja, or 11 or 21 times on Tuesdays, Wednesdays, monthly Sankashti Chaturthi (before moonrise), and throughout Ganeshotsav.',
+    },
+    {
+      question: 'Can I download Ganpati Atharvashirsha PDF in Marathi and Hindi with an Avartan tracker?',
+      answer:
+        'Yes. Switch tabs above between Marathi Balbodh, Hindi, Hinglish, and English, or open the PDF Customizer to generate a print-ready A4 PDF with an optional 21-Avartan tick-box grid.',
     },
   ],
 };

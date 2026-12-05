@@ -65,9 +65,9 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
   {
     slug: 'haripath-abhang-pdf',
     domain: 'bhajanpdf',
-    titleEn: 'Haripath (Abhang 1 — Sant Dnyaneshwar)',
-    titleHi: 'हरिपाठ (अभंग १ — संत ज्ञानेश्वर)',
-    titleMr: 'हरिपाठ (अभंग १ — संत ज्ञानेश्वर)',
+    titleEn: 'Haripath (Abhang 1: Sant Dnyaneshwar)',
+    titleHi: 'हरिपाठ (अभंग १: संत ज्ञानेश्वर)',
+    titleMr: 'हरिपाठ (अभंग १: संत ज्ञानेश्वर)',
     originLanguage: 'mr',
     segments: [
       {
@@ -77,7 +77,7 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
         mr: 'देवाचिये द्वारीं उभा क्षणभरी । तेणें मुक्ति चारी साधियेल्या ॥ १ ॥\nहरि मुखें म्हणा हरि मुखें म्हणा । पुण्याची गणना कोण करीं ॥ २ ॥',
         hinglish:
           'Devachiye dvari ubha kshanabhari, tene mukti chari sadhiyelya.\nHari mukhe mhana Hari mukhe mhana, punyachi ganana kon kari.',
-        en: 'Standing even for a moment at the threshold of the Divine grants the fourfold liberation; chant Hari with your tongue—who can count such merit?',
+        en: 'Standing even for a moment at the threshold of the Divine grants the fourfold liberation; chant Hari with your tongue: who can count such merit?',
       },
     ],
   },

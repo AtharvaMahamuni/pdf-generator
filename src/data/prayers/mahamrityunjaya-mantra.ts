@@ -14,19 +14,19 @@ export const mahamrityunjayaMantra: DevotionalDocument = {
     hi: 'महामृत्युंजय मंत्र',
     mr: 'महामृत्युंजय मंत्र',
     hinglish: 'Mahamrityunjaya Mantra (Om Tryambakam)',
-    en: 'Mahamrityunjaya Mantra PDF — Rigveda 7.59.12',
+    en: 'Mahamrityunjaya Mantra PDF: Rigveda 7.59.12',
   },
   seoTitles: {
-    en: 'Mahamrityunjaya Mantra PDF — Lyrics, Meaning & 108x Japa | MantraPDF',
-    hi: 'महामृत्युंजय मंत्र PDF (हिंदी अर्थ व १०८ जप काउंटर) | MantraPDF',
-    mr: 'महामृत्युंजय मंत्र मराठी PDF (अर्थ व जप काउंटर) | MantraPDF',
-    hinglish: 'Mahamrityunjaya Mantra PDF in Hinglish & Hindi (108x Japa) | MantraPDF',
+    en: 'Mahamrityunjaya Mantra PDF: Meaning, Benefits, Lyrics & 108x | MantraPDF',
+    hi: 'महामृत्युंजय मंत्र PDF: हिंदी अर्थ, लाभ व १०८ जप काउंटर | MantraPDF',
+    mr: 'महामृत्युंजय मंत्र मराठी PDF: अर्थ व १०८ जप तक्ता | MantraPDF',
+    hinglish: 'Mahamrityunjaya Mantra Lyrics, Meaning & Free PDF Download | MantraPDF',
   },
   seoDescriptions: {
-    en: 'Read and download Mahamrityunjaya Mantra PDF (Om Tryambakam Yajamahe) in Hindi, Marathi, Hinglish, and English with Samasa guide and 108x Japa counter.',
-    hi: 'महामृत्युंजय मंत्र (ॐ त्र्यम्बकं यजामहे) हिंदी अर्थ, उच्चारण व १०८ जप काउंटर सहित पढ़ें व वेक्टर PDF डाउनलोड करें।',
+    en: 'Read and download Mahamrityunjaya Mantra PDF (Om Tryambakam Yajamahe) in Hindi, Marathi, Hinglish, and English with meaning, chanting safety guidance, and 108x Japa counter.',
+    hi: 'महामृत्युंजय मंत्र (ॐ त्र्यम्बकं यजामहे) हिंदी अर्थ, जप नियम, लाभ और १०८ जप काउंटर सहित वेक्टर PDF डाउनलोड करें।',
     mr: 'महामृत्युंजय मंत्र मराठी अर्थ, शुद्ध देवनागरी पाठ व १०८ जप तक्त्यासह डाउनलोड करा.',
-    hinglish: 'Mahamrityunjaya Mantra (Om Tryambakam Yajamahe) lyrics aur PDF Hinglish aur Hindi meaning ke saath download karein.',
+    hinglish: 'Mahamrityunjaya Mantra (Om Tryambakam Yajamahe) lyrics, benefits aur 108x Japa PDF free download karein.',
   },
   supportsAvartanCounter: true,
   defaultAvartanTargets: [1, 11, 21, 108],
@@ -74,14 +74,29 @@ export const mahamrityunjayaMantra: DevotionalDocument = {
       },
     ],
     scienceAndMindfulnessNote:
-      'Long resonant vowel endings ("yajamahe", "pushtivardhanam", "ma-amritat") promote slow nasal breathing and calm sympathetic nervous system arousal.',
+      'Long vowel endings ("yajamahe", "pushtivardhanam", "ma-amritat") promote slow nasal breathing and calm nervous system arousal.',
     sourceNote: 'Rigveda Mandala 7, Sukta 59, Mantra 12.',
   },
   qa: [
     {
-      question: 'What does "ma-amritat" mean at the end of Mahamrityunjaya Mantra?',
+      question: 'What does Mahamrityunjaya Mantra mean and which Veda is it from?',
       answer:
-        'It means "do not separate us from immortality (amritat)" — asking for liberation from fear and bondage without losing spiritual awareness.',
+        'From Rigveda Mandala 7, Sukta 59, Verse 12 (seer Maharshi Vashishtha), it worships Three-Eyed Shiva (Tryambaka) who nourishes strength and well-being. The ending "ma-amritat" asks not to separate us from spiritual immortality, just as a ripened fruit frees itself cleanly from the vine.',
+    },
+    {
+      question: 'Are there any side effects of chanting Mahamrityunjaya Mantra?',
+      answer:
+        'No. Chanting Mahamrityunjaya Mantra with clean pronunciation and sincere devotion has no negative side effects; Indian households chant it daily for strength, comfort during illness, and mental steadiness. Practice slowly with the Hinglish syllable guide so words like "Sugandhim Pushtivardhanam" stay clear.',
+    },
+    {
+      question: 'Can Mahamrityunjaya Mantra be chanted daily or at night?',
+      answer:
+        'Yes. You can recite it every morning after bathing, on Mondays, Pradosh evenings, Mahashivratri, or quietly at night when seeking reassurance and rest. Evening or nighttime chanting is best kept gentle or whispered silently.',
+    },
+    {
+      question: 'How many times should Mahamrityunjaya Mantra be chanted?',
+      answer:
+        'Common daily counts are 3, 11, or 21 times before starting the day, or one full 108-bead Rudraksha mala cycle (108x Japa) for dedicated prayers. Print a clean 108-japa sheet below if you prefer a paper tally.',
     },
   ],
 };

@@ -14,19 +14,19 @@ export const gayatriMantra: DevotionalDocument = {
     hi: 'गायत्री मंत्र',
     mr: 'गायत्री मंत्र',
     hinglish: 'Gayatri Mantra (Om Bhur Bhuvah Svah)',
-    en: 'Gayatri Mantra PDF — Rigveda 3.62.10',
+    en: 'Gayatri Mantra PDF: Rigveda 3.62.10',
   },
   seoTitles: {
-    en: 'Gayatri Mantra PDF — Sanskrit, Meaning & 108x Japa Grid | MantraPDF',
-    hi: 'गायत्री मंत्र PDF (हिंदी अर्थ व १०८ जप माला चार्ट) | MantraPDF',
-    mr: 'गायत्री मंत्र मराठी PDF (अर्थ व १०८ जप तक्ता) | MantraPDF',
-    hinglish: 'Gayatri Mantra PDF in Hindi & Hinglish (Meaning + 108 Japa) | MantraPDF',
+    en: 'Gayatri Mantra PDF: Meaning, Which Veda, Lyrics & 108x Japa | MantraPDF',
+    hi: 'गायत्री मंत्र PDF: हिंदी अर्थ, किस वेद से है व १०८ जप चार्ट | MantraPDF',
+    mr: 'गायत्री मंत्र मराठी PDF: अर्थ व १०८ जप तक्ता | MantraPDF',
+    hinglish: 'Gayatri Mantra in Hindi, Hinglish Meaning & 108x PDF Download | MantraPDF',
   },
   seoDescriptions: {
-    en: 'Chant and download Gayatri Mantra PDF in Hindi, Marathi, Hinglish, and English with syllable Samasa guide and 108x Japa counter.',
-    hi: 'गायत्री मंत्र हिंदी व संस्कृत अर्थ, उच्चारण गाइड और १०८ जप काउंटर के साथ पढ़ें एवं वेक्टर PDF डाउनलोड करें।',
+    en: 'Read and download Gayatri Mantra PDF (Om Bhur Bhuvah Svah) in Hindi, Marathi, Hinglish, and English with simple meaning, Rigveda 3.62.10 context, and 108x Japa tracker.',
+    hi: 'गायत्री मंत्र (ॐ भूर्भुवः स्वः) हिंदी व संस्कृत अर्थ, ऋग्वेद मंडल संदर्भ और १०८ जप काउंटर के साथ वेक्टर PDF डाउनलोड करें।',
     mr: 'गायत्री मंत्र मराठी अर्थ, अचूक उच्चार आणि १०८ जप माला तक्त्यासह वाचा व PDF डाउनलोड करा.',
-    hinglish: 'Gayatri Mantra lyrics aur PDF Hinglish, Hindi aur Marathi meaning ke saath 108x Japa counter par jaap karein.',
+    hinglish: 'Gayatri Mantra lyrics in Hindi, English meaning aur free 108x Japa PDF download karein.',
   },
   supportsAvartanCounter: true,
   defaultAvartanTargets: [1, 11, 21, 108],
@@ -79,9 +79,24 @@ export const gayatriMantra: DevotionalDocument = {
   },
   qa: [
     {
-      question: 'How many times is Gayatri Mantra chanted daily?',
+      question: 'Which Veda and Mandala is the Gayatri Mantra from?',
       answer:
-        'Common daily counts are 11, 21, or one full Mala of 108 repetitions during morning Sandhya.',
+        'The Savitri Gayatri Mantra (Om Bhur Bhuvah Svah, Tat Savitur Varenyam) comes from Rigveda Mandala 3, Sukta 62, Verse 10 (Rigveda 3.62.10). It is also preserved in the Shukla Yajurveda and Samaveda traditions.',
+    },
+    {
+      question: 'Who composed the Gayatri Mantra and which deity is it dedicated to?',
+      answer:
+        'Brahmarshi Vishwamitra is the seer (Rishi) of this Vedic hymn, composed in the 24-syllable Gayatri meter. The mantra honors Savitur, the radiant creative source of spiritual light and intellect, contemplated alongside Goddess Gayatri.',
+    },
+    {
+      question: 'What is the simple meaning of Gayatri Mantra in English and Hindi?',
+      answer:
+        'Across earth, sky, and heavens (Bhur, Bhuvah, Svah), the mantra prays: "We meditate upon the supreme radiance of the Creator (Savitur); may that light enlighten and guide our intellect (buddhi) toward clarity and right action."',
+    },
+    {
+      question: 'How many times and when should Gayatri Mantra be chanted?',
+      answer:
+        'Common daily counts are 11, 21, 24, or one full 108-bead mala during morning Sandhya, noon, or dusk. Use the PDF Customizer below to print a 108-japa check sheet for focused practice.',
     },
   ],
 };

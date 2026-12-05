@@ -17,9 +17,9 @@ export const sankatnashanGaneshStotra: DevotionalDocument = {
     en: 'Sankatnashan Ganesh Stotra PDF',
   },
   seoTitles: {
-    en: 'Sankatnashan Ganesh Stotra PDF — 12 Names, Meaning & Print | MantraPDF',
-    hi: 'संकटनाशन गणेश स्तोत्र PDF (हिंदी अर्थ व ११ आवर्तन काउंटर) | MantraPDF',
-    mr: 'संकटनाशन गणेश स्तोत्र मराठी PDF (अर्थ व पठण) | MantraPDF',
+    en: 'Sankatnashan Ganesh Stotra PDF: 12 Names, Benefits & Print | MantraPDF',
+    hi: 'संकटनाशन गणेश स्तोत्र PDF: हिंदी अर्थ, लाभ व ११ आवर्तन | MantraPDF',
+    mr: 'संकटनाशन गणेश स्तोत्र मराठी PDF: बारा नावे, अर्थ व पठण | MantraPDF',
     hinglish: 'Sankatnashan Ganesh Stotra PDF in Hindi, Marathi & Hinglish | MantraPDF',
   },
   seoDescriptions: {
@@ -44,9 +44,9 @@ export const sankatnashanGaneshStotra: DevotionalDocument = {
       en: 'Narada said: Bowing one’s head in reverence to Lord Vinayaka, son of Gauri, remember daily His twelve sacred names for longevity, noble purpose, and fulfillment: Vakratunda, Ekadanta, Krishnapingaksha, Gajavaktra, Lambodara, Vikata, Vighnaraja, Dhumravarna, Bhalachandra, Vinayaka, Ganapati, and Gajanana.',
       samasaBreakdown: 'आयुः + काम + अर्थ + सिद्धये · कृष्ण + पिङ्ग + अक्षम् · भाल + चन्द्रम्',
       bhavarth_hi:
-        'देवर्षि नारद द्वारा वर्णित श्री गणेश के बारह प्रमुख नाम — वक्रतुंड, एकदंत, कृष्णपिंगाक्ष, गजवक्त्र, लंबोदर, विकट, विघ्नराज, धूम्रवर्ण, भालचंद्र, विनायक, गणपति और गजानन।',
+        'देवर्षि नारद द्वारा वर्णित श्री गणेश के बारह प्रमुख नाम: वक्रतुंड, एकदंत, कृष्णपिंगाक्ष, गजवक्त्र, लंबोदर, विकट, विघ्नराज, धूम्रवर्ण, भालचंद्र, विनायक, गणपति और गजानन।',
       bhavarth_mr:
-        'नारद मुनींनी सांगितलेली श्री गणेशाची बारा नावे — यांच्या नित्य स्मरणाने आयुष्य, सत्कर्म आणि सर्व संकटांचे निवारण होते.',
+        'नारद मुनींनी सांगितलेली श्री गणेशाची बारा नावे: यांच्या नित्य स्मरणाने आयुष्य, सत्कर्म आणि सर्व संकटांचे निवारण होते.',
       glossary: [
         { term: 'भालचन्द्रं', meaning: 'He who bears the crescent moon upon His forehead', transliteration: 'Bhalachandram' },
       ],
@@ -88,7 +88,29 @@ export const sankatnashanGaneshStotra: DevotionalDocument = {
       },
     ],
     scienceAndMindfulnessNote:
-      'Recalling 12 structured attributes in Anushtup meter acts as a concise cognitive reset before study or work.',
-    sourceNote: 'Narada Purana — Sankatnashan Ganesh Stotram (8 verses).',
+      'Recalling 12 clear attributes of Lord Ganesha acts as a brief focus reset before study, travel, or daily work.',
+    sourceNote: 'Narada Purana, Sankatnashan Ganesh Stotram (8 verses).',
   },
+  qa: [
+    {
+      question: 'Who wrote Sankatnashan Ganesh Stotra and what are the 12 names?',
+      answer:
+        'Narrated by Devarshi Narada in the Narada Purana, this 8-verse stotra lists 12 sacred names of Ganesha: Vakratunda, Ekadanta, Krishnapingaksha, Gajavaktra, Lambodara, Vikata, Vighnaraja, Dhumravarna, Bhalachandra, Vinayaka, Ganapati, and Gajanana.',
+    },
+    {
+      question: 'What are the benefits (ke fayde) of reciting Sankatnashan Ganesh Stotra?',
+      answer:
+        'Verses 6 to 8 explain that sincere daily recitation clears practical and inner obstacles (sankat), steadies the intellect for students, and supports harmony, dharma, and peace of mind at home.',
+    },
+    {
+      question: 'When and how many times should Sankatnashan Ganesh Stotra be read?',
+      answer:
+        'It takes about two minutes to recite once during morning puja, or 11 times on Tuesdays, Wednesdays, and Sankashti Chaturthi. The Phalashruti highlights steady daily reading over six months for clarity and fearlessness.',
+    },
+    {
+      question: 'Does the PDF include Hindi, Marathi, and Hinglish meanings?',
+      answer:
+        'Yes. Choose Sanskrit/Hindi, Marathi Balbodh, Hinglish, or English above, and use the PDF Customizer below to download a single-script or dual-language A4 printout.',
+    },
+  ],
 };

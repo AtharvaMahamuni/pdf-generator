@@ -88,7 +88,7 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
     customizePdfHeading: 'Customize & Download Vector A4 PDF',
     customizePdfSub:
       'Generate a crisp, selectable Devanagari PDF in Hindi, Marathi, Hinglish, or Dual-Language with optional 21-Avartan tick grid.',
-    homeSeoTitle: 'MantraPDF.in — Vedic Mantras, Sri Suktam PDF & Avartan Counter',
+    homeSeoTitle: 'MantraPDF.in: Vedic Mantras, Sri Suktam PDF & Avartan Counter',
     homeSeoDesc:
       'Read & download Sri Suktam PDF, Ganpati Atharvashirsha PDF, Gayatri Mantra, and Mahamrityunjaya Mantra in Hindi, Marathi, Hinglish, and English.',
   },
@@ -114,7 +114,7 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
     customizePdfHeading: 'अपनी पसंद का वेक्टर A4 PDF डाउनलोड करें',
     customizePdfSub:
       'हिंदी, मराठी, हिंग्लिश या द्विभाषी लेआउट और २१-आवर्तन चार्ट के साथ शुद्ध देवनागरी PDF तुरंत बनाएँ।',
-    homeSeoTitle: 'MantraPDF.in — श्री सूक्तम PDF, गणपति अथर्वशीर्ष व वैदिक मंत्र हिंदी में',
+    homeSeoTitle: 'MantraPDF.in: श्री सूक्तम PDF, गणपति अथर्वशीर्ष व वैदिक मंत्र हिंदी में',
     homeSeoDesc:
       'श्री सूक्तम PDF, गणपति अथर्वशीर्ष PDF, गायत्री मंत्र और महामृत्युंजय मंत्र हिंदी अर्थ, आवर्तन काउंटर और प्रिंट PDF सहित।',
   },
@@ -140,7 +140,7 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
     customizePdfHeading: 'तुमची वेक्टर A4 PDF प्रत डाउनलोड करा',
     customizePdfSub:
       'मराठी बाळबोध, हिंदी, हिंग्लिश किंवा द्विभाषी मांडणीत २१-आवर्तन तक्त्यासह सुबक PDF तयार करा.',
-    homeSeoTitle: 'MantraPDF.in — गणपती अथर्वशीर्ष मराठी PDF, श्री सूक्त व स्तोत्रे',
+    homeSeoTitle: 'MantraPDF.in: गणपती अथर्वशीर्ष मराठी PDF, श्री सूक्त व स्तोत्रे',
     homeSeoDesc:
       'संपूर्ण गणपती अथर्वशीर्ष मराठी PDF, श्री सूक्त, संकटनाशन गणेश स्तोत्र आणि गायत्री मंत्र २१ आवर्तन काउंटरसह.',
   },
@@ -152,7 +152,7 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
     homeBadge: '4 Languages · 11x / 21x Avartan Counter · Instant PDF',
     homeH1: 'Vedic Mantras, Sri Suktam PDF & Ganpati Atharvashirsha',
     homeLead:
-      'Padhiye Sri Suktam, Ganpati Atharvashirsha, Gayatri Mantra aur Mahamrityunjaya Mantra Hinglish, Hindi, Marathi aur English meaning ke saath — bina kisi ad ke, seedha PDF download karein.',
+      'Padhiye Sri Suktam, Ganpati Atharvashirsha, Gayatri Mantra aur Mahamrityunjaya Mantra Hinglish, Hindi, Marathi aur English meaning ke saath, bina kisi ad ke seedha PDF download karein.',
     sectionMainTitle: 'Prasiddh Mantras & Stotras (Lyrics + PDF)',
     customBookletLink: 'Apni Puja PDF Booklet Banayein →',
     readAndPdfCta: 'Padhein & PDF',
@@ -166,7 +166,7 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
     customizePdfHeading: 'Custom Vector A4 PDF Download Karein',
     customizePdfSub:
       'Hinglish, Hindi ya Marathi mein single ya dual-language A4 PDF family header aur 21-Avartan chart ke saath banayein.',
-    homeSeoTitle: 'MantraPDF.in — Sri Suktam PDF, Ganpati Atharvashirsha & Mantras in Hinglish',
+    homeSeoTitle: 'MantraPDF.in: Sri Suktam PDF, Ganpati Atharvashirsha & Mantras in Hinglish',
     homeSeoDesc:
       'Sri Suktam PDF, Ganpati Atharvashirsha lyrics in Hinglish & Hindi, Gayatri Mantra aur Mahamrityunjaya Mantra PDF free download karein.',
   },
