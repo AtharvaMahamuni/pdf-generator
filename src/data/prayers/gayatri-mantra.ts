@@ -99,4 +99,57 @@ export const gayatriMantra: DevotionalDocument = {
         'Common daily counts are 11, 21, 24, or one full 108-bead mala during morning Sandhya, noon, or dusk. Use the PDF Customizer below to print a 108-japa check sheet for focused practice.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'गायत्री मंत्र किस वेद और किस मंडल में है?',
+        answer:
+          'गायत्री मंत्र ("ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं...") ऋग्वेद के तृतीय मंडल, सूक्त ६२ के १०वें मंत्र (ऋग्वेद ३.६२.१०) से लिया गया है।',
+      },
+      {
+        question: 'गायत्री मंत्र की रचना किस ऋषि ने की थी और यह किस देवता को समर्पित है?',
+        answer:
+          'इस मंत्र की रचना ब्रह्मर्षि विश्वामित्र ने की थी। यह ज्ञान और प्रकाश के स्रोत सविता देवता (सूर्य व गायत्री माता) को समर्पित है।',
+      },
+      {
+        question: 'गायत्री मंत्र का सरल हिंदी अर्थ क्या है?',
+        answer:
+          'हम तीनों लोकों (भूः, भुवः, स्वः) के सृष्टिकर्ता सविता देव के श्रेष्ठ तेज का ध्यान करते हैं; वह प्रकाश हमारी बुद्धि को सन्मार्ग की ओर प्रेरित करे।',
+      },
+      {
+        question: 'गायत्री मंत्र का जप कब और कितनी बार करना चाहिए?',
+        answer:
+          'प्रातः सूर्योदय, मध्याह्न या संध्या काल में ११, २४ या १०८ बार (एक माला) जप करना श्रेष्ठ माना जाता है।',
+      },
+    ],
+    mr: [
+      {
+        question: 'गायत्री मंत्र कोणत्या वेदात आहे आणि त्याचे ऋषी कोण?',
+        answer:
+          'गायत्री मंत्र ऋग्वेदाच्या ३ऱ्या मंडलातील ६२व्या सूक्तातील १०वा मंत्र असून त्याचे ऋषी महर्षी विश्वामित्र आहेत.',
+      },
+      {
+        question: 'गायत्री मंत्राचा सोपा मराठी अर्थ काय आहे?',
+        answer:
+          'आम्ही सविता देवाच्या पावन तेजाचे ध्यान करतो; ते तेज आमच्या बुद्धीला सन्मार्गाची प्रेरणा देवो.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Gayatri Mantra kis ved mein hai aur kis mandal se liya gaya hai?',
+        answer:
+          'Gayatri Mantra Rigveda ke Mandala 3, Sukta 62, Mantra 10 (3.62.10) se liya gaya hai.',
+      },
+      {
+        question: 'Gayatri Mantra ki rachna kis rishi ne ki thi aur yeh kis devta ko samarpit hai?',
+        answer:
+          'Iski rachna Brahmarshi Vishwamitra ne ki thi aur yeh Savitur devta (Surya aur Devi Gayatri) ko samarpit hai.',
+      },
+      {
+        question: 'Gayatri Mantra ka arth kya hai?',
+        answer:
+          'Iska arth hai: "Hum us srishtikarta Savitur dev ke shreshtha prakash ka dhyan karte hain; wah prakash hamari buddhi ko sahi disha mein prakashit kare."',
+      },
+    ],
+  },
 };

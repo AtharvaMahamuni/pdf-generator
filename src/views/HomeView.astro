@@ -9,6 +9,7 @@ import { SITE_CONFIG } from '../data/site';
 import { MANTRA_UI, localizedPath } from '../data/locales';
 import type { SiteLocale } from '../types/devotional';
 import { resolveCanonicalUrl, withBase } from '../lib/url';
+import { faqHeadingForLocale } from '../lib/seo';
 
 interface Props {
   locale: SiteLocale;
@@ -16,20 +17,66 @@ interface Props {
 const { locale } = Astro.props;
 const ui = MANTRA_UI[locale];
 const homeUrl = resolveCanonicalUrl(Astro.site, SITE_CONFIG.canonicalOrigin, localizedPath(locale, '/'));
-const homeFaqs = [
-  {
-    q: 'Are all mantra PDFs on MantraPDF.in free without sign-up or ads?',
-    a: 'Yes. Every Vedic mantra, sukta, and stotra sheet is free to read and download as an A4 vector PDF directly in your browser without accounts, popups, or watermarks.',
-  },
-  {
-    q: 'How does the 11x and 21x Avartan counter handle Phalashruti?',
-    a: 'On Ganpati Atharvashirsha and Sri Suktam, selecting 11x or 21x mode pauses the closing Phalashruti section during intermediate rounds and highlights it only on your final round.',
-  },
-  {
-    q: 'Can elders read Hindi and Marathi Balbodh text in larger font sizes?',
-    a: 'Yes. Use the A- / A+ controls in the top bar for comfortable mobile or desktop reading, and adjust the PDF font size slider before generating a high-contrast printout.',
-  },
-];
+const homeFaqsByLocale = {
+  en: [
+    {
+      q: 'Are all mantra PDFs on MantraPDF.in free without sign-up or ads?',
+      a: 'Yes. Every Vedic mantra, sukta, and stotra sheet is free to read and download as an A4 vector PDF directly in your browser without accounts, popups, or watermarks.',
+    },
+    {
+      q: 'How does the 11x and 21x Avartan counter handle Phalashruti?',
+      a: 'On Ganpati Atharvashirsha and Sri Suktam, selecting 11x or 21x mode pauses the closing Phalashruti section during intermediate rounds and highlights it only on your final round.',
+    },
+    {
+      q: 'Can elders read Hindi and Marathi Balbodh text in larger font sizes?',
+      a: 'Yes. Use the A- / A+ controls in the top bar for comfortable mobile or desktop reading, and adjust the PDF font size slider before generating a high-contrast printout.',
+    },
+  ],
+  hi: [
+    {
+      q: 'क्या MantraPDF.in पर सभी मंत्र PDF बिना किसी शुल्क और विज्ञापन के उपलब्ध हैं?',
+      a: 'जी हाँ। सभी वैदिक मंत्र, श्री सूक्तम, गणपति अथर्वशीर्ष और स्तोत्र बिना लॉगिन व बिना किसी विज्ञापन के सीधे आपके ब्राउज़र में A4 PDF के रूप में डाउनलोड होते हैं।',
+    },
+    {
+      q: '११ व २१ आवर्तन काउंटर में फलश्रुति नियम कैसे काम करता है?',
+      a: 'गणपति अथर्वशीर्ष या श्री सूक्तम में ११x या २१x चुनने पर प्रारंभिक आवर्तनों में फलश्रुति स्वतः संक्षिप्त रहती है और केवल अंतिम आवर्तन में दिखाई देती है।',
+    },
+    {
+      q: 'क्या बड़े अक्षरों में हिंदी और मराठी पाठ व प्रिंट निकाला जा सकता है?',
+      a: 'हाँ, ऊपर दिए गए A+ बटन से स्क्रीन के अक्षर बड़े करें और PDF कस्टमाइज़र में फ़ॉन्ट आकार बढ़ाकर साफ़ प्रिंट लें।',
+    },
+  ],
+  mr: [
+    {
+      q: 'MantraPDF.in वरील सर्व मंत्र व स्तोत्र PDF विनामूल्य आणि जाहिरातींशिवाय आहेत का?',
+      a: 'होय. सर्व वैदिक मंत्र व स्तोत्रे कोणतीही जाहिरात किंवा लॉगिन न करता थेट तुमच्या ब्राउझरमध्ये मराठी बाळबोध A4 PDF रूपात तयार होतात.',
+    },
+    {
+      q: '११ आणि २१ आवर्तन काउंटरमध्ये फलश्रुती नियम कसा वापरतात?',
+      a: 'गणपती अथर्वशीर्ष किंवा श्री सूक्तात ११x किंवा २१x निवडल्यास पहिल्या फेऱ्यांमध्ये फलश्रुती लपवली जाते व केवळ शेवटच्या आवर्तनात दिसते.',
+    },
+    {
+      q: 'मोठ्या फॉन्टमध्ये मराठी बाळबोध पठण व प्रिंट काढता येते का?',
+      a: 'होय, वरच्या पट्टीतील A+ बटणाने अक्षरे मोठी करता येतात आणि PDF कस्टमायझरमध्ये फॉन्ट साइज वाढवून प्रिंट काढता येते.',
+    },
+  ],
+  hinglish: [
+    {
+      q: 'Kya MantraPDF.in ke saare mantra PDFs bina ads aur sign-up ke free hain?',
+      a: 'Haan. Har Vedic mantra, Sri Suktam aur stotra bina account ya popup ke seedhe browser mein free A4 vector PDF mein download hota hai.',
+    },
+    {
+      q: '11x aur 21x Avartan counter mein Phalashruti kaise chalti hai?',
+      a: 'Ganpati Atharvashirsha ya Sri Suktam par 11x ya 21x select karne par shuruat ke rounds mein Phalashruti paused rehti hai aur sirf final round par highlight hoti hai.',
+    },
+    {
+      q: 'Kya ghar ke buzurg bade font mein Hindi aur Marathi padh sakte hain?',
+      a: 'Bilkul. Upar A+ button se font bada karein aur PDF banate waqt bhi font size slider se bade akshar print karein.',
+    },
+  ],
+};
+const homeFaqs = homeFaqsByLocale[locale];
+const faqHeading = faqHeadingForLocale(locale);
 const jsonLd = [
   {
     '@context': 'https://schema.org',
@@ -142,9 +189,14 @@ const jsonLd = [
   </section>
 
   <section aria-labelledby="home-faq-heading" style="max-width: 720px; margin: 28px auto 0; padding-top: 22px; border-top: 1px solid var(--color-hairline-soft);">
-    <h2 id="home-faq-heading" style="margin: 0 0 10px; font-weight: 400; font-size: 1.25rem;">
-      Common Questions
-    </h2>
+    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 10px;">
+      <h2 id="home-faq-heading" style="margin: 0; font-weight: 400; font-size: 1.25rem;">
+        {faqHeading}
+      </h2>
+      <a href={withBase(localizedPath(locale, '/guides'))} style="font-size: 0.875rem; color: var(--color-primary-ink); font-weight: 500; text-decoration: none;">
+        Puja &amp; PDF Guides →
+      </a>
+    </div>
     {homeFaqs.map((item) => (
       <article style="border-bottom: 1px solid var(--color-hairline-soft); padding: 10px 0;">
         <h3 style="margin: 0 0 4px; font-weight: 600; font-size: 0.96875rem; color: var(--color-ink);">{item.q}</h3>

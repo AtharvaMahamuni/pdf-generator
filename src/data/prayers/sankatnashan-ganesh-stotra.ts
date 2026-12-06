@@ -113,4 +113,37 @@ export const sankatnashanGaneshStotra: DevotionalDocument = {
         'Yes. Choose Sanskrit/Hindi, Marathi Balbodh, Hinglish, or English above, and use the PDF Customizer below to download a single-script or dual-language A4 printout.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'संकटनाशन गणेश स्तोत्र किसने लिखा और इसमें गणेश जी के कितने नाम हैं?',
+        answer:
+          'नारद पुराण में देवर्षि नारद द्वारा वर्णित इस ८ श्लोकी स्तोत्र में वक्रतुंड, एकदंत, लंबोदर व गजानन सहित श्री गणेश के १२ पावन नाम हैं।',
+      },
+      {
+        question: 'संकटनाशन गणेश स्तोत्र पढ़ने के क्या फायदे हैं?',
+        answer:
+          'फलश्रुति श्लोक ६ से ८ के अनुसार नियमित पाठ से जीवन के संकट दूर होते हैं, विद्यार्थियों को विद्या-बुद्धि मिलती है और घर में सुख-शांति रहती है।',
+      },
+    ],
+    mr: [
+      {
+        question: 'संकटनाशन गणेश स्तोत्राचे फायदे व १२ नावे कोणती आहेत?',
+        answer:
+          'नारद पुराणातील या स्तोत्रात वक्रतुंड, एकदंत, कृष्णपिंगाक्ष, गजवक्त्र, लंबोदर, विकट, विघ्नराज, धूम्रवर्ण, भालचंद्र, विनायक, गणपती व गजानन ही बारा नावे असून नित्य पठणाने संकटे दूर होतात.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Sankatnashan Ganesh Stotra ke fayde kya hain?',
+        answer:
+          'Shlok 6 se 8 ke anusaar roz subah path karne se vidyarthiyon ko gyan, karyon mein siddhi aur har sankat se raksha milti hai.',
+      },
+      {
+        question: 'Is stotra ko kab aur kitni baar padhna chahiye?',
+        answer:
+          'Roz subah puja mein 1 baar ya Tuesday aur Sankashti Chaturthi par 11 baar padhna shubh hota hai.',
+      },
+    ],
+  },
 };

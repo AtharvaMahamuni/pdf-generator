@@ -146,4 +146,52 @@ export const sriSuktamPdf: DevotionalDocument = {
         'Standard Sri Suktam flows directly from Rik 1 to Rik 16, whereas Samputik (Samputit) Sri Suktam weaves a chosen Lakshmi or Bija mantra before and after every Rik during extended sadhana. You can print clean 16-verse Devanagari, Hinglish, or bilingual sheets below.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'श्री सूक्तम क्या है और यह किस वेद से है?',
+        answer:
+          'श्री सूक्तम माता लक्ष्मी की स्तुति का प्राचीन वैदिक सूक्त है, जो ऋग्वेद के खिल सूक्त (परिशिष्ट) में स्थित है। इसमें १५ मुख्य ऋचाएँ और १६वाँ फलश्रुति श्लोक है।',
+      },
+      {
+        question: 'घर पर श्री सूक्तम पाठ और पूजा कैसे करें?',
+        answer:
+          'शुक्रवार की सुबह, पूर्णिमा या दिवाली की संध्या में स्नान के बाद घी का दीपक जलाकर १ से १६ श्लोकों का शांत व स्पष्ट पाठ करें।',
+      },
+      {
+        question: 'श्री सूक्तम के रचयिता कौन हैं और इसमें कितने श्लोक हैं?',
+        answer:
+          'ऋग्वैदिक परंपरा के अनुसार आनन्दकर्दम, चिक्लीत और श्रीधर ऋषि इसके मंत्रद्रष्टा हैं। मूल पाठ में १५ ऋचाएँ और १ फलश्रुति सहित कुल १६ श्लोक हैं।',
+      },
+    ],
+    mr: [
+      {
+        question: 'श्री सूक्त कोणत्या वेदात आहे आणि त्यात किती ऋचा आहेत?',
+        answer:
+          'श्री सूक्त हे ऋग्वेदाच्या खिल सूक्तातील स्तोत्र असून त्यात १५ मुख्य ऋचा व १६वी फलश्रुती ऋचा अशा एकूण १६ ऋचा आहेत.',
+      },
+      {
+        question: 'घरी श्री सूक्त पठण केव्हा व किती वेळा करावे?',
+        answer:
+          'दर शुक्रवारी, मार्गशीर्ष गुरुवारी किंवा दिवाळी लक्ष्मीपूजनाच्या वेळी स्वच्छ अंघोळ करून १ किंवा ११ वेळा श्री सूक्त म्हणावे.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Sri Suktam kya hai aur kis Veda mein hai?',
+        answer:
+          'Sri Suktam Maa Lakshmi ki stuti ka Vedic sukt hai jo Rigveda ke Khila Sukta mein aata hai. Ismein 15 mukhya Riks aur 16van Phalashruti shlok hai.',
+      },
+      {
+        question: 'Ghar par Sri Suktam pooja aur path kab aur kaise karein?',
+        answer:
+          'Shukrawar subah ya Diwali Lakshmi Pujan ke din snan ke baad diya jalakar 1 se 16 shlokon ka path 1 ya 11 baar karein.',
+      },
+      {
+        question: 'Samputik Sri Suktam aur normal Sri Suktam PDF mein kya antar hai?',
+        answer:
+          'Normal Sri Suktam mein 1 se 16 shlok lagatar padhe jaate hain, jabki Samputik path mein har shlok ke pehle aur baad ek Bija ya Lakshmi mantra joda jata hai.',
+      },
+    ],
+  },
 };

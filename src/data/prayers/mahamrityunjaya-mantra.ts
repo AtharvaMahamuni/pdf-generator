@@ -99,4 +99,52 @@ export const mahamrityunjayaMantra: DevotionalDocument = {
         'Common daily counts are 3, 11, or 21 times before starting the day, or one full 108-bead Rudraksha mala cycle (108x Japa) for dedicated prayers. Print a clean 108-japa sheet below if you prefer a paper tally.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'महामृत्युंजय मंत्र का अर्थ क्या है और यह किस वेद में है?',
+        answer:
+          'ऋग्वेद (७.५९.१२) के इस मंत्र के ऋषि वसिष्ठ हैं। इसमें त्र्यम्बक शिव से प्रार्थना है कि जैसे पका हुआ फल बिना कष्ट के बेल से अलग हो जाता है, वैसे ही हमें भय व मृत्यु-बंधन से मुक्त करें।',
+      },
+      {
+        question: 'क्या महामृत्युंजय मंत्र के कोई साइड इफेक्ट या नुकसान होते हैं?',
+        answer:
+          'नहीं। शांत मन और शुद्ध उच्चारण के साथ किया गया जप पूर्णतः सुरक्षित और कल्याणकारी है। "सुगन्धिं पुष्टिवर्धनम्" व "माऽमृतात्" का उच्चारण स्पष्ट रखने के लिए हिंग्लिश गाइड की सहायता लें।',
+      },
+      {
+        question: 'क्या महामृत्युंजय मंत्र रोजाना या रात में जप सकते हैं?',
+        answer:
+          'हाँ, इसे प्रतिदिन सुबह, सोमवार, प्रदोष और महाशिवरात्रि पर पढ़ सकते हैं। रात के समय शांत स्वर या मानसिक जप करना उत्तम रहता है।',
+      },
+    ],
+    mr: [
+      {
+        question: 'महामृत्युंजय मंत्राचा अर्थ आणि जपाचे फायदे काय आहेत?',
+        answer:
+          'ऋग्वेद ७.५९.१२ मधील या मंत्रात त्र्यंबक शंकराची स्तुती करून आरोग्य, दीर्घायुष्य आणि भयमुक्तीची प्रार्थना केली आहे.',
+      },
+      {
+        question: 'महामृत्युंजय मंत्र दररोज किंवा रात्री म्हणता येतो का?',
+        answer:
+          'होय, रोज सकाळी ११ किंवा २१ वेळा स्पष्ट उच्चारात जप करावा; रात्रीच्या वेळी शांत मानसिक जप करणे उत्तम मानले जाते.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Mahamrityunjaya Mantra ka arth kya hai?',
+        answer:
+          'Ismein Teen-Netron wale Bhagwan Shiva (Tryambaka) se prarthana ki jaati hai ki jaise paka hua phal bel se aasani se mukt hota hai, waise hi humein bhay aur bandhan se mukt karein.',
+      },
+      {
+        question: 'Kya Mahamrityunjaya Mantra ke koi side effects hote hain?',
+        answer:
+          'Nahi, shuddh uchcharan aur shraddha se jaap karne par koi nuksan nahi hota. Bas shabdon ko jaldbazi mein galat na bolein.',
+      },
+      {
+        question: 'Kya Mahamrityunjaya Mantra raat ko ya daily padh sakte hain?',
+        answer:
+          'Haan, subah 3, 11 ya 21 baar padh sakte hain, aur raat ko shanti se manasik (silent) jaap kar sakte hain.',
+      },
+    ],
+  },
 };

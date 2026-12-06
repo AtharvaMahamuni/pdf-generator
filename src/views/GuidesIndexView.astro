@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { GUIDES } from '../data/guides';
+import { SITE_CONFIG } from '../data/site';
+import { MANTRA_UI, localizedPath } from '../data/locales';
+import type { SiteLocale } from '../types/devotional';
+import { resolveCanonicalUrl, withBase } from '../lib/url';
+
+interface Props {
+  locale: SiteLocale;
+}
+
+const { locale } = Astro.props;
+const ui = MANTRA_UI[locale];
+const baseRoutePath = '/guides';
+const homeUrl = resolveCanonicalUrl(Astro.site, SITE_CONFIG.canonicalOrigin, localizedPath(locale, '/'));
+const canonicalUrl = resolveCanonicalUrl(Astro.site, SITE_CONFIG.canonicalOrigin, localizedPath(locale, baseRoutePath));
+
+const copyByLocale: Record<SiteLocale, { title: string; seoTitle: string; desc: string; lead: string }> = {
+  en: {
+    title: 'Vedic Puja, Avartan & Pronunciation Guides',
+    seoTitle: `Puja & Mantra Recitation Guides | ${SITE_CONFIG.brandName}`,
+    desc: 'Step-by-step home puja guides for Sri Suktam, Ganpati Atharvashirsha 21 Avartan Phalashruti rules, Mahamrityunjaya chanting, and Gayatri Mantra.',
+    lead: 'Plain, traditional step-by-step explanations and comparison tables paired with printable A4 PDFs.',
+  },
+  hi: {
+    title: 'वैदिक पूजा, आवर्तन और मंत्र पाठ मार्गदर्शन',
+    seoTitle: `पूजा व मंत्र पाठ विधि मार्गदर्शन (हिंदी) | ${SITE_CONFIG.brandName}`,
+    desc: 'घर पर श्री सूक्तम पूजा, गणपति अथर्वशीर्ष के २१ आवर्तन नियम, महामृत्युंजय जप और गायत्री मंत्र का सरल मार्गदर्शन।',
+    lead: 'दैनिक पाठ और घर पर पूजा के लिए सरल विधि, नियम और प्रिंट-रेडी PDF मार्गदर्शन।',
+  },
+  mr: {
+    title: 'वैदिक पूजा, आवर्तन व मंत्र पठण मार्गदर्शन',
+    seoTitle: `पूजा व पठण विधी मार्गदर्शन (मराठी) | ${SITE_CONFIG.brandName}`,
+    desc: 'घरी श्री सूक्त पूजा, गणपती अथर्वशीर्ष २१ आवर्तन नियम, महामृत्युंजय जप आणि गायत्री मंत्र यांविषयी अचूक माहिती.',
+    lead: 'नित्य पठण व सण-वार पूजेसाठी सोपे मार्गदर्शन आणि प्रिंट-रेडी PDF.',
+  },
+  hinglish: {
+    title: 'Puja Vidhi, 21 Avartan & Mantra Chanting Guides',
+    seoTitle: `Puja Vidhi & Mantra Guides in Hinglish | ${SITE_CONFIG.brandName}`,
+    desc: 'Sri Suktam ghar par kaise karein, Ganpati Atharvashirsha 21 Avartan rules, Mahamrityunjaya side effects sach aur Gayatri Mantra arth guide.',
+    lead: 'Seedhe, asaan step-by-step puja aur chanting guides free PDF links ke saath.',
+  },
+};
+const c = copyByLocale[locale];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: c.title,
+    description: c.desc,
+    url: canonicalUrl,
+    mainEntity: {
+      '@type': 'ItemList',
+      itemListElement: GUIDES.map((g, idx) => ({
+        '@type': 'ListItem',
+        position: idx + 1,
+        name: g.titles[locale],
+        url: resolveCanonicalUrl(Astro.site, SITE_CONFIG.canonicalOrigin, localizedPath(locale, `/guides/${g.slug}`)),
+      })),
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: SITE_CONFIG.brandName, item: homeUrl },
+      { '@type': 'ListItem', position: 2, name: c.title, item: canonicalUrl },
+    ],
+  },
+];
+---
+
+<BaseLayout title={c.seoTitle} description={c.desc} baseRoutePath={baseRoutePath} locale={locale} jsonLd={jsonLd}>
+  <div class="reader-container">
+    <nav class="back-bar no-print" aria-label="Breadcrumb">
+      <a href={withBase(localizedPath(locale, '/'))} class="back-pill">← {ui.navMain}</a>
+    </nav>
+
+    <header class="reader-hero-header" style="margin-bottom: 18px;">
+      <h1 style="margin: 0 0 8px; font-weight: 400; font-size: clamp(1.65rem, 3.5vw, 2.25rem);">
+        {c.title}
+      </h1>
+      <p style="margin: 0 auto; color: var(--color-body); max-width: 58ch;">{c.lead}</p>
+    </header>
+
+    <div class="pothi-list">
+      {
+        GUIDES.map((g) => (
+          <a href={withBase(localizedPath(locale, `/guides/${g.slug}`))} class="pothi-row">
+            <div>
+              <div style="font-size: 1.0625rem; font-weight: 500; color: var(--color-ink);">
+                {g.titles[locale]}
+              </div>
+              <div style="font-size: 0.875rem; color: var(--color-muted); margin-top: 3px;">
+                {g.readingMinutes} min guide · Updated {g.updatedAt}
+              </div>
+            </div>
+            <span class="pothi-row-action">Read →</span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</BaseLayout>

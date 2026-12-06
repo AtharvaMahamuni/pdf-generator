@@ -13,6 +13,15 @@ export const FESTIVALS: FestivalMeta[] = [
     recommendedSlugs: ['ganpati-atharvashirsha-pdf', 'sankatnashan-ganesh-stotra-pdf'],
     guideNote:
       'Traditional Sankashti Chaturthi worship follows four simple steps before Chandrodaya (moonrise): Ganpati Puja with durva grass, 11 or 21 Avartans of Ganpati Atharvashirsha (Phalashruti on the final round only), Sankatnashan Ganesh Stotra, and Aarti.',
+    quickTable: {
+      caption: 'Sankashti Chaturthi Recitation Schedule',
+      headers: ['Step', 'Prayer', 'Recommended Count'],
+      rows: [
+        ['1', 'Ganpati Atharvashirsha', '11 or 21 Avartans (Phalashruti on final round)'],
+        ['2', 'Sankatnashan Ganesh Stotra', '1 or 11 readings'],
+        ['3', 'Ganpati Aarti (AartiPDF.in)', 'Sukhkarta Dukhharta + Mantra Pushpanjali'],
+      ],
+    },
     qa: [
       {
         question: 'What is the proper Phalashruti rule for 21 Avartans on Sankashti Chaturthi?',
@@ -58,6 +67,14 @@ export const FESTIVALS: FestivalMeta[] = [
     recommendedSlugs: ['ganpati-atharvashirsha-pdf', 'sri-suktam-pdf'],
     guideNote:
       'Diwali Lakshmi Pujan traditionally begins by invoking Lord Ganesha (Ganpati Atharvashirsha) for clear beginnings before reciting the 16 Rigvedic verses of Sri Suktam with flowers and a lit ghee diya.',
+    quickTable: {
+      caption: 'Diwali & Friday Lakshmi Puja Recitation Table',
+      headers: ['Step', 'Hymn', 'Key Rule'],
+      rows: [
+        ['1', 'Ganpati Atharvashirsha', '1 or 11 Avartans at the start of puja'],
+        ['2', 'Sri Suktam (16 Verses)', '1 or 11 cycles before Goddess Mahalakshmi diya'],
+      ],
+    },
     qa: [
       {
         question: 'Why is Ganpati Atharvashirsha recited before Sri Suktam on Diwali?',

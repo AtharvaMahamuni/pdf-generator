@@ -206,4 +206,47 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
         'Yes. Switch tabs above between Marathi Balbodh, Hindi, Hinglish, and English, or open the PDF Customizer to generate a print-ready A4 PDF with an optional 21-Avartan tick-box grid.',
     },
   ],
+  qaByLocale: {
+    hi: [
+      {
+        question: 'गणपति अथर्वशीर्ष किसने लिखा और यह किस वेद का भाग है?',
+        answer:
+          'श्री गणपति अथर्वशीर्ष अथर्ववेद परंपरा का उपनिषद (गणपति उपनिषद) है, जिसके मंत्रद्रष्टा गणक ऋषि हैं।',
+      },
+      {
+        question: '११ या २१ आवर्तन पाठ में फलश्रुति कब पढ़नी चाहिए?',
+        answer:
+          'पहले से २०वें आवर्तन तक दशम मंत्र ("...श्रीवरदमूर्तये नमः") तक ही पाठ करें, और फलश्रुति केवल अंतिम (११वें या २१वें) आवर्तन के अंत में एक बार पढ़ें।',
+      },
+      {
+        question: 'संकष्टी चतुर्थी पर गणपति अथर्वशीर्ष पाठ का सही समय क्या है?',
+        answer:
+          'मंगलवार, बुधवार, संकष्टी चतुर्थी (चंद्रोदय से पहले) और गणेशोत्सव के दिनों में प्रातः या संध्या पाठ उत्तम माना जाता है।',
+      },
+    ],
+    mr: [
+      {
+        question: 'गणपती अथर्वशीर्ष कोणी रचले आणि ते कोणत्या वेदात आहे?',
+        answer:
+          'श्री गणपती अथर्वशीर्ष हे अथर्ववेद परंपरेतील उपनिषद असून त्याचे ऋषी गणक आहेत.',
+      },
+      {
+        question: '२१ आवर्तनांच्या पठणात फलश्रुती केव्हा म्हणावी?',
+        answer:
+          '१ ते २० आवर्तनांत "श्रीवरदमूर्तये नमः" पर्यंतच पठण करावे आणि २१व्या शेवटच्या आवर्तनात फलश्रुती म्हणावी.',
+      },
+    ],
+    hinglish: [
+      {
+        question: 'Ganpati Atharvashirsha kya hai aur kisne likha hai?',
+        answer:
+          'Ganpati Atharvashirsha Atharvaveda parampara ka ek Upanishad hai jiske Rishi Ganaka hain. Ismein "Om Gam Ganapataye Namah" Bija mantra aur Ganesh Gayatri aati hai.',
+      },
+      {
+        question: '21 Avartan mein Phalashruti kab padhni chahiye?',
+        answer:
+          'Rounds 1 se 20 tak sirf Verse 10 ("Varadamurtaye Namah") tak padhein, aur Phalashruti sirf 21st round ke end mein padhein.',
+      },
+    ],
+  },
 };
