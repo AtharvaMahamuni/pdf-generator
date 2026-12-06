@@ -165,19 +165,19 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
         domain: 'aartipdf',
         slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
         label: 'Pair with Sukhkarta Dukhharta (Marathi Ganpati Aarti)',
-        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/sukhkarta-dukhharta-ganpati-aarti-pdf/',
+        url: 'https://aartipdf.in/',
       },
       {
         domain: 'aartipdf',
         slug: 'ganesh-ji-ki-aarti-pdf',
         label: 'Pair with Ganesh Ji Ki Aarti (Jai Ganesh Deva)',
-        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/ganesh-ji-ki-aarti-pdf/',
+        url: 'https://aartipdf.in/',
       },
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
         label: 'Continue with Haripath on BhajanPDF',
-        url: 'https://atharvamahamuni.github.io/pdf-print-studio/haripath-abhang-pdf/',
+        url: 'https://bhajanpdf.in/',
       },
     ],
     scienceAndMindfulnessNote:

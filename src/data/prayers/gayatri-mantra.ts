@@ -64,13 +64,13 @@ export const gayatriMantra: DevotionalDocument = {
         domain: 'aartipdf',
         slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
         label: 'Pair with Morning Ganpati Aarti',
-        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/sukhkarta-dukhharta-ganpati-aarti-pdf/',
+        url: 'https://aartipdf.in/',
       },
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
         label: 'Read Sant Haripath',
-        url: 'https://atharvamahamuni.github.io/pdf-print-studio/haripath-abhang-pdf/',
+        url: 'https://bhajanpdf.in/',
       },
     ],
     scienceAndMindfulnessNote:

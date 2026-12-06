@@ -106,13 +106,13 @@ export const sriSuktamPdf: DevotionalDocument = {
         domain: 'aartipdf',
         slug: 'durga-mata-ki-aarti-pdf',
         label: 'Pair with Durga Mata / Devi Aarti',
-        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/durga-mata-ki-aarti-pdf/',
+        url: 'https://aartipdf.in/',
       },
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
         label: 'Read Sant Haripath',
-        url: 'https://atharvamahamuni.github.io/pdf-print-studio/haripath-abhang-pdf/',
+        url: 'https://bhajanpdf.in/',
       },
     ],
     scienceAndMindfulnessNote:

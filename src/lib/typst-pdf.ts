@@ -126,7 +126,7 @@ export function buildTypstSource(opts: PdfBuildOptions): string {
   const brand = opts.siteBrand || 'MantraPDF.in';
   const siteUrl = resolveSafeUrl(
     opts.siteUrl,
-    'https://atharvamahamuni.github.io/pdf-generator/'
+    'https://mantrapdf.in/'
   );
   const safeHref = escapeTypstString(siteUrl);
   const withWatermark = opts.includeWatermark ?? opts.theme !== 'minimal-print';

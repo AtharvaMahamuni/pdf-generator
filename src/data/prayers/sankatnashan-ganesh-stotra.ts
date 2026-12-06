@@ -78,13 +78,13 @@ export const sankatnashanGaneshStotra: DevotionalDocument = {
         domain: 'aartipdf',
         slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
         label: 'Follow with Sukhkarta Dukhharta Ganpati Aarti',
-        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/sukhkarta-dukhharta-ganpati-aarti-pdf/',
+        url: 'https://aartipdf.in/',
       },
       {
         domain: 'aartipdf',
         slug: 'mantra-pushpanjali-pdf',
         label: 'Close with Mantra Pushpanjali',
-        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/mantra-pushpanjali-pdf/',
+        url: 'https://aartipdf.in/',
       },
     ],
     scienceAndMindfulnessNote:

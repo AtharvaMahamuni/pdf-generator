@@ -64,13 +64,13 @@ export const mahamrityunjayaMantra: DevotionalDocument = {
         domain: 'aartipdf',
         slug: 'lavthavti-vikrala-shiv-aarti-pdf',
         label: 'Pair with Lavthavti Vikrala (Marathi Shiv Aarti)',
-        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/lavthavti-vikrala-shiv-aarti-pdf/',
+        url: 'https://aartipdf.in/',
       },
       {
         domain: 'aartipdf',
         slug: 'shiv-ji-ki-aarti-pdf',
         label: 'Pair with Shiv Ji Ki Aarti (Om Jai Shiv Omkara)',
-        url: 'https://atharvamahamuni.github.io/pdf-booklet-maker/shiv-ji-ki-aarti-pdf/',
+        url: 'https://aartipdf.in/',
       },
     ],
     scienceAndMindfulnessNote:
