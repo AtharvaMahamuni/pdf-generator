@@ -7,6 +7,7 @@ export const SITE_CONFIG = {
     'Read Vedic mantras, stotras, and suktas in Hindi, Marathi, Hinglish, and English with an interactive 11x/21x/108x Avartan counter and instant client-side Devanagari vector PDFs.',
   authorName: 'Atharva Mahamuni',
   authorHandle: '@athmatwt',
+  gtmTagId: 'GTM-W9P2L53Q',
   siblings: {
     aartipdf: {
       name: 'AartiPDF.in',
