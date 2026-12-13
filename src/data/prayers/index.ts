@@ -4,6 +4,8 @@ import { gayatriMantra } from './gayatri-mantra';
 import { mahamrityunjayaMantra } from './mahamrityunjaya-mantra';
 import { sriSuktamPdf } from './sri-suktam-pdf';
 import { sankatnashanGaneshStotra } from './sankatnashan-ganesh-stotra';
+import { mahalakshmiAshtakam } from './mahalakshmi-ashtakam';
+import { sankatMochanHanumanAshtak } from './sankat-mochan-hanuman-ashtak';
 
 export const PRAYERS: DevotionalDocument[] = [
   sriSuktamPdf,
@@ -11,6 +13,8 @@ export const PRAYERS: DevotionalDocument[] = [
   gayatriMantra,
   mahamrityunjayaMantra,
   sankatnashanGaneshStotra,
+  mahalakshmiAshtakam,
+  sankatMochanHanumanAshtak,
 ];
 
 export function getPrayerBySlug(slug: string): DevotionalDocument | undefined {

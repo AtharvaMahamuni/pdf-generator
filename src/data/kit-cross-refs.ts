@@ -81,6 +81,60 @@ export const CROSS_SITE_KIT_REFS: CrossSiteKitRef[] = [
       },
     ],
   },
+  {
+    slug: 'laxmi-ji-ki-aarti-pdf',
+    domain: 'aartipdf',
+    titleEn: 'Laxmi Ji Ki Aarti (Om Jai Lakshmi Mata)',
+    titleHi: 'लक्ष्मी जी की आरती (ओम जय लक्ष्मी माता)',
+    titleMr: 'लक्ष्मी जी की आरती (ओम जय लक्ष्मी माता)',
+    originLanguage: 'hi',
+    segments: [
+      {
+        id: 'lj-mkit',
+        label: 'Aarti Refrain',
+        hi: 'ॐ जय लक्ष्मी माता, मैया जय लक्ष्मी माता।\nतुमको निशदिन सेवत, हर विष्णु विधाता॥',
+        mr: 'ॐ जय लक्ष्मी माता, मैया जय लक्ष्मी माता।\nतुमको निशदिन सेवत, हर विष्णु विधाता॥',
+        hinglish: 'Om jai Lakshmi mata, maiya jai Lakshmi mata.\nTumko nishdin sevat, Har Vishnu vidhata.',
+        en: 'Hail Mother Lakshmi, served day and night by Shiva, Vishnu, and Brahma alike.',
+      },
+    ],
+  },
+  {
+    slug: 'hanuman-ji-ki-aarti-pdf',
+    domain: 'aartipdf',
+    titleEn: 'Hanuman Ji Ki Aarti (Aarti Kije Hanuman Lala Ki)',
+    titleHi: 'हनुमान जी की आरती (आरती कीजै हनुमान लला की)',
+    titleMr: 'हनुमान जी की आरती (आरती कीजै हनुमान लला की)',
+    originLanguage: 'hi',
+    segments: [
+      {
+        id: 'hj-mkit',
+        label: 'Aarti Refrain',
+        hi: 'आरती कीजै हनुमान लला की। दुष्ट दलन रघुनाथ कला की॥\nजाके बल से गिरिवर कांपे। रोग दोष जाके निकट न झांपे॥',
+        mr: 'आरती कीजै हनुमान लला की। दुष्ट दलन रघुनाथ कला की॥\nजाके बल से गिरिवर कांपे। रोग दोष जाके निकट न झांपे॥',
+        hinglish: 'Aarti kije Hanuman lala ki, dusht dalan Raghunath kala ki.\nJake bal se girivar kampe, rog dosh jake nikat na jhampe.',
+        en: 'Let us offer Aarti to beloved Hanuman, dispeller of evil and embodiment of Shri Rama’s grace.',
+      },
+    ],
+  },
+  {
+    slug: 'hanuman-chalisa-pdf',
+    domain: 'aartipdf',
+    titleEn: 'Shri Hanuman Chalisa',
+    titleHi: 'श्री हनुमान चालीसा',
+    titleMr: 'श्री हनुमान चालीसा',
+    originLanguage: 'hi',
+    segments: [
+      {
+        id: 'hc-mkit',
+        label: 'Opening Doha',
+        hi: 'श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु जो दायकु फल चारि॥',
+        mr: 'श्रीगुरु चरन सरोज रज निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु जो दायकु फल चारि॥',
+        hinglish: 'Shri Guru charan saroj raj, nij manu mukuru sudhari.\nBaranau Raghubar bimal jasu, jo dayaku phal chari.',
+        en: 'Polishing the mirror of my mind with the dust of the Guru’s lotus feet, I sing the spotless glory of Shri Rama that bestows the four fruits of life.',
+      },
+    ],
+  },
 ];
 
 export function getCrossSiteKitRef(slug: string): CrossSiteKitRef | undefined {

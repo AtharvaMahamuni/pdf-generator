@@ -76,6 +76,26 @@ export const DEITIES: DeityMeta[] = [
       },
     ],
   },
+  {
+    slug: 'hanuman',
+    name: {
+      hi: 'श्री हनुमान जी',
+      mr: 'श्री हनुमान / मारुती',
+      en: 'Lord Hanuman',
+    },
+    summary:
+      'Sankat Mochan Hanuman Ashtak formatted with 1x/7x/11x recitation tracking and direct Tuesday pairings with Hanuman Chalisa & Hanuman Aarti on AartiPDF.in.',
+    recommendedDay: 'Tuesday & Saturday',
+    guideNote:
+      'Tuesdays, Saturdays, and Hanuman Jayanti pair Goswami Tulsidas’s 8-verse Sankat Mochan Hanuman Ashtak with Hanuman Chalisa and Aarti Kije Hanuman Lala Ki.',
+    qa: [
+      {
+        question: 'What is the traditional order for Sankat Mochan Hanuman Ashtak and Hanuman Chalisa?',
+        answer:
+          'Devotees recite Hanuman Chalisa first, follow with the 8 verses of Sankat Mochan Hanuman Ashtak, and close with Aarti Kije Hanuman Lala Ki.',
+      },
+    ],
+  },
 ];
 
 export function getDeityBySlug(slug: string): DeityMeta | undefined {

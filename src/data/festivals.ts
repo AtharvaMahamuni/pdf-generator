@@ -63,23 +63,44 @@ export const FESTIVALS: FestivalMeta[] = [
       en: 'Diwali & Friday Lakshmi Puja',
     },
     summary:
-      'Begin with Ganpati Atharvashirsha followed by the 16 Riks of Rigvedic Sri Suktam for auspicious household recitation.',
-    recommendedSlugs: ['ganpati-atharvashirsha-pdf', 'sri-suktam-pdf'],
+      'Begin with Ganpati Atharvashirsha followed by the 16 Riks of Rigvedic Sri Suktam and Mahalakshmi Ashtakam for auspicious household recitation.',
+    recommendedSlugs: ['ganpati-atharvashirsha-pdf', 'sri-suktam-pdf', 'mahalakshmi-ashtakam-pdf'],
     guideNote:
-      'Diwali Lakshmi Pujan traditionally begins by invoking Lord Ganesha (Ganpati Atharvashirsha) for clear beginnings before reciting the 16 Rigvedic verses of Sri Suktam with flowers and a lit ghee diya.',
+      'Diwali Lakshmi Pujan traditionally begins by invoking Lord Ganesha (Ganpati Atharvashirsha) for clear beginnings before reciting Rigvedic Sri Suktam and Mahalakshmi Ashtakam with a lit ghee diya.',
     quickTable: {
       caption: 'Diwali & Friday Lakshmi Puja Recitation Table',
       headers: ['Step', 'Hymn', 'Key Rule'],
       rows: [
         ['1', 'Ganpati Atharvashirsha', '1 or 11 Avartans at the start of puja'],
         ['2', 'Sri Suktam (16 Verses)', '1 or 11 cycles before Goddess Mahalakshmi diya'],
+        ['3', 'Mahalakshmi Ashtakam', '11 verses concluding with Laxmi Ji Ki Aarti on AartiPDF.in'],
       ],
     },
     qa: [
       {
         question: 'Why is Ganpati Atharvashirsha recited before Sri Suktam on Diwali?',
         answer:
-          'Hindu ritual tradition invokes Lord Ganesha (Prathama Pujya) first at any puja before offering Sri Suktam to Maa Mahalakshmi.',
+          'Hindu ritual tradition invokes Lord Ganesha (Prathama Pujya) first at any puja before offering Sri Suktam and Mahalakshmi Ashtakam to Maa Mahalakshmi.',
+      },
+    ],
+  },
+  {
+    slug: 'hanuman-jayanti',
+    name: {
+      hi: 'हनुमान जयंती / मंगलवार',
+      mr: 'हनुमान जयंती / मंगळवार',
+      en: 'Hanuman Jayanti & Tuesdays',
+    },
+    summary:
+      'Recite Sankatnashan Ganesh Stotra followed by Goswami Tulsidas’s Sankat Mochan Hanuman Ashtak, then pair with Hanuman Chalisa on AartiPDF.in.',
+    recommendedSlugs: ['sankatnashan-ganesh-stotra-pdf', 'sankat-mochan-hanuman-ashtak-pdf'],
+    guideNote:
+      'On Tuesdays, Saturdays, and Hanuman Jayanti, combine Sankatnashan Ganesh Stotra with Sankat Mochan Hanuman Ashtak before singing Hanuman Ji Ki Aarti.',
+    qa: [
+      {
+        question: 'Can I combine Sankat Mochan Hanuman Ashtak with Hanuman Chalisa?',
+        answer:
+          'Yes. Read Sankat Mochan Hanuman Ashtak here and pair with Hanuman Chalisa & Hanuman Ji Ki Aarti via our cross-site Booklet Builder.',
       },
     ],
   },

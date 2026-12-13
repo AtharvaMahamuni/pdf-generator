@@ -104,15 +104,21 @@ export const sriSuktamPdf: DevotionalDocument = {
     pujaKitPairings: [
       {
         domain: 'aartipdf',
+        slug: 'laxmi-ji-ki-aarti-pdf',
+        label: 'Close Diwali Puja with Laxmi Ji Ki Aarti on AartiPDF',
+        url: 'https://aartipdf.in/laxmi-ji-ki-aarti-pdf',
+      },
+      {
+        domain: 'aartipdf',
         slug: 'durga-mata-ki-aarti-pdf',
-        label: 'Pair with Durga Mata / Devi Aarti',
-        url: 'https://aartipdf.in/',
+        label: 'Pair with Durga Mata / Devi Aarti on AartiPDF',
+        url: 'https://aartipdf.in/durga-mata-ki-aarti-pdf',
       },
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
-        label: 'Read Sant Haripath',
-        url: 'https://bhajanpdf.in/',
+        label: 'Read Sant Haripath on BhajanPDF',
+        url: 'https://bhajanpdf.in/haripath-abhang-pdf',
       },
     ],
     scienceAndMindfulnessNote:
