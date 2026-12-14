@@ -80,4 +80,58 @@ describe('PDF download analytics helper', () => {
       },
     ]);
   });
+
+  it('distinguishes default downloads from modified downloads without leaking header text', () => {
+    const first = docToPdfRenderDoc(PRAYERS[0]);
+    const defaults = {
+      primaryLang: 'hi',
+      layout: 'single',
+      theme: 'temple-manuscript',
+      fontSizePt: 11,
+      includeWatermark: true,
+      includeAvartanGrid: true,
+      initialSlugs: [first.slug],
+    };
+
+    const unedited = buildPdfAnalyticsPayload(
+      {
+        docs: [first],
+        primaryLang: 'hi',
+        layout: 'single',
+        theme: 'temple-manuscript',
+        fontSizePt: 11,
+        includeWatermark: true,
+        includeAvartanGrid: true,
+      },
+      'MantraPDF.in',
+      `/${first.slug}`,
+      defaults
+    );
+
+    expect(unedited.pdf_variant).toBe('default');
+    expect(unedited.is_customized).toBe(false);
+    expect(unedited.customization_flags).toBe('none');
+
+    const edited = buildPdfAnalyticsPayload(
+      {
+        docs: [first],
+        primaryLang: 'hi',
+        layout: 'dual-columns',
+        theme: 'minimal-print',
+        fontSizePt: 12.5,
+        includeWatermark: false,
+        includeAvartanGrid: false,
+        customHeader: 'Kulkarni Satsang',
+      },
+      'MantraPDF.in',
+      `/${first.slug}`,
+      defaults
+    );
+
+    expect(edited.pdf_variant).toBe('modified');
+    expect(edited.is_customized).toBe(true);
+    expect(edited.has_custom_header).toBe(true);
+    expect(edited.customization_flags).toBe('font,layout,theme,no_art,header,avartan');
+    expect(JSON.stringify(edited)).not.toContain('Kulkarni Satsang');
+  });
 });
