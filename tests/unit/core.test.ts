@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { PRAYERS } from '../../src/data/prayers';
 import { computePhalashrutiState } from '../../src/lib/avartan-counter';
-import { buildTypstSource, docToPdfRenderDoc } from '../../src/lib/typst-pdf';
+import { buildTypstSource, docToPdfRenderDoc, serializePdfOptionsCacheKey } from '../../src/lib/typst-pdf';
 import { getWatermarkSvg, resolveWatermarkTheme } from '../../src/lib/sacred-graphics';
 
 describe('MantraPDF content & SEO slug integrity', () => {
@@ -64,5 +64,42 @@ describe('Typst PDF source generation', () => {
     expect(resolveWatermarkTheme([{ slug: 'mahamrityunjaya-mantra-pdf' }])).toBe('shiva-damaru');
     expect(resolveWatermarkTheme([{ slug: 'haripath-abhang-pdf' }])).toBe('bhajan-minimal');
     expect(getWatermarkSvg('ganesh-face')).toContain('<svg');
+  });
+
+  it('keeps footer homepage link and prayer colophon distinct and includes composer in English', () => {
+    const first = docToPdfRenderDoc(PRAYERS[0]);
+    const pageUrl = `https://mantrapdf.in/${first.slug}`;
+    const enSource = buildTypstSource({
+      docs: [first],
+      primaryLang: 'en',
+      layout: 'single',
+      theme: 'temple-manuscript',
+      siteBrand: 'MantraPDF.in',
+      siteUrl: pageUrl,
+    });
+
+    expect(enSource).toContain('#link("https://mantrapdf.in/")');
+    expect(enSource).toContain(`#link("${pageUrl}")`);
+    expect(enSource.match(/#link\(/g)?.length).toBe(2);
+    expect(enSource).toContain('Tradition / Composer:');
+
+    const k1 = serializePdfOptionsCacheKey({
+      docs: [first],
+      primaryLang: 'hi',
+      layout: 'single',
+      theme: 'temple-manuscript',
+      fontSizePt: 11,
+      siteUrl: pageUrl,
+    });
+    const k2 = serializePdfOptionsCacheKey({
+      docs: [first],
+      primaryLang: 'hi',
+      layout: 'single',
+      theme: 'temple-manuscript',
+      customHeader: 'Family Name',
+      fontSizePt: 11,
+      siteUrl: pageUrl,
+    });
+    expect(k1).not.toBe(k2);
   });
 });
