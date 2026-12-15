@@ -11,12 +11,12 @@ export const SITE_CONFIG = {
   siblings: {
     aartipdf: {
       name: 'AartiPDF.in',
-      url: 'https://aartipdf.in',
+      url: 'https://aartipdf.in/',
       tagline: 'Daily Aartis, Chalisas & Puja Sequence PDFs',
     },
     bhajanpdf: {
       name: 'BhajanPDF.in',
-      url: 'https://bhajanpdf.in',
+      url: 'https://bhajanpdf.in/',
       tagline: 'Sant Vani Abhangs, Bhajans & Satsang Songbooks',
     },
   },

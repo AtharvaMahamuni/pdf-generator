@@ -22,17 +22,19 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
   test('localized /hi/ and /hinglish/ Sri Suktam PDF routes render with correct default lang & hreflang', async ({
     page,
   }) => {
-    await page.goto('/hi/sri-suktam-pdf');
+    await page.goto('/hi/sri-suktam-pdf/');
     await expect(page.locator('html')).toHaveAttribute('lang', 'hi');
     await expect(page.locator('#prayer-reader')).toHaveAttribute('data-active-lang', 'hi');
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/hi\/sri-suktam-pdf\/$/);
 
-    await page.goto('/hinglish/sri-suktam-pdf');
+    await page.goto('/hinglish/sri-suktam-pdf/');
     await expect(page.locator('html')).toHaveAttribute('lang', 'hi-Latn');
     await expect(page.locator('#prayer-reader')).toHaveAttribute('data-active-lang', 'hinglish');
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/hinglish\/sri-suktam-pdf\/$/);
   });
 
   test('Ganpati Atharvashirsha Avartan Phalashruti loop and live Typst SVG/PDF work', async ({ page }) => {
-    await page.goto('/ganpati-atharvashirsha-pdf');
+    await page.goto('/ganpati-atharvashirsha-pdf/');
 
     await page.click('[data-avartan-target="11"]');
     const phalaCard = page.locator('[data-skip-intermediate="true"]').first();
@@ -75,7 +77,7 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
   test('Mobile 320px and 375px viewports have zero horizontal overflow', async ({ page }) => {
     for (const width of [320, 375]) {
       await page.setViewportSize({ width, height: 812 });
-      await page.goto('/sri-suktam-pdf');
+      await page.goto('/sri-suktam-pdf/');
       const overflow = await page.evaluate(
         () => document.documentElement.scrollWidth > document.documentElement.clientWidth
       );
