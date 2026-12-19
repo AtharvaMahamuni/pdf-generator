@@ -1,6 +1,6 @@
 ---
 import type { DevotionalDocument, GlossaryTerm, LanguageCode, SiteLocale } from '../types/devotional';
-import { LOCALE_READER_DEFAULT, MANTRA_UI, localizedPath } from '../data/locales';
+import { LOCALE_READER_DEFAULT, MANTRA_UI, SHARED_UI_LABELS, localizedPath } from '../data/locales';
 import { withBase } from '../lib/url';
 
 interface Props {
@@ -10,6 +10,8 @@ interface Props {
 
 const { doc, locale = 'en' } = Astro.props;
 const ui = MANTRA_UI[locale];
+const sharedUi = SHARED_UI_LABELS[locale];
+const whenToReciteText = doc.ritualContext.whenToReciteByLocale?.[locale] || doc.ritualContext.whenToRecite;
 const defaultLang: LanguageCode =
   locale === 'en'
     ? (doc.originLanguage === 'mr' ? 'mr' : 'hi')
@@ -57,10 +59,12 @@ function splitWithGlossary(text: string, glossary?: GlossaryTerm[]) {
       <span data-title-lang="en" lang="en" hidden={defaultLang !== 'en'} style="font-family: var(--font-sans); font-weight: 400; letter-spacing: -0.02em;">{doc.titles.en}</span>
     </h1>
     <p style="margin: 0 0 8px; font-size: 0.9375rem; color: var(--color-muted);">
-      {doc.titles.en}{doc.composer ? ` · ${doc.composer}` : ''} · {doc.recitationMinutes} min read
+      {locale === 'hi' || locale === 'mr'
+        ? `${doc.recitationMinutes} ${sharedUi.minutesUnit}`
+        : `${doc.titles.en}${doc.composer ? ` · ${doc.composer}` : ''} · ${doc.recitationMinutes} ${sharedUi.minutesUnit}`}
     </p>
     <p style="margin: 0 auto; max-width: 58ch; font-size: 0.9375rem; color: var(--color-body); line-height: 1.6;">
-      {doc.ritualContext.whenToRecite}
+      {whenToReciteText}
     </p>
   </header>
 

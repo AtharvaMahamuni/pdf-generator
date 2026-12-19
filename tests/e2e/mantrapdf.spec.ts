@@ -3,12 +3,12 @@ import { expect, test } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
 test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
-  test('homepage renders across Prabhat & Sandhya with 4 hreflang alternates', async ({ page }) => {
+  test('homepage renders across Prabhat & Sandhya with 3 indexable hreflang alternates (no hi-Latn)', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('h1')).toBeVisible();
     await expect(page.locator('link[rel="alternate"][hreflang="hi"]')).toBeAttached();
     await expect(page.locator('link[rel="alternate"][hreflang="mr"]')).toBeAttached();
-    await expect(page.locator('link[rel="alternate"][hreflang="hi-Latn"]')).toBeAttached();
+    await expect(page.locator('link[rel="alternate"][hreflang="hi-Latn"]')).toHaveCount(0);
 
     const resultsLight = await new AxeBuilder({ page: page as never }).analyze();
     expect(resultsLight.violations).toEqual([]);
@@ -19,18 +19,21 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
     expect(resultsDark.violations).toEqual([]);
   });
 
-  test('localized /hi/ and /hinglish/ Sri Suktam PDF routes render with correct default lang & hreflang', async ({
+  test('localized /hi/ and /hinglish/ Sri Suktam PDF routes render cleanly with noindex on hinglish', async ({
     page,
   }) => {
     await page.goto('/hi/sri-suktam-pdf/');
     await expect(page.locator('html')).toHaveAttribute('lang', 'hi');
     await expect(page.locator('#prayer-reader')).toHaveAttribute('data-active-lang', 'hi');
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/hi\/sri-suktam-pdf\/$/);
+    await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
 
     await page.goto('/hinglish/sri-suktam-pdf/');
     await expect(page.locator('html')).toHaveAttribute('lang', 'hi-Latn');
     await expect(page.locator('#prayer-reader')).toHaveAttribute('data-active-lang', 'hinglish');
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/hinglish\/sri-suktam-pdf\/$/);
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
+    await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
   });
 
   test('Ganpati Atharvashirsha Avartan Phalashruti loop and live Typst SVG/PDF work', async ({ page }) => {

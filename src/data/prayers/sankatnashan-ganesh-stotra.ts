@@ -70,26 +70,50 @@ export const sankatnashanGaneshStotra: DevotionalDocument = {
   ritualContext: {
     whenToRecite:
       'Takes under 2 minutes; chanted morning and evening, on Sankashti Chaturthi, and before starting studies or new endeavors.',
+    whenToReciteByLocale: {
+      hi: '२ मिनट से कम समय में पूर्ण होने वाला यह स्तोत्र प्रातः-सायं पूजा, संकष्टी चतुर्थी और विद्यारंभ या नए कार्य से पहले पढ़ा जाता है।',
+      mr: 'अवघ्या २ मिनिटांत पूर्ण होणारे हे स्तोत्र सकाळ-संध्याकाळ, संकष्टी चतुर्थी तसेच अभ्यास किंवा नवीन कार्याच्या प्रारंभी म्हटले जाते.',
+    },
     avartanRuleNote:
       'For 11x or 21x Avartan recitation, repeat Verses 1–4 across each round and conclude with Verses 5–8 (Phalashruti) on the final round.',
+    avartanRuleNoteByLocale: {
+      hi: '११ या २१ आवर्तन करने पर प्रारंभिक आवर्तनों में श्लोक १ से ४ दोहराएँ और अंतिम आवर्तन में श्लोक ५ से ८ (फलश्रुति) पढ़ें।',
+      mr: '११ किंवा २१ आवर्तने करताना सुरुवातीच्या फेऱ्यांत १ ते ४ श्लोक म्हणावेत आणि शेवटच्या फेरीत ५ ते ८ श्लोक (फलश्रुती) म्हणावेत.',
+    },
     traditionalSequenceNextSlug: 'ganpati-atharvashirsha-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
         slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
         label: 'Follow with Sukhkarta Dukhharta Ganpati Aarti',
+        labelByLocale: {
+          hi: 'सुखकर्ता दुखहर्ता गणपति आरती जोड़ें',
+          mr: 'सुखकर्ता दुखहर्ता गणपती आरती जोडा',
+        },
         url: 'https://aartipdf.in/',
       },
       {
         domain: 'aartipdf',
         slug: 'mantra-pushpanjali-pdf',
         label: 'Close with Mantra Pushpanjali',
+        labelByLocale: {
+          hi: 'मंत्रपुष्पांजलि (AartiPDF) जोड़ें',
+          mr: 'मंत्रपुष्पांजली (AartiPDF) जोडा',
+        },
         url: 'https://aartipdf.in/',
       },
     ],
     scienceAndMindfulnessNote:
       'Recalling 12 clear attributes of Lord Ganesha acts as a brief focus reset before study, travel, or daily work.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'श्री गणेश के १२ पावन नामों का स्मरण अध्ययन, यात्रा या दैनिक कार्य से पूर्व मन को शांत और केंद्रित करता है।',
+      mr: 'श्री गणेशाच्या बारा नावांचे स्मरण अभ्यास, प्रवास किंवा कामापूर्वी मन शांत व एकाग्र करते.',
+    },
     sourceNote: 'Narada Purana, Sankatnashan Ganesh Stotram (8 verses).',
+    sourceNoteByLocale: {
+      hi: 'नारद पुराण, संकटनाशन गणेश स्तोत्रम् (८ श्लोक)।',
+      mr: 'नारद पुराण, संकटनाशन गणेश स्तोत्रम् (८ श्लोक).',
+    },
   },
   qa: [
     {

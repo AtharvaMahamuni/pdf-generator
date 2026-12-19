@@ -171,3 +171,179 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
       'Sri Suktam PDF, Ganpati Atharvashirsha lyrics in Hinglish & Hindi, Gayatri Mantra aur Mahamrityunjaya Mantra PDF free download karein.',
   },
 };
+
+export const INDEXABLE_LOCALES: SiteLocale[] = ['en', 'hi', 'mr'];
+
+export function isIndexableLocale(locale: SiteLocale): boolean {
+  return INDEXABLE_LOCALES.includes(locale);
+}
+
+export const SHARED_UI_LABELS: Record<
+  SiteLocale,
+  {
+    footerTagline: string;
+    footerHome: string;
+    footerBuilder: string;
+    footerGuides: string;
+    footerAbout: string;
+    footerPrivacy: string;
+    nightBtn: string;
+    nightAria: string;
+    minutesUnit: string;
+    readBtn: string;
+    allGuidesBtn: string;
+    guidesLinkCta: string;
+    companionSitesTitle: string;
+    companionAarti: string;
+    companionBhajan: string;
+    stepLabel: string;
+    updatedLabel: string;
+    sourceLabel: string;
+    editorialLabel: string;
+    quickAnswerLabel: string;
+    readTextAndPdfHeading: string;
+    moreGuidesHeading: string;
+    avartanRuleLabel: string;
+    practiceFocusLabel: string;
+    stepGuidesHeading: string;
+    nextInSequenceLabel: string;
+    continueCta: string;
+    pairingsHeading: string;
+    pairingsSub: string;
+    bundlePdfBtn: string;
+    maintainedByLabel: string;
+  }
+> = {
+  en: {
+    footerTagline: 'Free, peaceful, ad-free sacred reading & printable PDFs.',
+    footerHome: 'All Prayers',
+    footerBuilder: 'Make Booklet PDF',
+    footerGuides: 'Guides',
+    footerAbout: 'About',
+    footerPrivacy: 'Privacy',
+    nightBtn: 'Night',
+    nightAria: 'Switch to night reading mode',
+    minutesUnit: 'min',
+    readBtn: 'Read',
+    allGuidesBtn: 'All Guides',
+    guidesLinkCta: 'Puja & PDF Guides →',
+    companionSitesTitle: 'Companion Devotional Sites',
+    companionAarti: 'AartiPDF: Daily Aartis →',
+    companionBhajan: 'BhajanPDF: Haripath & Abhangs →',
+    stepLabel: 'STEP',
+    updatedLabel: 'Updated',
+    sourceLabel: 'Source:',
+    editorialLabel: 'Editorial Standards',
+    quickAnswerLabel: 'Quick Answer:',
+    readTextAndPdfHeading: 'Read Full Text & Download PDF',
+    moreGuidesHeading: 'More Guides',
+    avartanRuleLabel: 'Avartan Rule:',
+    practiceFocusLabel: 'Practice & Focus:',
+    stepGuidesHeading: 'Step-by-Step Guides',
+    nextInSequenceLabel: 'NEXT IN SEQUENCE',
+    continueCta: 'Continue →',
+    pairingsHeading: 'Prayers Often Read Together',
+    pairingsSub: 'Add a matching Aarti or Bhajan to your printable booklet:',
+    bundlePdfBtn: '+ Bundle PDF',
+    maintainedByLabel: 'Maintained by',
+  },
+  hi: {
+    footerTagline: 'निःशुल्क, शांत, विज्ञापन-रहित पावन पाठ और प्रिंट-रेडी PDF।',
+    footerHome: 'सभी मंत्र',
+    footerBuilder: 'PDF पुस्तिका बनाएँ',
+    footerGuides: 'पूजा विधि मार्गदर्शिका',
+    footerAbout: 'हमारे बारे में',
+    footerPrivacy: 'गोपनीयता नीति',
+    nightBtn: 'रात्रि',
+    nightAria: 'रात्रि पठन मोड बदलें',
+    minutesUnit: 'मिनट',
+    readBtn: 'पढ़ें',
+    allGuidesBtn: 'सभी मार्गदर्शिकाएँ',
+    guidesLinkCta: 'पूजा व PDF विधि →',
+    companionSitesTitle: 'सहयोगी भक्ति वेबसाइट्स',
+    companionAarti: 'AartiPDF: दैनिक आरती संग्रह →',
+    companionBhajan: 'BhajanPDF: हरिपाठ व अभंग →',
+    stepLabel: 'चरण',
+    updatedLabel: 'अद्यतन',
+    sourceLabel: 'स्रोत:',
+    editorialLabel: 'संपादकीय मानक',
+    quickAnswerLabel: 'संक्षिप्त उत्तर:',
+    readTextAndPdfHeading: 'संपूर्ण पाठ पढ़ें व PDF डाउनलोड करें',
+    moreGuidesHeading: 'अन्य पूजा मार्गदर्शिकाएँ',
+    avartanRuleLabel: 'आवर्तन नियम:',
+    practiceFocusLabel: 'साधना व एकाग्रता:',
+    stepGuidesHeading: 'सरल पूजा विधि मार्गदर्शिका',
+    nextInSequenceLabel: 'अगला पारंपरिक पाठ',
+    continueCta: 'आगे पढ़ें →',
+    pairingsHeading: 'साथ पढ़े जाने वाले अन्य पाठ',
+    pairingsSub: 'अपनी प्रिंट पुस्तिका में संबंधित आरती या भजन जोड़ें:',
+    bundlePdfBtn: '+ PDF में जोड़ें',
+    maintainedByLabel: 'संकलन एवं रखरखाव:',
+  },
+  mr: {
+    footerTagline: 'विनामूल्य, शांत, जाहिरात-विरहित स्तोत्र पठण व प्रिंट-रेडी PDF.',
+    footerHome: 'सर्व मंत्र व स्तोत्रे',
+    footerBuilder: 'PDF पुस्तिका बनवा',
+    footerGuides: 'पूजा विधी मार्गदर्शन',
+    footerAbout: 'माहिती',
+    footerPrivacy: 'गोपनीयता धोरण',
+    nightBtn: 'रात्र',
+    nightAria: 'रात्र वाचन मोड बदला',
+    minutesUnit: 'मिनिटे',
+    readBtn: 'वाचा',
+    allGuidesBtn: 'सर्व मार्गदर्शक लेख',
+    guidesLinkCta: 'पूजा व PDF मार्गदर्शन →',
+    companionSitesTitle: 'इतर भक्तिपर वेबसाइट्स',
+    companionAarti: 'AartiPDF: दैनंदिन आरत्या व स्तोत्रे →',
+    companionBhajan: 'BhajanPDF: हरिपाठ व संत अभंग →',
+    stepLabel: 'पायरी',
+    updatedLabel: 'अद्ययावत',
+    sourceLabel: 'संदर्भ:',
+    editorialLabel: 'संपादकीय मानके',
+    quickAnswerLabel: 'थोडक्यात उत्तर:',
+    readTextAndPdfHeading: 'संपूर्ण पाठ वाचा व PDF डाउनलोड करा',
+    moreGuidesHeading: 'इतर पूजा मार्गदर्शक लेख',
+    avartanRuleLabel: 'आवर्तन नियम:',
+    practiceFocusLabel: 'पठण व एकाग्रता:',
+    stepGuidesHeading: 'सविस्तर पूजा विधी मार्गदर्शन',
+    nextInSequenceLabel: 'पुढील पारंपरिक पाठ',
+    continueCta: 'पुढे पहा →',
+    pairingsHeading: 'एकत्र म्हटली जाणारी इतर स्तोत्रे',
+    pairingsSub: 'तुमच्या प्रिंट पुस्तिकेत सुसंगत आरती किंवा भजन जोडा:',
+    bundlePdfBtn: '+ PDF मध्ये जोडा',
+    maintainedByLabel: 'संकलन व व्यवस्थापन:',
+  },
+  hinglish: {
+    footerTagline: 'Free, peaceful, ad-free sacred reading & printable PDFs.',
+    footerHome: 'All Prayers',
+    footerBuilder: 'Make Booklet PDF',
+    footerGuides: 'Guides',
+    footerAbout: 'About',
+    footerPrivacy: 'Privacy',
+    nightBtn: 'Night',
+    nightAria: 'Switch to night reading mode',
+    minutesUnit: 'min',
+    readBtn: 'Padhein',
+    allGuidesBtn: 'All Guides',
+    guidesLinkCta: 'Puja & PDF Guides →',
+    companionSitesTitle: 'Companion Devotional Sites',
+    companionAarti: 'AartiPDF: Daily Aartis →',
+    companionBhajan: 'BhajanPDF: Haripath & Abhangs →',
+    stepLabel: 'STEP',
+    updatedLabel: 'Updated',
+    sourceLabel: 'Source:',
+    editorialLabel: 'Editorial Standards',
+    quickAnswerLabel: 'Quick Answer:',
+    readTextAndPdfHeading: 'Poora Path Padhein & PDF Download Karein',
+    moreGuidesHeading: 'More Guides',
+    avartanRuleLabel: 'Avartan Rule:',
+    practiceFocusLabel: 'Practice & Focus:',
+    stepGuidesHeading: 'Step-by-Step Guides',
+    nextInSequenceLabel: 'NEXT IN SEQUENCE',
+    continueCta: 'Continue →',
+    pairingsHeading: 'Saath Padhe Jaane Wale Prayers',
+    pairingsSub: 'Apni printable booklet mein matching Aarti ya Bhajan add karein:',
+    bundlePdfBtn: '+ Bundle PDF',
+    maintainedByLabel: 'Maintained by',
+  },
+};

@@ -157,32 +157,60 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
   ritualContext: {
     whenToRecite:
       'Traditionally recited during morning puja, Sankashti Chaturthi (before moonrise), Tuesdays, and Ganeshotsav in sets of 1, 11, or 21 Avartans.',
+    whenToReciteByLocale: {
+      hi: 'पारंपरिक रूप से प्रातः पूजा, संकष्टी चतुर्थी (चंद्रोदय से पहले), मंगलवार और गणेशोत्सव में १, ११ या २१ आवर्तन के रूप में पढ़ा जाता है।',
+      mr: 'सकाळची पूजा, संकष्टी चतुर्थी (चंद्रोदयापूर्वी), मंगळवार आणि गणेशोत्सवात १, ११ किंवा २१ आवर्तनांत म्हटले जाते.',
+    },
     avartanRuleNote:
       'During 11x or 21x Avartan recitation, chant from "Om Bhadram Karnebhih" through Verse 10 ("...Varadamurtaye Namah") on every round, skipping the Phalashruti until the final (11th or 21st) round.',
+    avartanRuleNoteByLocale: {
+      hi: '११ या २१ आवर्तन करते समय प्रथम से १०वें (या २०वें) आवर्तन तक १०वें श्लोक ("...श्रीवरदमूर्तये नमः") तक ही पढ़ें और फलश्रुति केवल अंतिम (११वें या २१वें) आवर्तन में पढ़ें।',
+      mr: '११ किंवा २१ आवर्तने करताना शेवटच्या फेरीआधी दशम मंत्र ("...श्रीवरदमूर्तये नमः") पर्यंतच पठण करावे आणि फलश्रुती केवळ शेवटच्या आवर्तनात म्हणावी.',
+    },
     traditionalSequenceNextSlug: 'sankatnashan-ganesh-stotra-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
         slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
         label: 'Pair with Sukhkarta Dukhharta (Marathi Ganpati Aarti)',
+        labelByLocale: {
+          hi: 'सुखकर्ता दुखहर्ता (गणपति आरती) जोड़ें',
+          mr: 'सुखकर्ता दुखहर्ता (गणपती आरती) जोडा',
+        },
         url: 'https://aartipdf.in/',
       },
       {
         domain: 'aartipdf',
         slug: 'ganesh-ji-ki-aarti-pdf',
         label: 'Pair with Ganesh Ji Ki Aarti (Jai Ganesh Deva)',
+        labelByLocale: {
+          hi: 'जय गणेश देवा आरती (AartiPDF) जोड़ें',
+          mr: 'गणेश जी की आरती (जय गणेश देवा) जोडा',
+        },
         url: 'https://aartipdf.in/',
       },
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
         label: 'Continue with Haripath on BhajanPDF',
+        labelByLocale: {
+          hi: 'BhajanPDF पर हरिपाठ पढ़ें',
+          mr: 'BhajanPDF वर हरिपाठ वाचा',
+        },
         url: 'https://bhajanpdf.in/',
       },
     ],
     scienceAndMindfulnessNote:
       'Rhythmic Sanskrit recitation regulates exhalation length and vagal tone, while keeping count across 11 or 21 structured loops builds sustained attentional focus without mental fragmentation.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'लयबद्ध संस्कृत उच्चारण श्वास के नि:श्वसन को संतुलित करता है, और ११ या २१ आवर्तनों की व्यवस्थित गिनती मन की एकाग्रता को सुदृढ़ बनाती है।',
+      mr: 'लयबद्ध संस्कृत पठणामुळे श्वासोच्छ्वासाची गती शांत होते आणि ११ किंवा २१ आवर्तनांच्या मोजणीतून मनाची एकाग्रता टिकून राहते.',
+    },
     sourceNote: 'Ganapati Upanishad (Atharvaveda tradition), standardized Sanskrit Devanagari & Marathi Balbodh text.',
+    sourceNoteByLocale: {
+      hi: 'गणपति उपनिषद (अथर्ववेद परंपरा), प्रामाणिक संस्कृत देवनागरी एवं मराठी बाळबोध पाठ।',
+      mr: 'गणपती उपनिषद (अथर्ववेद परंपरा), शुद्ध संस्कृत देवनागरी व मराठी बाळबोध पाठ.',
+    },
   },
   qa: [
     {

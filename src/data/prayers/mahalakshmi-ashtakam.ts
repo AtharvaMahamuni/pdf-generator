@@ -69,23 +69,43 @@ export const mahalakshmiAshtakam: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Recited on Fridays (Shukravar), Sharad Purnima, and Diwali Lakshmi Puja right after Sri Suktam.',
+    whenToReciteByLocale: {
+      hi: 'शुक्रवार, शरद पूर्णिमा और दीपावली लक्ष्मी पूजन में श्री सूक्तम के तुरंत बाद पाठ किया जाता है।',
+      mr: 'शुक्रवारी, कोजागिरी पौर्णिमेला आणि दिवाळी लक्ष्मीपूजनात श्री सूक्तानंतर पठण केले जाते.',
+    },
     traditionalSequenceNextSlug: 'sri-suktam-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
         slug: 'laxmi-ji-ki-aarti-pdf',
         label: 'Close with Laxmi Ji Ki Aarti (Om Jai Lakshmi Mata) on AartiPDF',
+        labelByLocale: {
+          hi: 'लक्ष्मी जी की आरती (ॐ जय लक्ष्मी माता) के साथ पूर्ण करें',
+          mr: 'लक्ष्मी जी की आरती (ॐ जय लक्ष्मी माता) सोबत जोडा',
+        },
         url: 'https://aartipdf.in/laxmi-ji-ki-aarti-pdf',
       },
       {
         domain: 'aartipdf',
         slug: 'ganesh-ji-ki-aarti-pdf',
         label: 'Pair with Ganesh Ji Ki Aarti on AartiPDF',
+        labelByLocale: {
+          hi: 'गणेश जी की आरती (AartiPDF) जोड़ें',
+          mr: 'गणेश जी की आरती (AartiPDF) जोडा',
+        },
         url: 'https://aartipdf.in/ganesh-ji-ki-aarti-pdf',
       },
     ],
     scienceAndMindfulnessNote: 'Classical eight-verse Anushtup rhythm creates a calm transition between Vedic Rigveda chanting and evening Aarti.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'अनुष्टुप छंद की लयबद्ध गति वैदिक मंत्रोच्चार और संध्या आरती के बीच मन में शांत भक्तिभाव जागृत करती है।',
+      mr: 'अनुष्टुप छंदातील आठ श्लोकांची लय वैदिक पठण आणि आरती यांमध्ये शांत व प्रसन्न वातावरण निर्माण करते.',
+    },
     sourceNote: 'Padma Purana (uttered by Indra).',
+    sourceNoteByLocale: {
+      hi: 'पद्मपुराण (देवराज इंद्र द्वारा स्तुति)।',
+      mr: 'पद्मपुराण (इंद्रकृत महालक्ष्मी अष्टकम्).',
+    },
   },
   qa: [
     {

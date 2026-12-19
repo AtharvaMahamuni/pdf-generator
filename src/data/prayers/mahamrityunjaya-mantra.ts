@@ -56,26 +56,50 @@ export const mahamrityunjayaMantra: DevotionalDocument = {
   ritualContext: {
     whenToRecite:
       'Chanted during Monday Shiva puja, Pradosh, Mahashivratri, and prayers for healing, calm, and inner resilience.',
+    whenToReciteByLocale: {
+      hi: 'सोमवार शिव पूजन, प्रदोष, महाशिवरात्रि तथा आरोग्य, मानसिक शांति और धैर्य की कामना हेतु जप किया जाता है।',
+      mr: 'सोमवारची शिवपूजा, प्रदोष, महाशिवरात्री तसेच आरोग्य, शांतता आणि मनोधैर्यासाठी पठण केले जाते.',
+    },
     avartanRuleNote:
       'Use 11x, 21x, or 108x Japa mode for calm paced repetitions; pause briefly at the mid-line pause after "pushtivardhanam".',
+    avartanRuleNoteByLocale: {
+      hi: 'शांत जप के लिए ११x, २१x या १०८x मोड का उपयोग करें; "पुष्टिवर्धनम्" के बाद थोड़ा विराम लेकर स्पष्ट उच्चारण करें।',
+      mr: 'शांत लयीसाठी ११x, २१x किंवा १०८x जप मोड वापरा; "पुष्टिवर्धनम्" नंतर थोडा विराम घेऊन स्पष्ट उच्चार करा.',
+    },
     traditionalSequenceNextSlug: 'gayatri-mantra-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
         slug: 'lavthavti-vikrala-shiv-aarti-pdf',
         label: 'Pair with Lavthavti Vikrala (Marathi Shiv Aarti)',
+        labelByLocale: {
+          hi: 'लवथवती विक्राळा शिव आरती (AartiPDF) जोड़ें',
+          mr: 'लवथवती विक्राळा (मराठी शिव आरती) जोडा',
+        },
         url: 'https://aartipdf.in/',
       },
       {
         domain: 'aartipdf',
         slug: 'shiv-ji-ki-aarti-pdf',
         label: 'Pair with Shiv Ji Ki Aarti (Om Jai Shiv Omkara)',
+        labelByLocale: {
+          hi: 'शिव जी की आरती (ॐ जय शिव ओंकारा) जोड़ें',
+          mr: 'शिव जी की आरती (ॐ जय शिव ओंकारा) जोडा',
+        },
         url: 'https://aartipdf.in/',
       },
     ],
     scienceAndMindfulnessNote:
       'Long vowel endings ("yajamahe", "pushtivardhanam", "ma-amritat") promote slow nasal breathing and calm nervous system arousal.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'मंत्र के दीर्घ स्वर ("यजामहे", "पुष्टिवर्धनम्", "माऽमृतात्") धीमे श्वसन में सहायक होते हैं और मन को शांत करते हैं।',
+      mr: 'मंत्रातील दीर्घ उच्चार ("यजामहे", "पुष्टिवर्धनम्", "माऽमृतात्") संथ श्वास घेण्यास मदत करतात आणि मनाला शांत करतात.',
+    },
     sourceNote: 'Rigveda Mandala 7, Sukta 59, Mantra 12.',
+    sourceNoteByLocale: {
+      hi: 'ऋग्वेद मंडल ७, सूक्त ५९, मंत्र १२।',
+      mr: 'ऋग्वेद मंडळ ७, सूक्त ५९, मंत्र १२.',
+    },
   },
   qa: [
     {

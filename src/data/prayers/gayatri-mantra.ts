@@ -56,26 +56,50 @@ export const gayatriMantra: DevotionalDocument = {
   ritualContext: {
     whenToRecite:
       'Recited at sunrise (Pratah Sandhya), noon, or sunset in sets of 11, 21, or 108 repetitions using a Mala or mental count.',
+    whenToReciteByLocale: {
+      hi: 'प्रातः संध्या (सूर्योदय), मध्याह्न या सायंकाल में माला या मानसिक गिनती के साथ ११, २१ या १०८ बार जप किया जाता है।',
+      mr: 'सकाळी सूर्योदयाच्या वेळी, दुपारी किंवा सायंकाळी ११, २१ किंवा १०८ वेळा माळेवर अथवा मानसिक जप केला जातो.',
+    },
     avartanRuleNote:
       'Ideal for 108x Japa mode. Tap "+1" per round or keep the A4 108-Mala tracker grid alongside your seat.',
+    avartanRuleNoteByLocale: {
+      hi: '१०८x जप मोड के लिए उपयुक्त: प्रत्येक आहुति पर "+1" दबाएँ या प्रिंट की गई १०८-जप तालिका साथ रखें।',
+      mr: '१०८x जप मोडसाठी उपयुक्त: प्रत्येक जपागणिक "+1" दाबा किंवा प्रिंट केलेला १०८-माळा तक्ता सोबत ठेवा.',
+    },
     traditionalSequenceNextSlug: 'mahamrityunjaya-mantra-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
         slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
         label: 'Pair with Morning Ganpati Aarti',
+        labelByLocale: {
+          hi: 'प्रातः गणपति आरती (AartiPDF) जोड़ें',
+          mr: 'सकाळची गणपती आरती (AartiPDF) जोडा',
+        },
         url: 'https://aartipdf.in/',
       },
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
         label: 'Read Sant Haripath',
+        labelByLocale: {
+          hi: 'संत हरिपाठ पढ़ें (BhajanPDF)',
+          mr: 'संत हरिपाठ वाचा (BhajanPDF)',
+        },
         url: 'https://bhajanpdf.in/',
       },
     ],
     scienceAndMindfulnessNote:
       'Composed in the 24-syllable Gayatri Chhanda (three 8-syllable padas), the meter naturally paces diaphragmatic breathing and anchors attention.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: '२४ अक्षरों के गायत्री छंद (८-८ अक्षरों के तीन चरण) की लय स्वाभाविक रूप से श्वास को गहरा करती है और ध्यान को स्थिर बनाती है।',
+      mr: '२४ अक्षरांच्या गायत्री छंदाच्या लयीमुळे श्वसन शांत होते आणि मनाची एकाग्रता सहज साधली जाते.',
+    },
     sourceNote: 'Rigveda Mandala 3, Sukta 62, Mantra 10.',
+    sourceNoteByLocale: {
+      hi: 'ऋग्वेद मंडल ३, सूक्त ६२, मंत्र १०।',
+      mr: 'ऋग्वेद मंडळ ३, सूक्त ६२, मंत्र १०.',
+    },
   },
   qa: [
     {

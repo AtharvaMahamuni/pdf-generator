@@ -58,23 +58,43 @@ export const sankatMochanHanumanAshtak: DevotionalDocument = {
   ],
   ritualContext: {
     whenToRecite: 'Recited on Tuesdays and Saturdays alongside Hanuman Chalisa before Hanuman Ji Ki Aarti.',
+    whenToReciteByLocale: {
+      hi: 'मंगलवार और शनिवार को हनुमान चालीसा के बाद तथा हनुमान जी की आरती से पहले पाठ किया जाता है।',
+      mr: 'मंगळवार व शनिवारी हनुमान चालीसा सोबत आणि मारुतीच्या आरतीपूर्वी पठण केले जाते.',
+    },
     traditionalSequenceNextSlug: 'sankatnashan-ganesh-stotra-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
         slug: 'hanuman-chalisa-pdf',
         label: 'Read Hanuman Chalisa on AartiPDF',
+        labelByLocale: {
+          hi: 'AartiPDF पर हनुमान चालीसा पढ़ें',
+          mr: 'AartiPDF वर हनुमान चालीसा वाचा',
+        },
         url: 'https://aartipdf.in/hanuman-chalisa-pdf',
       },
       {
         domain: 'aartipdf',
         slug: 'hanuman-ji-ki-aarti-pdf',
         label: 'Close with Hanuman Ji Ki Aarti on AartiPDF',
+        labelByLocale: {
+          hi: 'हनुमान जी की आरती (AartiPDF) के साथ पूर्ण करें',
+          mr: 'हनुमान जी की आरती (AartiPDF) सोबत जोडा',
+        },
         url: 'https://aartipdf.in/hanuman-ji-ki-aarti-pdf',
       },
     ],
     scienceAndMindfulnessNote: 'Recalling past challenges overcome step by step reframes present stress into actionable courage.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'हनुमान जी के संकट-निवारण प्रसंगों का स्मरण मन के भय को दूर कर साहस और सकारात्मक ऊर्जा प्रदान करता है।',
+      mr: 'संकटसमयी हनुमानाने केलेल्या कार्यांचे स्मरण मनाला धीर, धैर्य आणि सकारात्मक बळ देते.',
+    },
     sourceNote: 'Goswami Tulsidas (Mattagajendra meter, 8 verses + Doha).',
+    sourceNoteByLocale: {
+      hi: 'गोस्वामी तुलसीदास (मत्तगजेन्द्र छंद, ८ पद + दोहा)।',
+      mr: 'गोस्वामी तुलसीदास (मत्तगजेन्द्र छंद, ८ पदे + दोहा).',
+    },
   },
   qa: [
     {

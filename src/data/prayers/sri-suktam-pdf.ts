@@ -98,32 +98,60 @@ export const sriSuktamPdf: DevotionalDocument = {
   ritualContext: {
     whenToRecite:
       'Recited on Fridays, Margashirsha Guruvar, Sharad Purnima, and Diwali Lakshmi Pujan.',
+    whenToReciteByLocale: {
+      hi: 'शुक्रवार, मार्गशीर्ष गुरुवार, शरद पूर्णिमा और दीपावली लक्ष्मी पूजन पर पाठ किया जाता है।',
+      mr: 'शुक्रवार, मार्गशीर्ष गुरुवार, कोजागिरी पौर्णिमा व दिवाळी लक्ष्मीपूजनास पठण केले जाते.',
+    },
     avartanRuleNote:
       'In multi-avartan recitation (11x / 21x), recite Riks 1–15 per round and include Rik 16 (Phalashruti) on the final round.',
+    avartanRuleNoteByLocale: {
+      hi: '११x / २१x आवर्तन में प्रत्येक आवर्तन में ऋचा १ से १५ का पाठ कर अंतिम आवर्तन में १६वीं फलश्रुति ऋचा पढ़ें।',
+      mr: '११x / २१x आवर्तनांत प्रत्येक फेरीत १ ते १५ ऋचा म्हणून शेवटच्या आवर्तनात १६वी फलश्रुती ऋचा म्हणावी.',
+    },
     traditionalSequenceNextSlug: 'ganpati-atharvashirsha-pdf',
     pujaKitPairings: [
       {
         domain: 'aartipdf',
         slug: 'laxmi-ji-ki-aarti-pdf',
         label: 'Close Diwali Puja with Laxmi Ji Ki Aarti on AartiPDF',
+        labelByLocale: {
+          hi: 'लक्ष्मी जी की आरती (ॐ जय लक्ष्मी माता) के साथ पूजा पूर्ण करें',
+          mr: 'लक्ष्मी जी की आरती (AartiPDF) सह पूजा पूर्ण करा',
+        },
         url: 'https://aartipdf.in/laxmi-ji-ki-aarti-pdf',
       },
       {
         domain: 'aartipdf',
         slug: 'durga-mata-ki-aarti-pdf',
         label: 'Pair with Durga Mata / Devi Aarti on AartiPDF',
+        labelByLocale: {
+          hi: 'दुर्गा माता आरती (AartiPDF) जोड़ें',
+          mr: 'दुर्गा माता / देवी आरती (AartiPDF) जोडा',
+        },
         url: 'https://aartipdf.in/durga-mata-ki-aarti-pdf',
       },
       {
         domain: 'bhajanpdf',
         slug: 'haripath-abhang-pdf',
         label: 'Read Sant Haripath on BhajanPDF',
+        labelByLocale: {
+          hi: 'BhajanPDF पर संत हरिपाठ पढ़ें',
+          mr: 'BhajanPDF वर संत हरिपाठ वाचा',
+        },
         url: 'https://bhajanpdf.in/haripath-abhang-pdf',
       },
     ],
     scienceAndMindfulnessNote:
       'Steady Sanskrit recitation over a calm breath cycle paces exhalation while anchoring attention on gratitude and household harmony.',
+    scienceAndMindfulnessNoteByLocale: {
+      hi: 'शांत श्वास चक्र के साथ सस्वर ऋग्वैदिक पाठ मन में कृतज्ञता, शांति और पारिवारिक सद्भाव को स्थिर करता है।',
+      mr: 'शांत श्वासोच्छ्वासासोबत संस्कृत ऋचांचे पठण केल्याने मन एकाग्र होते आणि कृतज्ञता व शांततेचा अनुभव मिळतो.',
+    },
     sourceNote: 'Rigveda Khila Sukta (15 core Riks + 16th Phalashruti Rik).',
+    sourceNoteByLocale: {
+      hi: 'ऋग्वेद खिल सूक्त (१५ मुख्य ऋचाएँ + १६वाँ फलश्रुति श्लोक)।',
+      mr: 'ऋग्वेद खिल सूक्त (१५ मुख्य ऋचा व १६वी फलश्रुती ऋचा).',
+    },
   },
   qa: [
     {
