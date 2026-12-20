@@ -34,6 +34,12 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/hinglish\/sri-suktam-pdf\/$/);
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
     await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
+
+    for (const noindexRoute of ['/about/', '/privacy/', '/guides/', '/booklet-builder/', '/deity/shiva/', '/festival/mahashivratri/']) {
+      await page.goto(noindexRoute);
+      await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
+      await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
+    }
   });
 
   test('Ganpati Atharvashirsha Avartan Phalashruti loop and live Typst SVG/PDF work', async ({ page }) => {

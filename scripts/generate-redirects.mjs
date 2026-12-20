@@ -48,6 +48,7 @@ const lines = [
   `/${mod.SITE_CONFIG.domainKey === 'mantrapdf' ? 'pdf-generator' : mod.SITE_CONFIG.domainKey === 'aartipdf' ? 'pdf-booklet-maker' : 'pdf-print-studio'}/ / 301`,
   `/${mod.SITE_CONFIG.domainKey === 'mantrapdf' ? 'pdf-generator' : mod.SITE_CONFIG.domainKey === 'aartipdf' ? 'pdf-booklet-maker' : 'pdf-print-studio'}/* /:splat 301`,
   '/sitemaps/prayers-hinglish-1.xml /sitemap.xml 301',
+  '/sitemaps/taxonomies-1.xml /sitemap.xml 301',
 ];
 
 const seen = new Set(lines.filter((l) => !l.startsWith('#')).map((l) => l.split(' ')[0]));
