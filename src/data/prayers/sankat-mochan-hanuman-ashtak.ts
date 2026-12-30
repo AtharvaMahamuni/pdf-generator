@@ -63,28 +63,6 @@ export const sankatMochanHanumanAshtak: DevotionalDocument = {
       mr: 'मंगळवार व शनिवारी हनुमान चालीसा सोबत आणि मारुतीच्या आरतीपूर्वी पठण केले जाते.',
     },
     traditionalSequenceNextSlug: 'sankatnashan-ganesh-stotra-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'aartipdf',
-        slug: 'hanuman-chalisa-pdf',
-        label: 'Read Hanuman Chalisa on AartiPDF',
-        labelByLocale: {
-          hi: 'AartiPDF पर हनुमान चालीसा पढ़ें',
-          mr: 'AartiPDF वर हनुमान चालीसा वाचा',
-        },
-        url: 'https://aartipdf.in/hanuman-chalisa-pdf',
-      },
-      {
-        domain: 'aartipdf',
-        slug: 'hanuman-ji-ki-aarti-pdf',
-        label: 'Close with Hanuman Ji Ki Aarti on AartiPDF',
-        labelByLocale: {
-          hi: 'हनुमान जी की आरती (AartiPDF) के साथ पूर्ण करें',
-          mr: 'हनुमान जी की आरती (AartiPDF) सोबत जोडा',
-        },
-        url: 'https://aartipdf.in/hanuman-ji-ki-aarti-pdf',
-      },
-    ],
     scienceAndMindfulnessNote: 'Recalling past challenges overcome step by step reframes present stress into actionable courage.',
     scienceAndMindfulnessNoteByLocale: {
       hi: 'हनुमान जी के संकट-निवारण प्रसंगों का स्मरण मन के भय को दूर कर साहस और सकारात्मक ऊर्जा प्रदान करता है।',

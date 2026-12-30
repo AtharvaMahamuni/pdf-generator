@@ -109,38 +109,6 @@ export const sriSuktamPdf: DevotionalDocument = {
       mr: '११x / २१x आवर्तनांत प्रत्येक फेरीत १ ते १५ ऋचा म्हणून शेवटच्या आवर्तनात १६वी फलश्रुती ऋचा म्हणावी.',
     },
     traditionalSequenceNextSlug: 'ganpati-atharvashirsha-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'aartipdf',
-        slug: 'laxmi-ji-ki-aarti-pdf',
-        label: 'Close Diwali Puja with Laxmi Ji Ki Aarti on AartiPDF',
-        labelByLocale: {
-          hi: 'लक्ष्मी जी की आरती (ॐ जय लक्ष्मी माता) के साथ पूजा पूर्ण करें',
-          mr: 'लक्ष्मी जी की आरती (AartiPDF) सह पूजा पूर्ण करा',
-        },
-        url: 'https://aartipdf.in/laxmi-ji-ki-aarti-pdf',
-      },
-      {
-        domain: 'aartipdf',
-        slug: 'durga-mata-ki-aarti-pdf',
-        label: 'Pair with Durga Mata / Devi Aarti on AartiPDF',
-        labelByLocale: {
-          hi: 'दुर्गा माता आरती (AartiPDF) जोड़ें',
-          mr: 'दुर्गा माता / देवी आरती (AartiPDF) जोडा',
-        },
-        url: 'https://aartipdf.in/durga-mata-ki-aarti-pdf',
-      },
-      {
-        domain: 'bhajanpdf',
-        slug: 'haripath-abhang-pdf',
-        label: 'Read Sant Haripath on BhajanPDF',
-        labelByLocale: {
-          hi: 'BhajanPDF पर संत हरिपाठ पढ़ें',
-          mr: 'BhajanPDF वर संत हरिपाठ वाचा',
-        },
-        url: 'https://bhajanpdf.in/haripath-abhang-pdf',
-      },
-    ],
     scienceAndMindfulnessNote:
       'Steady Sanskrit recitation over a calm breath cycle paces exhalation while anchoring attention on gratitude and household harmony.',
     scienceAndMindfulnessNoteByLocale: {

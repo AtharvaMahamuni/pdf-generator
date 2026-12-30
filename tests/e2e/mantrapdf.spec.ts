@@ -10,6 +10,17 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
     await expect(page.locator('link[rel="alternate"][hreflang="mr"]')).toBeAttached();
     await expect(page.locator('link[rel="alternate"][hreflang="hi-Latn"]')).toHaveCount(0);
 
+    const totalRows = await page.locator('.pothi-list .pothi-row').count();
+    expect(totalRows).toBeGreaterThan(0);
+    const deityFilter = page.locator('#topic-filters button[data-filter-type="deity"]').first();
+    await deityFilter.click();
+    await expect(deityFilter).toHaveAttribute('aria-pressed', 'true');
+    const visibleFiltered = await page.locator('.pothi-list .pothi-row:visible').count();
+    expect(visibleFiltered).toBeGreaterThan(0);
+    expect(visibleFiltered).toBeLessThanOrEqual(totalRows);
+    await page.locator('#topic-filters button[data-filter-type="all"]').click();
+    await expect(page.locator('.pothi-list .pothi-row:visible')).toHaveCount(totalRows);
+
     const resultsLight = await new AxeBuilder({ page: page as never }).analyze();
     expect(resultsLight.violations).toEqual([]);
 
@@ -19,7 +30,7 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
     expect(resultsDark.violations).toEqual([]);
   });
 
-  test('localized /hi/ and /hinglish/ Sri Suktam PDF routes render cleanly with noindex on hinglish', async ({
+  test('localized /hi/ and /mr/ Sri Suktam PDF routes render cleanly and root utilities are noindex', async ({
     page,
   }) => {
     await page.goto('/hi/sri-suktam-pdf/');
@@ -28,17 +39,18 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/hi\/sri-suktam-pdf\/$/);
     await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
 
-    await page.goto('/hinglish/sri-suktam-pdf/');
-    await expect(page.locator('html')).toHaveAttribute('lang', 'hi-Latn');
-    await expect(page.locator('#prayer-reader')).toHaveAttribute('data-active-lang', 'hinglish');
-    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/hinglish\/sri-suktam-pdf\/$/);
-    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
-    await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
+    await page.goto('/mr/sri-suktam-pdf/');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'mr');
+    await expect(page.locator('#prayer-reader')).toHaveAttribute('data-active-lang', 'mr');
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/mr\/sri-suktam-pdf\/$/);
+    await expect(page.locator('meta[name="robots"]')).toHaveCount(0);
+    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toBeAttached();
 
-    for (const noindexRoute of ['/about/', '/privacy/', '/guides/', '/booklet-builder/', '/deity/shiva/', '/festival/mahashivratri/']) {
+    for (const noindexRoute of ['/about/', '/privacy/', '/guides/', '/booklet-builder/']) {
       await page.goto(noindexRoute);
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex, follow');
       await expect(page.locator('link[rel="alternate"]')).toHaveCount(0);
+      await expect(page.locator('.site-locale-pills')).toHaveCount(0);
     }
   });
 

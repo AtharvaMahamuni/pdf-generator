@@ -67,28 +67,6 @@ export const mahamrityunjayaMantra: DevotionalDocument = {
       mr: 'शांत लयीसाठी ११x, २१x किंवा १०८x जप मोड वापरा; "पुष्टिवर्धनम्" नंतर थोडा विराम घेऊन स्पष्ट उच्चार करा.',
     },
     traditionalSequenceNextSlug: 'gayatri-mantra-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'aartipdf',
-        slug: 'lavthavti-vikrala-shiv-aarti-pdf',
-        label: 'Pair with Lavthavti Vikrala (Marathi Shiv Aarti)',
-        labelByLocale: {
-          hi: 'लवथवती विक्राळा शिव आरती (AartiPDF) जोड़ें',
-          mr: 'लवथवती विक्राळा (मराठी शिव आरती) जोडा',
-        },
-        url: 'https://aartipdf.in/',
-      },
-      {
-        domain: 'aartipdf',
-        slug: 'shiv-ji-ki-aarti-pdf',
-        label: 'Pair with Shiv Ji Ki Aarti (Om Jai Shiv Omkara)',
-        labelByLocale: {
-          hi: 'शिव जी की आरती (ॐ जय शिव ओंकारा) जोड़ें',
-          mr: 'शिव जी की आरती (ॐ जय शिव ओंकारा) जोडा',
-        },
-        url: 'https://aartipdf.in/',
-      },
-    ],
     scienceAndMindfulnessNote:
       'Long vowel endings ("yajamahe", "pushtivardhanam", "ma-amritat") promote slow nasal breathing and calm nervous system arousal.',
     scienceAndMindfulnessNoteByLocale: {

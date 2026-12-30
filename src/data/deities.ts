@@ -120,7 +120,7 @@ export const DEITIES: DeityMeta[] = [
       en: 'Lord Hanuman',
     },
     summary:
-      'Sankat Mochan Hanuman Ashtak formatted with 1x/7x/11x recitation tracking and direct Tuesday pairings with Hanuman Chalisa & Hanuman Aarti on AartiPDF.in.',
+      'Sankat Mochan Hanuman Ashtak formatted with 1x/7x/11x recitation tracking and printable Devanagari vector PDFs for Tuesday & Saturday worship.',
     summaryByLocale: {
       hi: 'गोस्वामी तुलसीदास रचित संकटमोचन हनुमानाष्टक १x / ७x / ११x जप ट्रैकर व प्रिंट PDF सहित।',
       mr: 'गोस्वामी तुलसीदास रचित संकटमोचन हनुमानाष्टक १x / ७x / ११x पठण मोजणी व मराठी PDF सह.',

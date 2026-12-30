@@ -8,16 +8,4 @@ export const SITE_CONFIG = {
   authorName: 'Atharva Mahamuni',
   authorHandle: '@athmatwt',
   gtmTagId: 'GTM-W9P2L53Q',
-  siblings: {
-    aartipdf: {
-      name: 'AartiPDF.in',
-      url: 'https://aartipdf.in/',
-      tagline: 'Daily Aartis, Chalisas & Puja Sequence PDFs',
-    },
-    bhajanpdf: {
-      name: 'BhajanPDF.in',
-      url: 'https://bhajanpdf.in/',
-      tagline: 'Sant Vani Abhangs, Bhajans & Satsang Songbooks',
-    },
-  },
 } as const;

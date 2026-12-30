@@ -168,38 +168,6 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
       mr: '११ किंवा २१ आवर्तने करताना शेवटच्या फेरीआधी दशम मंत्र ("...श्रीवरदमूर्तये नमः") पर्यंतच पठण करावे आणि फलश्रुती केवळ शेवटच्या आवर्तनात म्हणावी.',
     },
     traditionalSequenceNextSlug: 'sankatnashan-ganesh-stotra-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'aartipdf',
-        slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
-        label: 'Pair with Sukhkarta Dukhharta (Marathi Ganpati Aarti)',
-        labelByLocale: {
-          hi: 'सुखकर्ता दुखहर्ता (गणपति आरती) जोड़ें',
-          mr: 'सुखकर्ता दुखहर्ता (गणपती आरती) जोडा',
-        },
-        url: 'https://aartipdf.in/',
-      },
-      {
-        domain: 'aartipdf',
-        slug: 'ganesh-ji-ki-aarti-pdf',
-        label: 'Pair with Ganesh Ji Ki Aarti (Jai Ganesh Deva)',
-        labelByLocale: {
-          hi: 'जय गणेश देवा आरती (AartiPDF) जोड़ें',
-          mr: 'गणेश जी की आरती (जय गणेश देवा) जोडा',
-        },
-        url: 'https://aartipdf.in/',
-      },
-      {
-        domain: 'bhajanpdf',
-        slug: 'haripath-abhang-pdf',
-        label: 'Continue with Haripath on BhajanPDF',
-        labelByLocale: {
-          hi: 'BhajanPDF पर हरिपाठ पढ़ें',
-          mr: 'BhajanPDF वर हरिपाठ वाचा',
-        },
-        url: 'https://bhajanpdf.in/',
-      },
-    ],
     scienceAndMindfulnessNote:
       'Rhythmic Sanskrit recitation regulates exhalation length and vagal tone, while keeping count across 11 or 21 structured loops builds sustained attentional focus without mental fragmentation.',
     scienceAndMindfulnessNoteByLocale: {

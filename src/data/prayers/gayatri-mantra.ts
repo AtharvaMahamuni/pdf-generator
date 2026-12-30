@@ -67,28 +67,6 @@ export const gayatriMantra: DevotionalDocument = {
       mr: '१०८x जप मोडसाठी उपयुक्त: प्रत्येक जपागणिक "+1" दाबा किंवा प्रिंट केलेला १०८-माळा तक्ता सोबत ठेवा.',
     },
     traditionalSequenceNextSlug: 'mahamrityunjaya-mantra-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'aartipdf',
-        slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
-        label: 'Pair with Morning Ganpati Aarti',
-        labelByLocale: {
-          hi: 'प्रातः गणपति आरती (AartiPDF) जोड़ें',
-          mr: 'सकाळची गणपती आरती (AartiPDF) जोडा',
-        },
-        url: 'https://aartipdf.in/',
-      },
-      {
-        domain: 'bhajanpdf',
-        slug: 'haripath-abhang-pdf',
-        label: 'Read Sant Haripath',
-        labelByLocale: {
-          hi: 'संत हरिपाठ पढ़ें (BhajanPDF)',
-          mr: 'संत हरिपाठ वाचा (BhajanPDF)',
-        },
-        url: 'https://bhajanpdf.in/',
-      },
-    ],
     scienceAndMindfulnessNote:
       'Composed in the 24-syllable Gayatri Chhanda (three 8-syllable padas), the meter naturally paces diaphragmatic breathing and anchors attention.',
     scienceAndMindfulnessNoteByLocale: {

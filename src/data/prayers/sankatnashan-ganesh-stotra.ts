@@ -81,28 +81,6 @@ export const sankatnashanGaneshStotra: DevotionalDocument = {
       mr: '११ किंवा २१ आवर्तने करताना सुरुवातीच्या फेऱ्यांत १ ते ४ श्लोक म्हणावेत आणि शेवटच्या फेरीत ५ ते ८ श्लोक (फलश्रुती) म्हणावेत.',
     },
     traditionalSequenceNextSlug: 'ganpati-atharvashirsha-pdf',
-    pujaKitPairings: [
-      {
-        domain: 'aartipdf',
-        slug: 'sukhkarta-dukhharta-ganpati-aarti-pdf',
-        label: 'Follow with Sukhkarta Dukhharta Ganpati Aarti',
-        labelByLocale: {
-          hi: 'सुखकर्ता दुखहर्ता गणपति आरती जोड़ें',
-          mr: 'सुखकर्ता दुखहर्ता गणपती आरती जोडा',
-        },
-        url: 'https://aartipdf.in/',
-      },
-      {
-        domain: 'aartipdf',
-        slug: 'mantra-pushpanjali-pdf',
-        label: 'Close with Mantra Pushpanjali',
-        labelByLocale: {
-          hi: 'मंत्रपुष्पांजलि (AartiPDF) जोड़ें',
-          mr: 'मंत्रपुष्पांजली (AartiPDF) जोडा',
-        },
-        url: 'https://aartipdf.in/',
-      },
-    ],
     scienceAndMindfulnessNote:
       'Recalling 12 clear attributes of Lord Ganesha acts as a brief focus reset before study, travel, or daily work.',
     scienceAndMindfulnessNoteByLocale: {

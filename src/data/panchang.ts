@@ -99,6 +99,6 @@ export function resolveTodayPanchang(date = new Date(), locale: SiteLocale = 'en
     heading: `${dayLabel} · ${focusLabel}`,
     subtitle: `${vaar.title}: read across 4 scripts or bundle into an A4 PDF.`,
     slugs: vaar.slugs,
-    festivalUrl: vaar.festivalSlug ? `/festival/${vaar.festivalSlug}` : '/booklet-builder',
+    builderUrl: `/booklet-builder/?kit=${vaar.slugs.join(',')}`,
   };
 }
