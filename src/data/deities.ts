@@ -112,38 +112,6 @@ export const DEITIES: DeityMeta[] = [
       },
     ],
   },
-  {
-    slug: 'hanuman',
-    name: {
-      hi: 'श्री हनुमान जी',
-      mr: 'श्री हनुमान / मारुती',
-      en: 'Lord Hanuman',
-    },
-    summary:
-      'Sankat Mochan Hanuman Ashtak formatted with 1x/7x/11x recitation tracking and printable Devanagari vector PDFs for Tuesday & Saturday worship.',
-    summaryByLocale: {
-      hi: 'गोस्वामी तुलसीदास रचित संकटमोचन हनुमानाष्टक १x / ७x / ११x जप ट्रैकर व प्रिंट PDF सहित।',
-      mr: 'गोस्वामी तुलसीदास रचित संकटमोचन हनुमानाष्टक १x / ७x / ११x पठण मोजणी व मराठी PDF सह.',
-    },
-    recommendedDay: 'Tuesday & Saturday',
-    recommendedDayByLocale: {
-      hi: 'मंगलवार एवं शनिवार',
-      mr: 'मंगळवार आणि शनिवार',
-    },
-    guideNote:
-      'Tuesdays, Saturdays, and Hanuman Jayanti pair Goswami Tulsidas’s 8-verse Sankat Mochan Hanuman Ashtak with Hanuman Chalisa and Aarti Kije Hanuman Lala Ki.',
-    guideNoteByLocale: {
-      hi: 'मंगलवार, शनिवार और हनुमान जयंती पर हनुमान चालीसा के बाद ८ पदों का संकटमोचन हनुमानाष्टक व हनुमान आरती पढ़ी जाती है।',
-      mr: 'मंगळवार, शनिवार आणि हनुमान जयंतीला हनुमान चालीसानंतर संकटमोचन हनुमानाष्टक आणि मारुतीची आरती म्हटली जाते.',
-    },
-    qa: [
-      {
-        question: 'What is the traditional order for Sankat Mochan Hanuman Ashtak and Hanuman Chalisa?',
-        answer:
-          'Devotees recite Hanuman Chalisa first, follow with the 8 verses of Sankat Mochan Hanuman Ashtak, and close with Aarti Kije Hanuman Lala Ki.',
-      },
-    ],
-  },
 ];
 
 export function getDeityBySlug(slug: string): DeityMeta | undefined {

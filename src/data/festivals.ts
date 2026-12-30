@@ -104,12 +104,12 @@ export const FESTIVALS: FestivalMeta[] = [
       hi: 'दीपावली व शुक्रवार लक्ष्मी पूजन में पहले गणपति अथर्वशीर्ष, फिर श्री सूक्तम की १६ ऋचाएँ और महालक्ष्मी अष्टकम् का संपूर्ण पाठ क्रम।',
       mr: 'दिवाळी लक्ष्मीपूजन व शुक्रवारी प्रथम गणपती अथर्वशीर्ष, नंतर श्री सूक्ताच्या १६ ऋचा व महालक्ष्मी अष्टकम पठण क्रम आणि PDF.',
     },
-    recommendedSlugs: ['ganpati-atharvashirsha-pdf', 'sri-suktam-pdf', 'mahalakshmi-ashtakam-pdf'],
+    recommendedSlugs: ['ganpati-atharvashirsha-pdf', 'sri-suktam-pdf'],
     guideNote:
-      'Diwali Lakshmi Pujan traditionally begins by invoking Lord Ganesha (Ganpati Atharvashirsha) for clear beginnings before reciting Rigvedic Sri Suktam and Mahalakshmi Ashtakam with a lit ghee diya.',
+      'Diwali Lakshmi Pujan traditionally begins by invoking Lord Ganesha (Ganpati Atharvashirsha) for clear beginnings before reciting Rigvedic Sri Suktam with a lit ghee diya.',
     guideNoteByLocale: {
-      hi: 'दीपावली लक्ष्मी पूजन में सर्वप्रथम विघ्नहर्ता श्री गणेश (गणपति अथर्वशीर्ष) का स्मरण कर घी के दीपक के समक्ष ऋग्वैदिक श्री सूक्तम और महालक्ष्मी अष्टकम् का पाठ किया जाता है।',
-      mr: 'दिवाळी लक्ष्मीपूजनाची सुरुवात गणपती अथर्वशीर्षाने करून त्यानंतर तुपाचा दिवा लावून श्री सूक्त व महालक्ष्मी अष्टकम् म्हटले जाते.',
+      hi: 'दीपावली लक्ष्मी पूजन में सर्वप्रथम विघ्नहर्ता श्री गणेश (गणपति अथर्वशीर्ष) का स्मरण कर घी के दीपक के समक्ष ऋग्वैदिक श्री सूक्तम का पाठ किया जाता है।',
+      mr: 'दिवाळी लक्ष्मीपूजनाची सुरुवात गणपती अथर्वशीर्षाने करून त्यानंतर तुपाचा दिवा लावून श्री सूक्त म्हटले जाते.',
     },
     quickTable: {
       caption: 'Diwali & Friday Lakshmi Puja Recitation Table',
@@ -117,7 +117,6 @@ export const FESTIVALS: FestivalMeta[] = [
       rows: [
         ['1', 'Ganpati Atharvashirsha', '1 or 11 Avartans at the start of puja'],
         ['2', 'Sri Suktam (16 Verses)', '1 or 11 cycles before Goddess Mahalakshmi diya'],
-        ['3', 'Mahalakshmi Ashtakam', '11 verses concluding with Laxmi Ji Ki Aarti on AartiPDF.in'],
       ],
     },
     quickTableByLocale: {
@@ -127,7 +126,6 @@ export const FESTIVALS: FestivalMeta[] = [
         rows: [
           ['१', 'गणपति अथर्वशीर्ष', 'पूजा के प्रारंभ में १ या ११ आवर्तन'],
           ['२', 'श्री सूक्तम (१६ ऋचाएँ)', 'माँ लक्ष्मी के दीपक के समक्ष १ या ११ पाठ'],
-          ['३', 'महालक्ष्मी अष्टकम्', '११ श्लोक, पश्चात लक्ष्मी आरती (AartiPDF.in)'],
         ],
       },
       mr: {
@@ -136,7 +134,6 @@ export const FESTIVALS: FestivalMeta[] = [
         rows: [
           ['१', 'गणपती अथर्वशीर्ष', 'पूजेच्या सुरुवातीस १ किंवा ११ आवर्तने'],
           ['२', 'श्री सूक्त (१६ ऋचा)', 'महालक्ष्मीच्या दिव्यासमोर १ किंवा ११ आवर्तने'],
-          ['३', 'महालक्ष्मी अष्टकम्', '११ श्लोक आणि शेवटी लक्ष्मी आरती (AartiPDF.in)'],
         ],
       },
     },
@@ -144,35 +141,7 @@ export const FESTIVALS: FestivalMeta[] = [
       {
         question: 'Why is Ganpati Atharvashirsha recited before Sri Suktam on Diwali?',
         answer:
-          'Hindu ritual tradition invokes Lord Ganesha (Prathama Pujya) first at any puja before offering Sri Suktam and Mahalakshmi Ashtakam to Maa Mahalakshmi.',
-      },
-    ],
-  },
-  {
-    slug: 'hanuman-jayanti',
-    name: {
-      hi: 'हनुमान जयंती / मंगलवार',
-      mr: 'हनुमान जयंती / मंगळवार',
-      en: 'Hanuman Jayanti & Tuesdays',
-    },
-    summary:
-      'Recite Sankatnashan Ganesh Stotra followed by Goswami Tulsidas’s Sankat Mochan Hanuman Ashtak, then pair with Hanuman Chalisa on AartiPDF.in.',
-    summaryByLocale: {
-      hi: 'मंगलवार, शनिवार व हनुमान जयंती पर संकटनाशन गणेश स्तोत्र के पश्चात तुलसीदास रचित संकटमोचन हनुमानाष्टक का पाठ व PDF।',
-      mr: 'मंगळवार, शनिवार व हनुमान जयंतीनिमित्त संकटनाशन गणेश स्तोत्रानंतर संकटमोचन हनुमानाष्टक पठण क्रम व PDF.',
-    },
-    recommendedSlugs: ['sankatnashan-ganesh-stotra-pdf', 'sankat-mochan-hanuman-ashtak-pdf'],
-    guideNote:
-      'On Tuesdays, Saturdays, and Hanuman Jayanti, combine Sankatnashan Ganesh Stotra with Sankat Mochan Hanuman Ashtak before singing Hanuman Ji Ki Aarti.',
-    guideNoteByLocale: {
-      hi: 'मंगलवार, शनिवार और हनुमान जयंती पर संकटनाशन गणेश स्तोत्र व संकटमोचन हनुमानाष्टक का पाठ कर हनुमान जी की आरती करना शुभ होता है।',
-      mr: 'मंगळवार, शनिवार व हनुमान जयंतीला संकटनाशन गणेश स्तोत्र आणि संकटमोचन हनुमानाष्टक पठणानंतर मारुतीची आरती करावी.',
-    },
-    qa: [
-      {
-        question: 'Can I combine Sankat Mochan Hanuman Ashtak with Hanuman Chalisa?',
-        answer:
-          'Yes. Read Sankat Mochan Hanuman Ashtak here and pair with Hanuman Chalisa & Hanuman Ji Ki Aarti via our cross-site Booklet Builder.',
+          'Hindu ritual tradition invokes Lord Ganesha (Prathama Pujya) first at any puja before offering Sri Suktam to Maa Mahalakshmi.',
       },
     ],
   },
