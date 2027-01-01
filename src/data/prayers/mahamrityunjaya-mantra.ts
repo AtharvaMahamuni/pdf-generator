@@ -11,22 +11,22 @@ export const mahamrityunjayaMantra: DevotionalDocument = {
   festivalSlugs: ['mahashivratri'],
   dayOfWeek: ['monday', 'saturday'],
   titles: {
-    hi: 'महामृत्युंजय मंत्र',
-    mr: 'महामृत्युंजय मंत्र',
+    hi: 'महामृत्युंजय मंत्र (अर्थ व १०८ जप)',
+    mr: 'महामृत्युंजय मंत्र (अर्थ व १०८ जप)',
     hinglish: 'Mahamrityunjay Mantra (Om Tryambakam)',
-    en: 'Mahamrityunjay Mantra PDF (Rigveda 7.59.12)',
+    en: 'Mahamrityunjay Mantra (Meaning, Jaap & PDF)',
   },
   seoTitles: {
-    en: 'Mahamrityunjay Mantra 108 Times PDF & Meaning | MantraPDF',
-    hi: 'महामृत्युंजय मंत्र PDF: अर्थ व १०८ जप | MantraPDF',
+    en: 'Mahamrityunjay Mantra: Meaning, Jaap & PDF | MantraPDF',
+    hi: 'महामृत्युंजय मंत्र हिंदी अर्थ, जप व PDF | MantraPDF',
     mr: 'महामृत्युंजय मंत्र मराठी PDF: अर्थ व १०८ जप | MantraPDF',
-    hinglish: 'Mahamrityunjay Mantra 108 Times PDF | MantraPDF',
+    hinglish: 'Mahamrityunjay Mantra: Meaning, Jaap & PDF | MantraPDF',
   },
   seoDescriptions: {
-    en: 'Free Mahamrityunjay (Mahamrityunjaya) Mantra PDF: Om Tryambakam Yajamahe lyrics, meaning, chanting notes, and printable 108-times Japa tracker sheet.',
-    hi: 'महामृत्युंजय मंत्र (ॐ त्र्यम्बकं यजामहे) हिंदी अर्थ, जप नियम, लाभ और १०८ जप काउंटर सहित वेक्टर PDF डाउनलोड करें।',
-    mr: 'महामृत्युंजय मंत्र मराठी अर्थ, शुद्ध देवनागरी पाठ व १०८ जप तक्त्यासह डाउनलोड करा.',
-    hinglish: 'Mahamrityunjay Mantra (Om Tryambakam Yajamahe) lyrics, benefits aur 108x Japa PDF free download karein.',
+    en: 'Read full Mahamrityunjay Mantra lyrics in English & Hindi with meaning, traditional benefits, jaap guide, and free 108-times A4 PDF tracker download.',
+    hi: 'महामृत्युंजय मंत्र (ॐ त्र्यम्बकं यजामहे) हिंदी अर्थ, जप नियम, आध्यात्मिक लाभ और १०८ जप काउंटर सहित निःशुल्क A4 PDF डाउनलोड करें।',
+    mr: 'महामृत्युंजय मंत्र मराठी अर्थ, शुद्ध देवनागरी पाठ व १०८ जप तक्त्यासह मोफत A4 PDF डाउनलोड करा.',
+    hinglish: 'Mahamrityunjay Mantra lyrics in Hindi, meaning, jaap aur 108x PDF free download karein.',
   },
   supportsAvartanCounter: true,
   defaultAvartanTargets: [1, 11, 21, 108],
@@ -81,37 +81,37 @@ export const mahamrityunjayaMantra: DevotionalDocument = {
   },
   qa: [
     {
-      question: 'What does Mahamrityunjaya Mantra mean and which Veda is it from?',
+      question: 'What is Mahamrityunjay Mantra meaning and Mahamrityunjay Mantra full lyrics in English?',
       answer:
-        'From Rigveda Mandala 7, Sukta 59, Verse 12 (seer Maharshi Vashishtha), it worships Three-Eyed Shiva (Tryambaka) who nourishes strength and well-being. The ending "ma-amritat" asks not to separate us from spiritual immortality, just as a ripened fruit frees itself cleanly from the vine.',
+        'From Rigveda Mandala 7, Sukta 59, Verse 12 (seer Maharshi Vashishtha), the full mantra worships Three-Eyed Shiva (Tryambaka) who nourishes strength and well-being. The closing prayer asks to be freed from fear and attachment as effortlessly as a ripened fruit leaves its vine. Switch tabs above to read Mahamrityunjay Mantra in English, Hinglish, Hindi, or Marathi.',
     },
     {
-      question: 'Are there any side effects of chanting Mahamrityunjaya Mantra?',
+      question: 'What are traditional Mahamrityunjay Mantra benefits — and are there side effects?',
       answer:
-        'No. Chanting Mahamrityunjaya Mantra with clean pronunciation and sincere devotion has no negative side effects; Indian households chant it daily for strength, comfort during illness, and mental steadiness. Practice slowly with the Hinglish syllable guide so words like "Sugandhim Pushtivardhanam" stay clear.',
+        'Devotees practice Mahamrityunjay Mantra jaap for inner calm, emotional courage, steadier focus during difficult times, and slow restorative breathing (as a spiritual prayer, not a medical cure). Chanted cleanly and sincerely, it has no negative side effects.',
     },
     {
-      question: 'Can Mahamrityunjaya Mantra be chanted daily or at night?',
+      question: 'Can Mahamrityunjay Mantra be chanted daily or at night?',
       answer:
         'Yes. You can recite it every morning after bathing, on Mondays, Pradosh evenings, Mahashivratri, or quietly at night when seeking reassurance and rest. Evening or nighttime chanting is best kept gentle or whispered silently.',
     },
     {
-      question: 'How many times should Mahamrityunjaya Mantra be chanted?',
+      question: 'How to do Mahamrityunjay Mantra jaap and print a 108 times PDF?',
       answer:
-        'Common daily counts are 3, 11, or 21 times before starting the day, or one full 108-bead Rudraksha mala cycle (108x Japa) for dedicated prayers. Print a clean 108-japa sheet below if you prefer a paper tally.',
+        'Common daily counts are 3, 11, or 21 times before starting the day, or one full 108-bead Rudraksha mala cycle. Download the free Mahamrityunjay Mantra PDF (108-times tally grid) below for crisp offline printing.',
     },
   ],
   qaByLocale: {
     hi: [
       {
-        question: 'महामृत्युंजय मंत्र का अर्थ क्या है और यह किस वेद में है?',
+        question: 'महामृत्युंजय मंत्र का हिंदी अर्थ (Mahamrityunjay Mantra meaning in Hindi) क्या है?',
         answer:
           'ऋग्वेद (७.५९.१२) के इस मंत्र के ऋषि वसिष्ठ हैं। इसमें त्र्यम्बक शिव से प्रार्थना है कि जैसे पका हुआ फल बिना कष्ट के बेल से अलग हो जाता है, वैसे ही हमें भय व मृत्यु-बंधन से मुक्त करें।',
       },
       {
-        question: 'क्या महामृत्युंजय मंत्र के कोई साइड इफेक्ट या नुकसान होते हैं?',
+        question: 'Mahamrityunjay Mantra in Hindi जप और बोल (lyrics in Hindi) के क्या लाभ हैं?',
         answer:
-          'नहीं। शांत मन और शुद्ध उच्चारण के साथ किया गया जप पूर्णतः सुरक्षित और कल्याणकारी है। "सुगन्धिं पुष्टिवर्धनम्" व "माऽमृतात्" का उच्चारण स्पष्ट रखने के लिए हिंग्लिश गाइड की सहायता लें।',
+          'शांत मन और शुद्ध उच्चारण के साथ किया गया जप मानसिक शांति, धैर्य और सकारात्मकता प्रदान करता है और इसका कोई नुकसान नहीं होता। "सुगन्धिं पुष्टिवर्धनम्" व "माऽमृतात्" स्पष्ट रखने हेतु ऊपर हिंग्लिश टैब देखें।',
       },
       {
         question: 'क्या महामृत्युंजय मंत्र रोजाना या रात में जप सकते हैं?',

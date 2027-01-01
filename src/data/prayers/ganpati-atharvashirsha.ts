@@ -11,22 +11,22 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
   festivalSlugs: ['sankashti-chaturthi', 'diwali-lakshmi-puja'],
   dayOfWeek: ['tuesday', 'wednesday'],
   titles: {
-    hi: 'श्री गणेश / गणपति अथर्वशीर्ष',
-    mr: 'श्री गणपती अथर्वशीर्ष (फलश्रुतीसह)',
-    hinglish: 'Shri Ganesh / Ganpati Atharvashirsha',
-    en: 'Ganesh Atharvashirsha PDF (Ganpati)',
+    hi: 'श्री गणेश / गणपति अथर्वशीर्ष पाठ',
+    mr: 'श्री गणपती अथर्वशीर्ष (संपूर्ण फलश्रुतीसह)',
+    hinglish: 'Shri Ganpati Atharvashirsha',
+    en: 'Ganpati Atharvashirsha (Ganesh PDF)',
   },
   seoTitles: {
-    en: 'Ganpati Atharvashirsha PDF & 21x Avartan | MantraPDF',
-    hi: 'गणेश अथर्वशीर्ष हिंदी PDF: अर्थ व २१ आवर्तन | MantraPDF',
-    mr: 'गणपती अथर्वशीर्ष मराठी PDF: फलश्रुती व आवर्तन | MantraPDF',
-    hinglish: 'Ganesh & Ganpati Atharvashirsha PDF | MantraPDF',
+    en: 'Ganpati Atharvashirsha: Lyrics, Path & PDF | MantraPDF',
+    hi: 'गणेश अथर्वशीर्ष पाठ हिंदी PDF व २१ आवर्तन | MantraPDF',
+    mr: 'गणपती अथर्वशीर्ष मराठी PDF: पाठ व फलश्रुती | MantraPDF',
+    hinglish: 'Ganpati Atharvashirsha: Lyrics, Path & PDF | MantraPDF',
   },
   seoDescriptions: {
-    en: 'Read Ganesh / Ganpati Atharvashirsha PDF in Sanskrit, Hindi, Marathi & Hinglish with Phalashruti meaning and an interactive 11x / 21x Avartan counter.',
-    hi: 'संपूर्ण गणेश व गणपति अथर्वशीर्ष इन हिंदी PDF: शुद्ध संस्कृत पाठ, सरल हिंदी अर्थ, फलश्रुति नियम और ११/२१ आवर्तन काउंटर सहित डाउनलोड करें।',
-    mr: 'संपूर्ण गणपती अथर्वशीर्ष मराठी PDF डाउनलोड करा: शुद्ध बाळबोध पाठ, फलश्रुती अर्थ व ११/२१ आवर्तन काउंटरसह मोफत A4 प्रत उपलब्ध.',
-    hinglish: 'Ganesh & Ganpati Atharvashirsha PDF free download karein Hinglish, Hindi aur Marathi mein 11x/21x Avartan counter aur arth ke saath.',
+    en: 'Read Ganpati Atharvashirsha lyrics & path with Ganesh Atharvashirsha PDF in Sanskrit, Hindi, Marathi & English — 1-page A4 print & 21x counter.',
+    hi: 'संपूर्ण गणेश व गणपति अथर्वशीर्ष इन हिंदी PDF: शुद्ध संस्कृत पाठ, सरल हिंदी अर्थ, फलश्रुति नियम और ११/२१ आवर्तन या १-पेज A4 प्रिंट डाउनलोड करें।',
+    mr: 'संपूर्ण गणपती अथर्वशीर्ष मराठी PDF मोफत डाउनलोड करा: शुद्ध बाळबोध पाठ, फलश्रुती अर्थ, ११/२१ आवर्तन काउंटर व १-पान A4 प्रिंट पर्यायासह.',
+    hinglish: 'Ganpati / Ganesh Atharvashirsha path, lyrics aur 1-page A4 PDF Hindi, Marathi & English mein 11x/21x Avartan counter ke saath.',
   },
   supportsAvartanCounter: true,
   defaultAvartanTargets: [1, 11, 21, 108],
@@ -182,32 +182,32 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
   },
   qa: [
     {
-      question: 'What is Ganpati Atharvashirsha and who wrote it?',
+      question: 'What is Ganpati Atharvashirsha and who wrote Ganpati Atharvashirsha?',
       answer:
-        'Sri Ganapati Atharvashirsha (also called Ganapati Upanishad) is a short Atharvavedic Upanishad attributed to Rishi Ganaka as its seer in the Atharvana tradition. It unites philosophy, the Om Gam Ganapataye Namah Bija mantra, Ganesh Gayatri, and a closing Phalashruti in clear Sanskrit prose and verse.',
+        'Sri Ganapati Atharvashirsha (also searched as Ganesh Atharvashirsha) is a short Atharvavedic Upanishad attributed to Rishi Ganaka as its seer in the Atharvana tradition. It unites Upanishadic philosophy, the Om Gam Ganapataye Namah Bija mantra, Ganesh Gayatri, and a closing Phalashruti in clear Sanskrit prose and verse.',
     },
     {
-      question: 'How to read Ganpati Atharvashirsha for 11 or 21 Avartans?',
+      question: 'How to read Ganpati Atharvashirsha path for 11 or 21 Avartans?',
       answer:
-        'In traditional 11x or 21x Ganpati Atharvashirsha Avartans, recite the Shanti Mantra and Verses 1 to 10 on rounds 1 through 20, ending at Shri Varadamurtaye Namah. Include the Phalashruti (Etad-atharvashirsham yo-adhite...) only once on the final round.',
+        'In traditional 11x or 21x Ganpati Atharvashirsha path, recite the Shanti Mantra and Verses 1 to 10 on rounds 1 through 20, ending at Shri Varadamurtaye Namah. Include the Phalashruti (Etad-atharvashirsham yo-adhite...) only once on the final round.',
     },
     {
-      question: 'When and how many times should Ganpati Atharvashirsha be chanted?',
+      question: 'Ganpati Atharvashirsha when to read and how many times?',
       answer:
-        'Devotees commonly read it once during daily morning puja, or 11 or 21 times on Tuesdays, Wednesdays, monthly Sankashti Chaturthi (before moonrise), and throughout Ganeshotsav.',
+        'Devotees read Ganpati Atharvashirsha lyrics once during daily morning puja, or 11 or 21 times on Tuesdays, Wednesdays, monthly Sankashti Chaturthi (before moonrise), and throughout Ganeshotsav.',
     },
     {
-      question: 'Can I download Ganpati Atharvashirsha PDF in Marathi and Hindi with an Avartan tracker?',
+      question: 'Can I download Ganesh Atharvashirsha PDF in English, Sanskrit, Hindi, or Marathi in one page?',
       answer:
-        'Yes. Switch tabs above between Marathi Balbodh, Hindi, Hinglish, and English, or open the PDF Customizer to generate a print-ready A4 PDF with an optional 21-Avartan tick-box grid.',
+        'Yes. Open More PDF Options below and choose "1-Page Compact (2 Columns)" to generate a true Ganpati Atharvashirsha PDF in one page (A4) in Sanskrit/Hindi, Marathi, Hinglish, or English — ideal for Ganesh Atharvashirsha PDF download without flipping sheets.',
     },
   ],
   qaByLocale: {
     hi: [
       {
-        question: 'गणपति अथर्वशीर्ष किसने लिखा और यह किस वेद का भाग है?',
+        question: 'गणेश व गणपति अथर्वशीर्ष किसने लिखा और यह किस वेद का भाग है?',
         answer:
-          'श्री गणपति अथर्वशीर्ष अथर्ववेद परंपरा का उपनिषद (गणपति उपनिषद) है, जिसके मंत्रद्रष्टा गणक ऋषि हैं।',
+          'श्री गणपति (गणेश) अथर्वशीर्ष अथर्ववेद परंपरा का उपनिषद है, जिसके मंत्रद्रष्टा गणक ऋषि हैं।',
       },
       {
         question: '११ या २१ आवर्तन पाठ में फलश्रुति कब पढ़नी चाहिए?',
@@ -215,9 +215,9 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
           'पहले से २०वें आवर्तन तक दशम मंत्र ("...श्रीवरदमूर्तये नमः") तक ही पाठ करें, और फलश्रुति केवल अंतिम (११वें या २१वें) आवर्तन के अंत में एक बार पढ़ें।',
       },
       {
-        question: 'संकष्टी चतुर्थी पर गणपति अथर्वशीर्ष पाठ का सही समय क्या है?',
+        question: 'Ganpati Atharvashirsha in Hindi पाठ व Ganesh Atharvashirsha PDF in Hindi कैसे डाउनलोड करें?',
         answer:
-          'मंगलवार, बुधवार, संकष्टी चतुर्थी (चंद्रोदय से पहले) और गणेशोत्सव के दिनों में प्रातः या संध्या पाठ उत्तम माना जाता है।',
+          'मंगलवार, बुधवार व संकष्टी चतुर्थी (चंद्रोदय से पूर्व) के लिए ऊपर हिंदी टैब में संपूर्ण गणपति अथर्वशीर्ष पाठ व अर्थ (Ganpati Atharvashirsha path in Hindi / lyrics in Hindi) उपलब्ध है। नीचे "अधिक PDF विकल्प" में "1-Page Compact (2 Columns)" चुनकर १-पेज A4 या ११/२१ आवर्तन चार्ट सहित निःशुल्क PDF डाउनलोड करें।',
       },
     ],
     mr: [
@@ -227,9 +227,14 @@ export const ganpatiAtharvashirsha: DevotionalDocument = {
           'श्री गणपती अथर्वशीर्ष हे अथर्ववेद परंपरेतील उपनिषद असून त्याचे ऋषी गणक आहेत.',
       },
       {
-        question: '२१ आवर्तनांच्या पठणात फलश्रुती केव्हा म्हणावी?',
+        question: '२१ आवर्तनांच्या पठणात फलश्रुती केव्हा म्हणावी? (Full Ganpati Atharvashirsha Marathi)',
         answer:
           '१ ते २० आवर्तनांत "श्रीवरदमूर्तये नमः" पर्यंतच पठण करावे आणि २१व्या शेवटच्या आवर्तनात फलश्रुती म्हणावी.',
+      },
+      {
+        question: 'Ganpati Atharvashirsha PDF Marathi free download १ पानात कसे काढायचे?',
+        answer:
+          'खालील "अधिक PDF पर्याय" उघडून "1-Page Compact (2 Columns)" निवडा आणि संपूर्ण गणपती अथर्वशीर्ष मराठी PDF (Ganpati Atharvashirsha Marathi / pdf marathi) एकाच सुबक A4 पानावर मोफत डाउनलोड करा.',
       },
     ],
     hinglish: [

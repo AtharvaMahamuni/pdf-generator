@@ -2,7 +2,7 @@ import type { DevotionalDocument, LanguageCode } from '../types/devotional';
 import { getWatermarkSvg, resolveWatermarkTheme } from './sacred-graphics';
 import { compileWithProgress, renderSvgWithProgress, type TypstLoadProgress } from './typst-assets-cache';
 
-export type PdfLayoutMode = 'single' | 'dual-stacked' | 'dual-columns';
+export type PdfLayoutMode = 'single' | 'dual-stacked' | 'dual-columns' | 'compact-1page';
 export type PdfPaperTheme = 'temple-manuscript' | 'minimal-print' | 'large-print';
 
 export interface PdfRenderDoc {
@@ -128,7 +128,7 @@ export function serializePdfOptionsCacheKey(opts: PdfBuildOptions): string {
   return JSON.stringify({
     slugs: opts.docs.map((d) => d.slug),
     primaryLang: opts.primaryLang,
-    secondaryLang: opts.layout === 'single' ? 'none' : (opts.secondaryLang || 'en'),
+    secondaryLang: opts.layout === 'single' || opts.layout === 'compact-1page' ? 'none' : (opts.secondaryLang || 'en'),
     layout: opts.layout,
     theme: opts.theme,
     customHeader: opts.customHeader?.trim() || '',
@@ -149,20 +149,23 @@ export function resolveWatermarkSvgForOptions(opts: PdfBuildOptions): string | u
 }
 
 export function buildTypstSource(opts: PdfBuildOptions): string {
-  const isLarge = opts.theme === 'large-print' || (opts.fontSizePt ?? 11) >= 13.5;
+  const isCompact1Page = opts.layout === 'compact-1page';
+  const isLarge = !isCompact1Page && (opts.theme === 'large-print' || (opts.fontSizePt ?? 11) >= 13.5);
   const isMinimal = opts.theme === 'minimal-print';
   const useSans = isMinimal;
-  const pt = opts.fontSizePt ?? (opts.theme === 'large-print' ? 14 : 11);
+  const pt = isCompact1Page
+    ? Math.min(opts.fontSizePt ?? 7.8, 8.0)
+    : (opts.fontSizePt ?? (opts.theme === 'large-print' ? 14 : 11));
   const baseSize = `${pt}pt`;
-  const xMargin = pt <= 10 ? '13mm' : pt >= 13.5 ? '16mm' : '15mm';
-  const topMargin = pt <= 10 ? '13mm' : pt >= 13.5 ? '16mm' : '15mm';
-  const bottomMargin = '18mm';
-  const leading = pt <= 10 ? '0.68em' : pt >= 13.5 ? '0.78em' : '0.72em';
-  const segBottomInset = pt <= 10 ? '4pt' : pt >= 13.5 ? '7pt' : '5pt';
+  const xMargin = isCompact1Page ? '8.5mm' : pt <= 10 ? '13mm' : pt >= 13.5 ? '16mm' : '15mm';
+  const topMargin = isCompact1Page ? '8.5mm' : pt <= 10 ? '13mm' : pt >= 13.5 ? '16mm' : '15mm';
+  const bottomMargin = isCompact1Page ? '11.5mm' : '18mm';
+  const leading = isCompact1Page ? '0.40em' : pt <= 10 ? '0.68em' : pt >= 13.5 ? '0.78em' : '0.72em';
+  const segBottomInset = isCompact1Page ? '1.8pt' : pt <= 10 ? '4pt' : pt >= 13.5 ? '7pt' : '5pt';
   const secondaryLang = opts.secondaryLang && opts.secondaryLang !== opts.primaryLang
     ? opts.secondaryLang
     : 'en';
-  const showToc = opts.includeSatsangToc ?? opts.docs.length >= 3;
+  const showToc = !isCompact1Page && (opts.includeSatsangToc ?? opts.docs.length >= 3);
   const brand = opts.siteBrand || 'MantraPDF.in';
   const fallbackOrigin = 'https://mantrapdf.in/';
   const pageUrl = resolveSafeUrl(opts.siteUrl, fallbackOrigin);
@@ -171,19 +174,21 @@ export function buildTypstSource(opts: PdfBuildOptions): string {
   const safePageHref = escapeTypstString(pageUrl);
   const homeDisplay = opts.footerNote || brand || resolveDisplayUrl(homeUrl);
   const pageDisplay = resolveDisplayUrl(pageUrl);
-  const withWatermark = opts.includeWatermark ?? opts.theme !== 'minimal-print';
+  const withWatermark = !isCompact1Page && (opts.includeWatermark ?? opts.theme !== 'minimal-print');
   const hasBorder = opts.theme === 'temple-manuscript';
 
-  // Inner box ends at bottom: 13.5mm so the compact page footer sits neatly BELOW the bottom border line
+  // Inner box ends above the compact page footer so footer stays neatly below the border line
+  const borderBottomInset = isCompact1Page ? '9.5mm' : '13.5mm';
+  const borderOuterInset = isCompact1Page ? '5mm' : '7mm';
   let pageBorder = '';
   if (withWatermark && hasBorder) {
     pageBorder =
-      'background: [#place(bottom + right, dx: -11mm, dy: -16mm, image("/sacred-watermark.svg", width: 48mm)) #place(top + left, box(width: 100%, height: 100%, inset: (top: 7mm, x: 7mm, bottom: 13.5mm))[#rect(width: 100%, height: 100%, stroke: 0.65pt + rgb("#c4511a"), radius: 3pt)])],';
+      `background: [#place(bottom + right, dx: -11mm, dy: -16mm, image("/sacred-watermark.svg", width: 48mm)) #place(top + left, box(width: 100%, height: 100%, inset: (top: ${borderOuterInset}, x: ${borderOuterInset}, bottom: ${borderBottomInset}))[#rect(width: 100%, height: 100%, stroke: 0.65pt + rgb("#c4511a"), radius: 3pt)])],`;
   } else if (withWatermark) {
     pageBorder = 'background: place(bottom + right, dx: -11mm, dy: -16mm, image("/sacred-watermark.svg", width: 48mm)),';
   } else if (hasBorder) {
     pageBorder =
-      'background: place(top + left, box(width: 100%, height: 100%, inset: (top: 7mm, x: 7mm, bottom: 13.5mm))[#rect(width: 100%, height: 100%, stroke: 0.65pt + rgb("#c4511a"), radius: 3pt)]),';
+      `background: place(top + left, box(width: 100%, height: 100%, inset: (top: ${borderOuterInset}, x: ${borderOuterInset}, bottom: ${borderBottomInset}))[#rect(width: 100%, height: 100%, stroke: 0.65pt + rgb("#c4511a"), radius: 3pt)]),`;
   }
 
   const colophonPrefix =
@@ -194,24 +199,24 @@ export function buildTypstSource(opts: PdfBuildOptions): string {
         : 'Read & customize this PDF: ';
 
   const lines: string[] = [
-    `#set page(paper: "a4", margin: (top: ${topMargin}, bottom: ${bottomMargin}, left: ${xMargin}, right: ${xMargin}), footer-descent: 7.5mm, ${pageBorder} footer: context [#set text(size: 7.5pt, fill: rgb("#6c685f"), font: ("Noto Sans", "Noto Sans Devanagari")); ${hasBorder ? '' : '#line(length: 100%, stroke: 0.4pt + rgb("#dcd9ce")); #v(2pt); '}#grid(columns: (1fr, auto), align: (left, right), [#link("${safeHomeHref}")[#text(fill: rgb("#b83a00"), weight: "medium")[${escapeTypst(homeDisplay)}]]], [Page #counter(page).display("1 of 1", both: true)])])`,
+    `#set page(paper: "a4", margin: (top: ${topMargin}, bottom: ${bottomMargin}, left: ${xMargin}, right: ${xMargin}), footer-descent: ${isCompact1Page ? '5mm' : '7.5mm'}, ${pageBorder} footer: context [#set text(size: ${isCompact1Page ? '6.8pt' : '7.5pt'}, fill: rgb("#6c685f"), font: ("Noto Sans", "Noto Sans Devanagari")); ${hasBorder ? '' : '#line(length: 100%, stroke: 0.4pt + rgb("#dcd9ce")); #v(2pt); '}#grid(columns: (1fr, auto), align: (left, right), [#link("${safeHomeHref}")[#text(fill: rgb("#b83a00"), weight: "medium")[${escapeTypst(homeDisplay)}]]], [Page #counter(page).display("1 of 1", both: true)])])`,
     `#set text(size: ${baseSize}, fill: rgb("#1f1e18"), font: ${langFontExpr(opts.primaryLang, useSans)})`,
     `#set par(leading: ${leading}, justify: false)`,
   ];
 
   if (opts.customHeader?.trim()) {
     lines.push(
-      `#align(center)[#text(size: 10pt, weight: "bold", fill: rgb("#b83a00"), font: ("Noto Sans", "Noto Serif Devanagari", "Noto Sans Devanagari"))[${escapeTypst(opts.customHeader.trim())}]]`
+      `#align(center)[#text(size: ${isCompact1Page ? '8.5pt' : '10pt'}, weight: "bold", fill: rgb("#b83a00"), font: ("Noto Sans", "Noto Serif Devanagari", "Noto Sans Devanagari"))[${escapeTypst(opts.customHeader.trim())}]]`
     );
-    lines.push(`#v(3pt)`);
+    lines.push(`#v(${isCompact1Page ? '2pt' : '3pt'})`);
   }
 
   if (opts.theme === 'temple-manuscript' || opts.theme === 'large-print') {
     lines.push(
-      `#align(center)[#text(size: 9.5pt, fill: rgb("#b83a00"), font: ("Noto Serif Devanagari", "Noto Sans"))[॥ श्री गणेशाय नमः ॥]]`
+      `#align(center)[#text(size: ${isCompact1Page ? '7.8pt' : '9.5pt'}, fill: rgb("#b83a00"), font: ("Noto Serif Devanagari", "Noto Sans"))[॥ श्री गणेशाय नमः ॥]]`
     );
     lines.push(`#align(center)[#line(length: 34%, stroke: 0.6pt + rgb("#dfc2a2"))]`);
-    lines.push(`#v(6pt)`);
+    lines.push(`#v(${isCompact1Page ? '2pt' : '6pt'})`);
   }
 
   if (showToc && opts.docs.length >= 2) {
@@ -223,21 +228,24 @@ export function buildTypstSource(opts: PdfBuildOptions): string {
   }
 
   opts.docs.forEach((doc, docIdx) => {
-    if (docIdx > 0) lines.push(`#pagebreak(weak: true)`);
+    if (docIdx > 0 && !isCompact1Page) lines.push(`#pagebreak(weak: true)`);
     const headingTitle = getTitleForLang(doc, opts.primaryLang);
     const cleanSubtitle = cleanPrintableTitle(doc.titleEn);
     lines.push(
-      `#block(width: 100%, inset: (bottom: 10pt))[#align(center)[#heading(level: 1)[#text(size: ${isLarge ? '17.5pt' : '16pt'}, weight: "bold", font: ${langFontExpr(opts.primaryLang, useSans)})[${escapeTypst(headingTitle)}]]${opts.primaryLang !== 'en' ? ` #v(-1pt) #text(size: 9.5pt, fill: rgb("#4b4840"), font: ("Noto Sans",))[${escapeTypst(cleanSubtitle)}]` : ''}${doc.composer ? ` #v(2pt) #text(size: 8.5pt, style: "italic", fill: rgb("#6c685f"), font: ("Noto Sans", "Noto Sans Devanagari"))[${escapeTypst(formatComposerAttribution(doc.composer, opts.primaryLang))}]` : ''} #v(5pt) #line(length: 28%, stroke: 0.45pt + rgb("#dcd9ce"))]]`
+      `#block(width: 100%, inset: (bottom: ${isCompact1Page ? '4pt' : '10pt'}))[#align(center)[#heading(level: 1)[#text(size: ${isCompact1Page ? '12pt' : isLarge ? '17.5pt' : '16pt'}, weight: "bold", font: ${langFontExpr(opts.primaryLang, useSans)})[${escapeTypst(headingTitle)}]]${opts.primaryLang !== 'en' ? ` #v(-1pt) #text(size: ${isCompact1Page ? '7.5pt' : '9.5pt'}, fill: rgb("#4b4840"), font: ("Noto Sans",))[${escapeTypst(cleanSubtitle)}]` : ''}${doc.composer && !isCompact1Page ? ` #v(2pt) #text(size: 8.5pt, style: "italic", fill: rgb("#6c685f"), font: ("Noto Sans", "Noto Sans Devanagari"))[${escapeTypst(formatComposerAttribution(doc.composer, opts.primaryLang))}]` : ''} #v(${isCompact1Page ? '2pt' : '5pt'}) #line(length: 28%, stroke: 0.45pt + rgb("#dcd9ce"))]]`
     );
 
+    if (isCompact1Page) {
+      lines.push('#columns(2, gutter: 11pt)[');
+    }
     doc.segments.forEach((seg, segIdx) => {
       const pText = seg[opts.primaryLang];
       const sText = seg[secondaryLang];
       if (seg.label) {
         lines.push(
-          `#text(size: 8.5pt, fill: rgb("#5a574f"), font: ("Noto Sans",))[${escapeTypst(seg.label)}]`
+          `#text(size: ${isCompact1Page ? '6.8pt' : '8.5pt'}, fill: rgb("#5a574f"), font: ("Noto Sans",))[${escapeTypst(seg.label)}]`
         );
-        lines.push(`#v(2pt)`);
+        lines.push(`#v(${isCompact1Page ? '1pt' : '2pt'})`);
       }
 
       if (opts.layout === 'dual-columns') {
@@ -250,16 +258,19 @@ export function buildTypstSource(opts: PdfBuildOptions): string {
         );
       } else {
         lines.push(
-          `#block(breakable: false, inset: (bottom: ${segBottomInset}))[#text(font: ${langFontExpr(opts.primaryLang, useSans)})[${escapeTypst(pText).replace(/\n/g, ' \\\n')}]]`
+          `#block(breakable: ${isCompact1Page ? 'true' : 'false'}, inset: (bottom: ${segBottomInset}))[#text(font: ${langFontExpr(opts.primaryLang, useSans)})[${escapeTypst(pText).replace(/\n/g, ' \\\n')}]]`
         );
       }
       if (segIdx < doc.segments.length - 1) {
-        lines.push(`#line(length: 100%, stroke: 0.4pt + rgb("#efeee8"))`);
+        lines.push(`#v(${isCompact1Page ? '1pt' : '0pt'}) #line(length: 100%, stroke: 0.35pt + rgb("#efeee8"))`);
       }
     });
+    if (isCompact1Page) {
+      lines.push(']');
+    }
   });
 
-  if (opts.includeAvartanGrid) {
+  if (opts.includeAvartanGrid && !isCompact1Page) {
     const total = opts.avartanGridCount || 21;
     const cols = total === 108 ? 12 : 7;
     const cells = Array.from({ length: total }, (_, i) => `[${i + 1}]`).join(', ');
@@ -269,7 +280,7 @@ export function buildTypstSource(opts: PdfBuildOptions): string {
     );
   }
 
-  if (pageUrl !== homeUrl) {
+  if (pageUrl !== homeUrl && !isCompact1Page) {
     lines.push(
       `#block(breakable: false)[#v(8pt) #line(length: 100%, stroke: 0.4pt + rgb("#e5e3da")) #v(4pt) #align(center)[#link("${safePageHref}")[#text(size: 7.5pt, fill: rgb("#6c685f"), font: ("Noto Sans", "Noto Sans Devanagari"))[${escapeTypst(colophonPrefix)}]#text(size: 7.5pt, fill: rgb("#b83a00"), font: ("Noto Sans",))[#underline[${escapeTypst(pageDisplay)}]]]]]`
     );

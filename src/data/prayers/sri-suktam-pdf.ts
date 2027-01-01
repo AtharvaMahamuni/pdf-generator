@@ -11,22 +11,22 @@ export const sriSuktamPdf: DevotionalDocument = {
   festivalSlugs: ['diwali-lakshmi-puja'],
   dayOfWeek: ['friday', 'thursday'],
   titles: {
-    hi: 'श्री सूक्तम (संपूर्ण १६ ऋचा)',
+    hi: 'श्री सूक्त पाठ (संपूर्ण १६ ऋचा)',
     mr: 'श्री सूक्त मराठी (संपूर्ण १६ ऋचा)',
-    hinglish: 'Shree Suktam (Sri Suktam)',
-    en: 'Shree Suktam PDF (16 Rigvedic Riks)',
+    hinglish: 'Sri Suktam (Shree Suktam)',
+    en: 'Sri Suktam (Shree Suktam PDF · 16 Riks)',
   },
   seoTitles: {
-    en: 'Shree Suktam PDF: 16 Verses & Meaning | MantraPDF',
-    hi: 'श्री सूक्त PDF: संपूर्ण १६ ऋचा व हिंदी अर्थ | MantraPDF',
-    mr: 'श्री सूक्त मराठी PDF: संपूर्ण १६ ऋचा व अर्थ | MantraPDF',
-    hinglish: 'Shree Suktam PDF: 16 Verses & Meaning | MantraPDF',
+    en: 'Sri Suktam: Lyrics, Path, Meaning & PDF | MantraPDF',
+    hi: 'श्री सूक्त पाठ PDF: १६ ऋचा व हिंदी अर्थ | MantraPDF',
+    mr: 'श्री सूक्त मराठी PDF: १६ ऋचा, पाठ व अर्थ | MantraPDF',
+    hinglish: 'Sri Suktam: Lyrics, Path & Shree Suktam PDF | MantraPDF',
   },
   seoDescriptions: {
-    en: 'Read and download full Shree Suktam (Sri Suktam) PDF with 16 Rigvedic verses, Hindi/Marathi/English meaning, puja vidhi, and free A4 vector print.',
-    hi: 'शुक्रवार व दिवाली लक्ष्मी पूजन के लिए संपूर्ण श्री सूक्त (श्री सूक्तम) PDF हिंदी अर्थ, पाठ विधि और स्पष्ट उच्चारण के साथ पढ़ें व डाउनलोड करें।',
-    mr: 'संपूर्ण श्री सूक्त मराठी PDF (Shree Suktam Marathi PDF): १६ ऋचा, सोपा भावार्थ व मार्गशीर्ष गुरुवार-लक्ष्मीपूजनासाठी मोफत A4 प्रत डाउनलोड करा.',
-    hinglish: 'Shree Suktam PDF (16 verses) Hindi, Marathi aur Hinglish arth ke saath padhein aur free A4 PDF download karein.',
+    en: 'Read complete Sri Suktam lyrics, path & meaning (16 Rigvedic verses) with free 1-page compact A4 Shree Suktam PDF download in Sanskrit, Hindi & Marathi.',
+    hi: 'शुक्रवार व दिवाली लक्ष्मी पूजन हेतु संपूर्ण श्री सूक्त पाठ (श्री सूक्तम) १६ ऋचा, हिंदी अर्थ व निःशुल्क १-पेज A4 PDF डाउनलोड के साथ पढ़ें।',
+    mr: 'संपूर्ण श्री सूक्त मराठी PDF (Shree Suktam Marathi PDF): १६ ऋचा, पाठ व सोपा अर्थ तसेच मार्गशीर्ष गुरुवार-लक्ष्मीपूजनासाठी मोफत १-पान A4 PDF डाउनलोड करा.',
+    hinglish: 'Sri Suktam path, lyrics aur full Shree Suktam PDF in Hindi, Marathi & Sanskrit free A4 download karein.',
   },
   supportsAvartanCounter: true,
   defaultAvartanTargets: [1, 11, 21],
@@ -123,45 +123,45 @@ export const sriSuktamPdf: DevotionalDocument = {
   },
   qa: [
     {
-      question: 'What is Sri Suktam and which Veda is it from?',
+      question: 'What is Sri Suktam and which Veda is it from (Sri Suktam in which Veda)?',
       answer:
-        'Sri Suktam (Shri Suktam) is a Sanskrit Vedic hymn dedicated to Goddess Shri or Mahalakshmi, invoking wisdom, purity, and steady prosperity. Its 15 core Rigvedic verses plus the 16th Phalashruti verse come from the Khilani (appendix) of the Rigveda.',
+        'Sri Suktam (Shree Suktam) is a Sanskrit Vedic hymn dedicated to Goddess Mahalakshmi, invoking wisdom, purity, and steady prosperity. Its 15 core Rigvedic verses plus the 16th Phalashruti verse come from the Khilani (appendix) of the Rigveda.',
     },
     {
-      question: 'Who wrote or revealed Sri Suktam?',
+      question: 'Who wrote Sri Suktam and how many verses in Sri Suktam?',
       answer:
-        'Like other Rigvedic hymns, Sri Suktam was preserved by ancient Vedic seers (Drashtas) rather than a single modern poet; tradition names Rishis Anandakardama, Chiklita, and Shridhara as the seers of these Riks.',
+        'Like other Rigvedic hymns, Sri Suktam was revealed to ancient Vedic seers (Rishis Anandakardama, Chiklita, and Shridhara) rather than a single modern poet. The full Shree Suktam PDF includes all 16 verses (15 primary Riks from Hiranyavarnam Harinim plus the 16th Phalashruti).',
     },
     {
-      question: 'How many verses are in Sri Suktam?',
+      question: 'How to do Sri Suktam pooja at home and when to chant Sri Suktam?',
       answer:
-        'Standard Rigvedic Sri Suktam contains 15 primary Riks (from Hiranyavarnam Harinim through Padmapriye Padmini) plus the 16th Phalashruti verse, making 16 verses in total. Some printed editions also append Lakshmi Gayatri at the end.',
+        'Bathe in the morning on Friday, Purnima, Margashirsha Thursday, or Diwali, light a ghee or oil diya before Goddess Lakshmi, and do the complete Sri Suktam path once or 11 times. Families offering bilva leaves or lotus petals often offer one per Rik.',
     },
     {
-      question: 'How to do Sri Suktam pooja and chant at home?',
+      question: 'Can I get Shree Suktam PDF download in Sanskrit, Hindi, Marathi, and English?',
       answer:
-        'Bathe in the morning on Friday, Purnima, or Diwali, light a ghee or oil diya before Goddess Lakshmi, and recite verses 1 to 16 clearly once or 11 times. Families offering bilva leaves or lotus petals often offer one per Rik.',
+        'Yes. Switch tabs above to read Sri Suktam in English, Sri Suktam lyrics in English, Hinglish, Sanskrit/Hindi, or Marathi — and use the customizer below for a Sri Suktam PDF, full Shree Suktam PDF in Sanskrit, Shree Suktam PDF in Hindi with meaning, or a compact 1-page A4 sheet.',
     },
     {
-      question: 'What is the difference between standard Sri Suktam PDF and Samputik Sri Suktam PDF?',
+      question: 'What is the difference between standard and Samputik Shree Suktam PDF?',
       answer:
-        'Standard Sri Suktam flows directly from Rik 1 to Rik 16, whereas Samputik (Samputit) Sri Suktam weaves a chosen Lakshmi or Bija mantra before and after every Rik during extended sadhana. You can print clean 16-verse Devanagari, Hinglish, or bilingual sheets below.',
+        'Standard Sri Suktam flows directly from Rik 1 to Rik 16 (featured here), whereas Samputik (Samputit) Shree Suktam PDF weaves a chosen Lakshmi or Bija mantra before and after every Rik during extended sadhana.',
     },
   ],
   qaByLocale: {
     hi: [
       {
-        question: 'श्री सूक्तम क्या है और यह किस वेद से है?',
+        question: 'श्री सूक्त पाठ क्या है और यह किस वेद से है?',
         answer:
-          'श्री सूक्तम माता लक्ष्मी की स्तुति का प्राचीन वैदिक सूक्त है, जो ऋग्वेद के खिल सूक्त (परिशिष्ट) में स्थित है। इसमें १५ मुख्य ऋचाएँ और १६वाँ फलश्रुति श्लोक है।',
+          'श्री सूक्त (श्री सूक्तम) माता लक्ष्मी की स्तुति का प्राचीन वैदिक सूक्त है, जो ऋग्वेद के खिल सूक्त (परिशिष्ट) में स्थित है। इसमें १५ मुख्य ऋचाएँ और १६वाँ फलश्रुति श्लोक है।',
       },
       {
-        question: 'घर पर श्री सूक्तम पाठ और पूजा कैसे करें?',
+        question: 'घर पर श्री सूक्त पाठ और पूजा कैसे करें? (Sri Suktam in Hindi)',
         answer:
-          'शुक्रवार की सुबह, पूर्णिमा या दिवाली की संध्या में स्नान के बाद घी का दीपक जलाकर १ से १६ श्लोकों का शांत व स्पष्ट पाठ करें।',
+          'शुक्रवार की सुबह, पूर्णिमा या दिवाली की संध्या में स्नान के बाद घी का दीपक जलाकर १ से १६ श्लोकों का शांत व स्पष्ट पाठ करें। नीचे से आप संपूर्ण श्री सूक्त PDF (Shree Suktam PDF in Hindi) १-पेज कॉम्पैक्ट या सामान्य A4 में डाउनलोड कर सकते हैं।',
       },
       {
-        question: 'श्री सूक्तम के रचयिता कौन हैं और इसमें कितने श्लोक हैं?',
+        question: 'श्री सूक्त के रचयिता कौन हैं और इसमें कितने श्लोक हैं?',
         answer:
           'ऋग्वैदिक परंपरा के अनुसार आनन्दकर्दम, चिक्लीत और श्रीधर ऋषि इसके मंत्रद्रष्टा हैं। मूल पाठ में १५ ऋचाएँ और १ फलश्रुति सहित कुल १६ श्लोक हैं।',
       },
@@ -173,9 +173,9 @@ export const sriSuktamPdf: DevotionalDocument = {
           'श्री सूक्त हे ऋग्वेदाच्या खिल सूक्तातील स्तोत्र असून त्यात १५ मुख्य ऋचा व १६वी फलश्रुती ऋचा अशा एकूण १६ ऋचा आहेत.',
       },
       {
-        question: 'घरी श्री सूक्त पठण केव्हा व किती वेळा करावे?',
+        question: 'श्री सूक्त मराठी PDF download कशी करावी आणि पठण केव्हा करावे?',
         answer:
-          'दर शुक्रवारी, मार्गशीर्ष गुरुवारी किंवा दिवाळी लक्ष्मीपूजनाच्या वेळी स्वच्छ अंघोळ करून १ किंवा ११ वेळा श्री सूक्त म्हणावे.',
+          'दर शुक्रवारी, मार्गशीर्ष गुरुवारी किंवा दिवाळी लक्ष्मीपूजनाच्या वेळी स्वच्छ अंघोळ करून १ किंवा ११ वेळा श्री सूक्त म्हणावे. खालील कस्टमायझरमधून मोफत Shree Suktam PDF Marathi (Shree Suktam Marathi PDF) १-पान किंवा सामान्य A4 प्रत डाउनलोड करता येते.',
       },
     ],
     hinglish: [

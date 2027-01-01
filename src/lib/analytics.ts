@@ -89,7 +89,7 @@ export function buildPdfAnalyticsPayload(
     customization_flags: isCustomized ? flags.join(',') : 'none',
     pdf_language: opts.primaryLang,
     changed_default_lang: changedDefaultLang,
-    pdf_secondary_lang: opts.layout === 'single' ? 'none' : (opts.secondaryLang || 'en'),
+    pdf_secondary_lang: opts.layout === 'single' || opts.layout === 'compact-1page' ? 'none' : (opts.secondaryLang || 'en'),
     pdf_layout: opts.layout,
     pdf_theme: opts.theme,
     pdf_font_pt: fontSizePt,

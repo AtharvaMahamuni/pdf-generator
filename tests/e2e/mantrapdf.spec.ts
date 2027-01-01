@@ -70,6 +70,11 @@ test.describe('MantraPDF.in Multilingual, Sacred UI & Mobile E2E', () => {
     await expect(page.locator('#pdf-zoom-label')).toHaveText('120%');
     await page.click('#pdf-font-inc');
     await expect(page.locator('#pdf-font-label')).toHaveText('12.5pt');
+    await page.click('#pdf-advanced-options > summary');
+    await page.selectOption('#pdf-layout-mode', 'compact-1page');
+    await expect(page.locator('#pdf-secondary-wrap')).toBeHidden();
+    await expect(page.locator('#pdf-page-indicator')).toContainText('Page 1 of 1', { timeout: 20_000 });
+    await page.selectOption('#pdf-layout-mode', 'single');
     await page.click('#pdf-view-mode-btn');
     await expect(page.locator('#pdf-view-mode-btn')).toHaveAttribute('aria-pressed', 'true');
     const axeViewer = await new AxeBuilder({ page: page as never }).analyze();

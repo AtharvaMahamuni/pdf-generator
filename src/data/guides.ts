@@ -186,7 +186,7 @@ export const GUIDES: GuideArticle[] = [
     },
     readingMinutes: 3,
     publishedAt: '2026-12-04',
-    updatedAt: '2026-12-06',
+    updatedAt: '2027-01-01',
     relatedPrayerSlugs: ['gayatri-mantra-pdf', 'sri-suktam-pdf'],
     sourceNote: 'Rigveda Mandala 3, Sukta 62, Verse 10 (also in Shukla Yajurveda 36.3).',
     sourceNoteByLocale: {
@@ -277,22 +277,22 @@ export const GUIDES: GuideArticle[] = [
     },
     qa: [
       {
-        question: 'Which Veda and Mandala is Gayatri Mantra taken from?',
+        question: 'Gayatri Mantra in which Veda and Gayatri Mantra in which Mandal is it found?',
         answer:
           'Gayatri Mantra originates in Rigveda Mandala 3, Sukta 62, Mantra 10 (3.62.10) and also appears in Yajurveda 36.3.',
       },
       {
-        question: 'Who composed the Gayatri Mantra and which God is it for?',
+        question: 'Who composed the Gayatri Mantra — Gayatri Mantra dedicated to which God?',
         answer:
-          'Brahmarshi Vishwamitra is the seer (Rishi), and the hymn is dedicated to Lord Savitur (the radiant creative aspect of the Sun and wisdom).',
+          'Brahmarshi Vishwamitra is the seer (Rishi), and the mantra is dedicated to Lord Savitur (the radiant creative aspect of the Sun and wisdom), contemplated alongside Devi Gayatri.',
       },
     ],
     qaByLocale: {
       hi: [
         {
-          question: 'गायत्री मंत्र किस वेद और किस मंडल से लिया गया है?',
+          question: 'गायत्री मंत्र किस वेद और गायत्री मंत्र किस मंडल में है?',
           answer:
-            'गायत्री मंत्र ऋग्वेद के तृतीय मंडल (Mandala 3), सूक्त ६२ के १०वें मंत्र (ऋग्वेद ३.६२.१०) से लिया गया है।',
+            'गायत्री मंत्र ऋग्वेद के तृतीय मंडल (Mandala 3), सूक्त ६२ के १०वें मंत्र (ऋग्वेद ३.६२.१०) से लिया गया है (Gayatri Mantra kis ved se liya gaya hai — ऋग्वेद)।',
         },
         {
           question: 'गायत्री मंत्र की रचना किस ऋषि ने की थी और यह किस देवता को समर्पित है?',

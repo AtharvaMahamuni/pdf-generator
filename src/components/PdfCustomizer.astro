@@ -168,6 +168,7 @@ const pdfLabels =
             </label>
             <select id="pdf-layout-mode" class="btn-secondary" style="width: 100%; justify-content: flex-start;">
               <option value="single">Single Language</option>
+              <option value="compact-1page">1-Page Compact (2 Columns)</option>
               <option value="dual-stacked">With Meaning Underneath</option>
               <option value="dual-columns">Side-by-Side (2 Columns)</option>
             </select>
@@ -664,7 +665,7 @@ const pdfLabels =
       initialized = true;
       const mySeq = ++previewSeq;
       const opts = collectOptions();
-      secondaryWrap.hidden = layoutEl.value === 'single';
+      secondaryWrap.hidden = layoutEl.value === 'single' || layoutEl.value === 'compact-1page';
       statusEl.textContent = 'Updating page preview…';
       try {
         const staticKey = resolveStaticKey(opts);
