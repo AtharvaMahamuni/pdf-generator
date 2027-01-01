@@ -10,10 +10,10 @@ export const GUIDES: GuideArticle[] = [
       hinglish: 'Ganpati Atharvashirsha 11 & 21 Avartan Rules: Phalashruti Vidhi',
     },
     seoTitles: {
-      en: 'Ganpati Atharvashirsha 11 & 21 Avartan Rules (Phalashruti) | MantraPDF',
-      hi: 'गणपति अथर्वशीर्ष ११ व २१ आवर्तन नियम और पाठ विधि | MantraPDF',
-      mr: 'गणपती अथर्वशीर्ष ११ व २१ आवर्तन पठण नियम व फलश्रुती विधी | MantraPDF',
-      hinglish: 'Ganpati Atharvashirsha 21 Avartan Rules & Phalashruti Guide | MantraPDF',
+      en: 'Ganpati Atharvashirsha 21 Avartan Rules | MantraPDF',
+      hi: 'गणपति अथर्वशीर्ष ११ व २१ आवर्तन नियम | MantraPDF',
+      mr: 'गणपती अथर्वशीर्ष ११ व २१ आवर्तन नियम | MantraPDF',
+      hinglish: 'Ganpati Atharvashirsha 21 Avartan Rules | MantraPDF',
     },
     seoDescriptions: {
       en: 'Learn the authentic rule for 1x, 11x, and 21x Ganpati Atharvashirsha Avartans: where to stop on intermediate rounds and when to chant Phalashruti.',
@@ -167,10 +167,10 @@ export const GUIDES: GuideArticle[] = [
       hinglish: 'Gayatri Mantra Kis Ved Mein Hai, Kisne Likha & Complete Meaning',
     },
     seoTitles: {
-      en: 'Gayatri Mantra: Which Veda, Mandala, Rishi & Meaning | MantraPDF',
-      hi: 'गायत्री मंत्र किस वेद और मंडल में है? रचयिता व हिंदी अर्थ | MantraPDF',
-      mr: 'गायत्री मंत्र वेद संदर्भ, विश्वामित्र ऋषी व मराठी अर्थ | MantraPDF',
-      hinglish: 'Gayatri Mantra Kis Ved Se Liya Gaya Hai, Kisne Likha & Arth | MantraPDF',
+      en: 'Gayatri Mantra: Which Veda, Mandala & Rishi | MantraPDF',
+      hi: 'गायत्री मंत्र किस वेद और मंडल में है? | MantraPDF',
+      mr: 'गायत्री मंत्र वेद, मंडळ व ऋषी संदर्भ | MantraPDF',
+      hinglish: 'Gayatri Mantra Kis Mandal Mein Hai? | MantraPDF',
     },
     seoDescriptions: {
       en: 'Clear factual answers on Gayatri Mantra: Rigveda Mandala 3 Sukta 62.10, Brahmarshi Vishwamitra, dedication to Savitur, 24 syllables, and 108x Japa schedule.',

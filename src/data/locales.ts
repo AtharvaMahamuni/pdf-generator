@@ -68,9 +68,9 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
     navFestivals: 'Festivals',
     navBuilder: 'PDF Builder',
     homeBadge: 'Sacred Texts · 11x / 21x Avartan Counter · Vector PDFs',
-    homeH1: 'Sacred Vedic Mantras & Printable Devanagari PDFs',
+    homeH1: 'Vedic Mantra PDFs & Printable Devanagari Sheets',
     homeLead:
-      'Chant authentic Sri Suktam, Ganpati Atharvashirsha, and Gayatri Mantra across Hindi, Marathi, Hinglish, and English with an Avartan counter and instant A4 PDF export.',
+      'Chant authentic Shree Suktam (Sri Suktam), Ganesh / Ganpati Atharvashirsha, Sankatnashan Ganesh Stotra, Gayatri, and Mahamrityunjay Mantra with an Avartan counter and instant A4 PDF export.',
     sectionMainTitle: 'Flagship Mantras & Stotras (Read + PDF)',
     customBookletLink: 'Custom Multi-Mantra PDF Booklet →',
     readAndPdfCta: 'Chant & PDF',
@@ -84,9 +84,9 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
     customizePdfHeading: 'Customize & Download Vector A4 PDF',
     customizePdfSub:
       'Generate a crisp, selectable Devanagari PDF in Hindi, Marathi, Hinglish, or Dual-Language with optional 21-Avartan tick grid.',
-    homeSeoTitle: 'MantraPDF.in: Vedic Mantras, Sri Suktam PDF & Avartan Counter',
+    homeSeoTitle: 'Mantra PDF: Shree Suktam & Atharvashirsha | MantraPDF',
     homeSeoDesc:
-      'Read & download Sri Suktam PDF, Ganpati Atharvashirsha PDF, Gayatri Mantra, and Mahamrityunjaya Mantra in Hindi, Marathi, Hinglish, and English.',
+      'Download clean A4 Vedic mantra PDFs: Shree Suktam (16 verses), Ganesh Atharvashirsha, Gayatri & Mahamrityunjay mantra with 11x/21x Avartan counter.',
   },
   hi: {
     navMain: 'मंत्र',
@@ -96,7 +96,7 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
     homeBadge: '४ भाषाएँ · ११/२१ आवर्तन काउंटर · वेक्टर PDF',
     homeH1: 'पावन वैदिक मंत्र एवं प्रिंट-रेडी देवनागरी PDF',
     homeLead:
-      'श्री सूक्तम, गणपति अथर्वशीर्ष, गायत्री मंत्र और महामृत्युंजय मंत्र हिंदी, मराठी, हिंग्लिश और अंग्रेजी में अर्थ, आवर्तन काउंटर और तुरंत A4 PDF के साथ पढ़ें।',
+      'श्री सूक्त (श्री सूक्तम), गणेश व गणपति अथर्वशीर्ष, गायत्री मंत्र और महामृत्युंजय मंत्र हिंदी, मराठी, हिंग्लिश और अंग्रेजी अर्थ, आवर्तन काउंटर व तुरंत A4 PDF के साथ पढ़ें।',
     sectionMainTitle: 'प्रमुख मंत्र एवं स्तोत्र (पाठ + PDF)',
     customBookletLink: 'कस्टम मंत्र पुस्तिका PDF बनाएँ →',
     readAndPdfCta: 'पाठ व PDF',
@@ -110,9 +110,9 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
     customizePdfHeading: 'अपनी पसंद का वेक्टर A4 PDF डाउनलोड करें',
     customizePdfSub:
       'हिंदी, मराठी, हिंग्लिश या द्विभाषी लेआउट और २१-आवर्तन चार्ट के साथ शुद्ध देवनागरी PDF तुरंत बनाएँ।',
-    homeSeoTitle: 'MantraPDF.in: श्री सूक्तम PDF, गणपति अथर्वशीर्ष व वैदिक मंत्र हिंदी में',
+    homeSeoTitle: 'मंत्र PDF: श्री सूक्त व गणेश अथर्वशीर्ष | MantraPDF',
     homeSeoDesc:
-      'श्री सूक्तम PDF, गणपति अथर्वशीर्ष PDF, गायत्री मंत्र और महामृत्युंजय मंत्र हिंदी अर्थ, आवर्तन काउंटर और प्रिंट PDF सहित।',
+      'श्री सूक्त, गणेश अथर्वशीर्ष, संकटनाशन स्तोत्र, गायत्री और महामृत्युंजय मंत्र हिंदी अर्थ व २१ आवर्तन काउंटर के साथ PDF डाउनलोड करें।',
   },
   mr: {
     navMain: 'मंत्र व स्तोत्रे',
@@ -136,9 +136,9 @@ export const MANTRA_UI: Record<SiteLocale, UiStrings> = {
     customizePdfHeading: 'तुमची वेक्टर A4 PDF प्रत डाउनलोड करा',
     customizePdfSub:
       'मराठी बाळबोध, हिंदी, हिंग्लिश किंवा द्विभाषी मांडणीत २१-आवर्तन तक्त्यासह सुबक PDF तयार करा.',
-    homeSeoTitle: 'MantraPDF.in: गणपती अथर्वशीर्ष मराठी PDF, श्री सूक्त व स्तोत्रे',
+    homeSeoTitle: 'गणपती अथर्वशीर्ष व श्री सूक्त मराठी PDF | MantraPDF',
     homeSeoDesc:
-      'संपूर्ण गणपती अथर्वशीर्ष मराठी PDF, श्री सूक्त, संकटनाशन गणेश स्तोत्र आणि गायत्री मंत्र २१ आवर्तन काउंटरसह.',
+      'संपूर्ण गणपती अथर्वशीर्ष मराठी PDF, श्री सूक्त (१६ ऋचा), संकटनाशन गणेश स्तोत्र आणि गायत्री मंत्र २१ आवर्तन काउंटरसह.',
   },
 };
 

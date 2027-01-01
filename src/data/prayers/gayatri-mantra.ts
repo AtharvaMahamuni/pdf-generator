@@ -17,13 +17,13 @@ export const gayatriMantra: DevotionalDocument = {
     en: 'Gayatri Mantra PDF: Rigveda 3.62.10',
   },
   seoTitles: {
-    en: 'Gayatri Mantra PDF: Meaning, Which Veda, Lyrics & 108x Japa | MantraPDF',
-    hi: 'गायत्री मंत्र PDF: हिंदी अर्थ, किस वेद से है व १०८ जप चार्ट | MantraPDF',
-    mr: 'गायत्री मंत्र मराठी PDF: अर्थ व १०८ जप तक्ता | MantraPDF',
-    hinglish: 'Gayatri Mantra in Hindi, Hinglish Meaning & 108x PDF Download | MantraPDF',
+    en: 'Gayatri Mantra PDF: Meaning & 108x Japa | MantraPDF',
+    hi: 'गायत्री मंत्र PDF: हिंदी अर्थ व १०८ जप | MantraPDF',
+    mr: 'गायत्री मंत्र मराठी PDF: अर्थ व १०८ जप | MantraPDF',
+    hinglish: 'Gayatri Mantra PDF: Meaning & 108x Japa | MantraPDF',
   },
   seoDescriptions: {
-    en: 'Read and download Gayatri Mantra PDF (Om Bhur Bhuvah Svah) in Hindi, Marathi, Hinglish, and English with simple meaning, Rigveda 3.62.10 context, and 108x Japa tracker.',
+    en: 'Read Gayatri Mantra PDF (Om Bhur Bhuvah Svah) in Hindi, Marathi, Hinglish & English with Rigveda 3.62.10 meaning and a 108x Japa tracker sheet.',
     hi: 'गायत्री मंत्र (ॐ भूर्भुवः स्वः) हिंदी व संस्कृत अर्थ, ऋग्वेद मंडल संदर्भ और १०८ जप काउंटर के साथ वेक्टर PDF डाउनलोड करें।',
     mr: 'गायत्री मंत्र मराठी अर्थ, अचूक उच्चार आणि १०८ जप माला तक्त्यासह वाचा व PDF डाउनलोड करा.',
     hinglish: 'Gayatri Mantra lyrics in Hindi, English meaning aur free 108x Japa PDF download karein.',
